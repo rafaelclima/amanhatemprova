@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plataforma de estudos para Ensino Fundamental e Médio">
+  <title>Matemática — Recuperação 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+  <header class="ds-header">
+    <div class="container ds-nav">
+      <a href="../index.html" class="ds-nav__back" aria-label="Voltar para Matemática">← Voltar</a>
+      <span class="ds-nav__brand">Estuda+</span>
+      <button class="ds-nav__toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-list">
+        <span class="ds-nav__hamburger"></span>
+      </button>
+      <nav aria-label="Navegação principal" class="ds-nav__menu" id="nav-menu">
+        <ul class="ds-nav__list" id="nav-list" role="list">
+          <li><a href="#resumo" class="ds-nav__link" data-section="resumo" aria-current="page">Resumo</a></li>
+          <li><a href="#quiz" class="ds-nav__link" data-section="quiz">Quiz</a></li>
+          <li><a href="#simulado" class="ds-nav__link" data-section="simulado">Simulado</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <div class="ds-progress-bar" id="reading-progress" aria-label="Progresso de leitura" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <div class="ds-progress-bar__fill"></div>
+    </div>
+
+    <section id="resumo" class="ds-section" aria-label="Sessão de Resumo">
+      <article class="ds-summary-card ds-card">
+        <h1 id="summary-title">Matemática — Recuperação 2026</h1>
+        <p class="ds-lead">Revisão completa para a Recuperação Final do Primeiro Ano do Ensino Médio: progressões aritmética e geométrica, razão e proporção, e geometria plana circular. Estude os conceitos, treine as fórmulas e evite os erros mais comuns.</p>
+
+        <div class="ds-summary-content" id="summary-content">
+
+          <section class="ds-study-block">
+            <h2>📐 Progressão Aritmética (PA)</h2>
+            <p>Uma <strong>progressão aritmética</strong> é uma sequência numérica em que cada termo, a partir do segundo, é igual ao anterior somado a uma constante chamada <strong>razão</strong> (representada por <em>r</em>). Exemplos: 3, 7, 11, 15 (r = 4) ou 50, 45, 40, 35 (r = −5, decrescente). Todo problema de "cada dia aumenta (ou diminui) uma quantidade fixa" é uma PA.</p>
+            <div class="ds-highlight ds-highlight--formula">Termo geral: <strong>aₙ = a₁ + (n − 1)·r</strong> | Soma dos n primeiros termos: <strong>Sₙ = (a₁ + aₙ)·n / 2</strong> | Razão: <strong>r = (aₙ − a₁)/(n − 1)</strong> | Termo intermediário: <strong>x = (aᵢ + aᵢ₊₂) / 2</strong> | Se r &gt; 0: crescente | Se r &lt; 0: decrescente | Se r = 0: constante</div>
+            <details class="ds-collapsible">
+              <summary>⚠️ Erros comuns &amp; pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">O erro #1 é confundir o número de <em>termos</em> com o número de <em>intervalos</em>: entre o 1º e o 10º dia existem 9 intervalos, por isso a₁₀ = a₁ + 9·r e não a₁ + 10·r. Outro erro clássico é esquecer o sinal: numa PA decrescente a razão é <strong>negativa</strong>. Na hora de achar a razão, divida a diferença dos termos pelo número de intervalos (n − 1), e não por n. E cuidado com a soma: Sₙ só vale para PA (a PG tem outra fórmula). Para descobrir o termo que falta entre dois vizinhos, use a média aritmética deles.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um atleta faz 15, 18, 21 repetições por dia durante 10 dias. Razão r = 3. O 10º termo é a₁₀ = 15 + 9·3 = 42. A soma dos 10 dias é S₁₀ = (15 + 42)·10/2 = <strong>285 repetições</strong>.</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>📈 Progressão Geométrica (PG)</h2>
+            <p>Na <strong>progressão geométrica</strong>, cada termo é o anterior multiplicado por uma constante chamada <strong>razão</strong> (<em>q</em>). Exemplos: 2, 4, 8, 16 (q = 2) ou 100, 50, 25 (q = 1/2, decrescente). É a base do <strong>crescimento exponencial</strong>: populações de bactérias que triplicam, juros compostos, sequências de dobra de valores.</p>
+            <div class="ds-highlight ds-highlight--formula">Termo geral: <strong>aₙ = a₁ · qⁿ⁻¹</strong> | Soma: <strong>Sₙ = a₁ · (qⁿ − 1)/(q − 1)</strong> (para q ≠ 1) | Termo intermediário: <strong>x² = aᵢ · aᵢ₊₂</strong> | Se q &gt; 1: crescimento exponencial | Se 0 &lt; q &lt; 1: decrescente | Se q = 1: constante (Sₙ = n·a₁) | Juros compostos: <strong>M = C · (1 + i)ⁿ</strong></div>
+            <details class="ds-collapsible">
+              <summary>⚠️ Erros comuns &amp; pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">O erro mais grave é usar a fórmula da PA na PG (e vice-versa). Atenção ao expoente: em aₙ = a₁·qⁿ⁻¹ o expoente é <strong>n − 1</strong>, então o primeiro termo tem expoente 0 — se você escrever qⁿ, o resultado sai dobrado. Ao somar uma PG, a fórmula Sₙ = a₁·(qⁿ − 1)/(q − 1) <strong>não vale para q = 1</strong> (nesse caso Sₙ = n·a₁). Para achar o termo intermediário de uma PG, <strong>eleva ao quadrado</strong> (x² = produto dos vizinhos) — não use a média aritmética como na PA. E em juros compostos, os juros incidem sobre o valor já atualizado, nunca sobre o principal inicial.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Uma cultura inicia com 3 células e triplica a cada hora: 3, 9, 27, 81, 243. São <strong>5 termos</strong> até atingir 243 células. E um investimento de R$ 1.000,00 a 10% ao mês: após 2 meses, M = 1.000·(1,1)² = <strong>R$ 1.210,00</strong>.</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>⚖️ Razão e Proporção</h2>
+            <p>A <strong>razão</strong> entre dois números é o quociente da divisão de um pelo outro (a/b). Quando duas razões são iguais, temos uma <strong>proporção</strong>, cuja <strong>propriedade fundamental</strong> permite multiplicar em cruz: se a/b = c/d, então a·d = b·c. Essa propriedade é a base da <strong>regra de três</strong>, usada em problemas de proporcionalidade direta e inversa.</p>
+            <div class="ds-highlight ds-highlight--formula">Razão: <strong>a/b</strong> | Proporção: <strong>a/b = c/d ⇔ a·d = b·c</strong> | Regra de três direta: <strong>a/b = c/x ⇔ x = b·c/a</strong> | Proporção direta: crescem juntas (preço × quantidade, horas × pagamento) | Proporção inversa: crescem em sentidos opostos (trabalhadores × tempo, área × tempo) | Velocidade média: <strong>v = d/t</strong> | Escala de mapa: <strong>distância real = distância no mapa × denominador</strong></div>
+            <details class="ds-collapsible">
+              <summary>⚠️ Erros comuns &amp; pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Antes de aplicar a regra de três, verifique se a relação é <strong>direta ou inversa</strong>: é direta quando as duas grandezas crescem juntas (mais tinta pinta mais área) e inversa quando uma cresce e a outra diminui (mais trabalhadores terminam em menos horas). Inverter a ordem dos termos numa razão <strong>inverte o valor</strong> (15/20 = 3/4, mas 20/15 = 4/3). Na escala de mapa, multiplique pelo denominador — dividir é o erro mais comum. E cuidado com as unidades: converta tudo para a mesma unidade antes de proportionar (mL ↔ L, cm ↔ m).</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> São necessários 3 litros de tinta para 12 m² de parede. Para 40 m²: x = 3·40/12 = <strong>10 litros</strong>. E um carro que faz 240 km com 3 L vai <strong>560 km</strong> com 7 L, pois 240/3 = 80 km por litro.</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>⭕ Geometria Plana Circular</h2>
+            <p>As figuras circulares aparecem em canteiros, mesas, rodas, pistas e pizzas. O <strong>comprimento da circunferência</strong> (o "perímetro" do círculo) é dado por <strong>C = 2πr</strong>, e a <strong>área do círculo</strong> por <strong>A = πr²</strong>. Quando uma figura é a diferença entre dois círculos concêntricos, temos a <strong>coroa circular</strong> (ou anel): <strong>A = π(R² − r²)</strong>, com R o raio externo e r o interno.</p>
+            <div class="ds-highlight ds-highlight--formula">Circunferência: <strong>C = 2πr</strong> | Área do círculo: <strong>A = πr²</strong> | Coroa circular: <strong>A = π(R² − r²)</strong> | Setor de ângulo θ: <strong>A = (θ/360)·πr²</strong> | π ≈ 3,14 (ou 22/7 quando o exercício pedir) | 1 ha = 10.000 m² | 1 cm² = 0,0001 m²</div>
+            <details class="ds-collapsible">
+              <summary>⚠️ Erros comuns &amp; pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">O erro mais comum é <strong>usar o diâmetro como se fosse o raio</strong> — sempre divida o diâmetro por 2 (r = d/2). Em números com vírgula, <strong>erre o quadrado, não o raio</strong>: (0,8)² = 0,64, e não 1,6. Na coroa circular, <strong>subtraia as áreas</strong> (πR² − πr²) — nunca multiplique π apenas pela largura do anel. Um segundo erro clássico: trocar os papéis de πr² e 2πr (área não é comprimento!). E note que, ao dobrar o raio, a área <strong>quadruplica</strong>, porque π(2r)² = 4πr².</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Uma mesa redonda de raio 0,8 m tem área πr² = 3·(0,8)² = <strong>1,92 m²</strong>. E uma pista circular de raio 50 m (π = 3,14) tem circunferência 314 m; 4 voltas somam <strong>1.256 m</strong>.</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>✅ Checklist de Preparação</h2>
+            <ul>
+              <li>Sei classificar uma sequência em PA ou PG ao reconhecer a regularidade</li>
+              <li>Calculo o termo geral de PA (aₙ) e de PG (aₙ = a₁·qⁿ⁻¹)</li>
+              <li>Determino a razão de uma PA (r) e de uma PG (q)</li>
+              <li>Uso Sₙ = (a₁ + aₙ)·n/2 na PA e Sₙ = a₁(qⁿ − 1)/(q − 1) na PG</li>
+              <li>Encontro o termo intermediário: média na PA, raiz do produto na PG</li>
+              <li>Distingo proporção direta de inversa e aplico a regra de três corretamente</li>
+              <li>Resolvo problemas de escala de mapa e velocidade média</li>
+              <li>Calculo área de círculo, comprimento de circunferência e coroa circular</li>
+              <li>Converto diâmetro em raio e metro quadrado em hectare</li>
+            </ul>
+            <div class="ds-highlight ds-highlight--formula" style="margin-top: var(--space-4);">
+              Dica final: comece sempre identificando o TIPO de problema — é sequência (PA ou PG?), é razão/proporção ou é geometria? Em PA e PG, o primeiro passo é sempre achar a razão e o primeiro termo; em proporção, é montar a regra de três; em geometria, é desenhar a figura e marcar o que é raio e o que é diâmetro. Unifique as unidades antes de calcular.
+            </div>
+          </section>
+        </div>
+      </article>
+    </section>
+
+    <section id="quiz" class="ds-section" aria-label="Sessão de Quiz" hidden>
+      <div class="ds-quiz-container">
+        <article class="ds-question-card ds-card" id="current-question" aria-live="polite">
+          <div class="ds-options" role="radiogroup" aria-label="Alternativas">
+          </div>
+          <div class="ds-feedback-panel" id="quiz-feedback" aria-live="assertive" hidden></div>
+          <div style="text-align: right; margin-top: var(--space-6);">
+            <button class="ds-btn ds-btn--primary" id="quiz-next" disabled>Próxima Questão</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="simulado" class="ds-section" aria-label="Sessão de Simulado" hidden>
+      <div class="ds-exam-panel">
+        <div class="ds-exam-info">
+          <time class="ds-timer-display" id="exam-timer" aria-live="off">45:00</time>
+          <p style="font-size: var(--fs-sm); color: var(--ds-text-light); margin: 0;">Tempo restante</p>
+        </div>
+        <nav class="ds-question-nav" id="question-navigator" aria-label="Navegação entre questões"></nav>
+        <div class="ds-exam-actions">
+          <button class="ds-btn ds-btn--secondary" id="exam-pause">Pausar</button>
+          <button class="ds-btn ds-btn--primary" id="exam-finish">Finalizar</button>
+        </div>
+      </div>
+
+      <div class="ds-exam-content" style="margin-top: var(--space-8); padding-bottom: var(--space-12);">
+        <article class="ds-question-card ds-card" id="exam-question-view">
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/app.js" type="module"></script>
+</body>
+</html>

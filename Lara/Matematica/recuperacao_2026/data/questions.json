@@ -1,0 +1,2025 @@
+{
+  "serie": "Primeiro Ano do Ensino Médio",
+  "disciplina": "Matemática",
+  "assuntos": [
+    "Progressão Aritmética",
+    "Progressão Geométrica",
+    "Razão e Proporção",
+    "Geometria Plana Circular"
+  ],
+  "questoes": [
+    {
+      "id": 1,
+      "assunto": "Progressão Aritmética",
+      "enunciado": "Em uma sequência de plantio em linha reta, a primeira árvore está a 10 metros do ponto de referência, e cada árvore seguinte é plantada a 4 metros de distância da anterior. Se a última árvore está a 38 metros do ponto de referência, a quantidade total de árvores que foram plantadas é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "8.",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "9.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "10.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "11.",
+          "correta": false
+        }
+      ],
+      "explicacao": "Esta é uma PA de razão 4 (10, 14, 18, ...). Pelo termo geral aₙ = a₁ + (n−1)·r: 38 = 10 + (n−1)·4 → 4(n−1) = 28 → n−1 = 7 → n = 8. Foram plantadas 8 árvores (10, 14, 18, 22, 26, 30, 34, 38)."
+    },
+    {
+      "id": 2,
+      "assunto": "Progressão Aritmética",
+      "enunciado": "Três termos consecutivos formam uma PA: o primeiro termo é 10, o segundo termo é x e o terceiro termo é 22. O valor da variável x deve ser igual a",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "12.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "14.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "16.",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "18.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "20.",
+          "correta": false
+        }
+      ],
+      "explicacao": "Em uma PA, o termo intermediário é a média aritmética dos vizinhos: x = (10 + 22) / 2 = 16. A razão da PA é 6."
+    },
+    {
+      "id": 3,
+      "assunto": "Progressão Aritmética",
+      "enunciado": "Uma fábrica produziu 150 peças no primeiro dia de funcionamento e planeja aumentar essa produção em 12 peças a cada dia. A quantidade de peças que serão produzidas no 10º dia será de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "248.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "258.",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "264.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "270.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "278.",
+          "correta": false
+        }
+      ],
+      "explicacao": "PA com a₁ = 150 e r = 12. No 10º dia: a₁₀ = 150 + (10−1)·12 = 150 + 108 = 258 peças. Cuidado: são 9 intervalos entre o 1º e o 10º dia, não 10."
+    },
+    {
+      "id": 4,
+      "assunto": "Progressão Aritmética",
+      "enunciado": "Um atleta faz uma série de abdominais na qual realiza 15 repetições no primeiro dia, 18 repetições no segundo dia, 21 repetições no terceiro dia, e assim sucessivamente, durante 10 dias. O total de repetições realizadas ao final dos 10 dias foi de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "235.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "255.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "270.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "285.",
+          "correta": true
+        },
+        {
+          "letra": "E",
+          "texto": "300.",
+          "correta": false
+        }
+      ],
+      "explicacao": "PA com a₁ = 15 e r = 3. O 10º termo é a₁₀ = 15 + 9·3 = 42. A soma dos 10 termos é S₁₀ = (a₁ + a₁₀)·n/2 = (15 + 42)·10/2 = 285 repetições."
+    },
+    {
+      "id": 5,
+      "assunto": "Progressão Aritmética",
+      "enunciado": "Uma torre de blocos é montada de forma decrescente: o topo tem 40 blocos, a fileira logo abaixo tem 37 blocos, a seguinte tem 34 blocos, e assim por diante. A razão dessa progressão aritmética é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "- 4.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "- 3.",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "3.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "4.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "40.",
+          "correta": false
+        }
+      ],
+      "explicacao": "A razão é a diferença entre termos consecutivos: 37 − 40 = −3 (e 34 − 37 = −3). Como a sequência é decrescente, a razão é negativa."
+    },
+    {
+      "id": 6,
+      "assunto": "Progressão Aritmética",
+      "enunciado": "Em uma campanha de vendas, uma loja vendeu 120 ingressos no primeiro dia, 135 no segundo dia, 150 no terceiro dia, e essa venda diária continua crescendo nessa mesma progressão aritmética. O dia em que a venda diária atingirá exatamente 210 ingressos será o",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5º.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "6º.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "7º.",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "8º.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "9º.",
+          "correta": false
+        }
+      ],
+      "explicacao": "PA com a₁ = 120 e r = 15. Queremos aₙ = 210: 210 = 120 + (n−1)·15 → 90 = 15(n−1) → n−1 = 6 → n = 7. Logo, no 7º dia a venda atinge 210 ingressos."
+    },
+    {
+      "id": 7,
+      "assunto": "Progressão Aritmética",
+      "enunciado": "Em uma progressão aritmética de primeiro termo 5 e razão 3, o 10º termo da sequência é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "32.",
+          "correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "35.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "30.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "33.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "38.",
+          "correta": false
+        }
+      ],
+      "explicacao": "a₁₀ = a₁ + (n−1)·r = 5 + 9·3 = 5 + 27 = 32. A sequência é 5, 8, 11, 14, ... e o 10º termo é 32."
+    },
+    {
+      "id": 8,
+      "assunto": "Progressão Aritmética",
+      "enunciado": "A soma dos 10 primeiros termos da progressão aritmética 2, 5, 8, 11, ... é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "140.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "155.",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "160.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "150.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "170.",
+          "correta": false
+        }
+      ],
+      "explicacao": "a₁ = 2, r = 3 e a₁₀ = 2 + 9·3 = 29. Usando Sₙ = (a₁ + aₙ)·n/2: S₁₀ = (2 + 29)·10/2 = 31·5 = 155."
+    },
+    {
+      "id": 9,
+      "assunto": "Progressão Aritmética",
+      "enunciado": "Em uma progressão aritmética, o primeiro termo é 10 e o sétimo termo é 28. A razão dessa PA é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "4.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "3.",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "5.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "6.",
+          "correta": false
+        }
+      ],
+      "explicacao": "r = (a₇ − a₁)/(n − 1) = (28 − 10)/(7 − 1) = 18/6 = 3. Conferindo: 10, 13, 16, 19, 22, 25, 28."
+    },
+    {
+      "id": 10,
+      "assunto": "Progressão Aritmética",
+      "enunciado": "Uma progressão aritmética tem 12 termos, o primeiro deles é 5 e o último é 38. A razão dessa PA é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "5.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "4.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "3.",
+          "correta": true
+        },
+        {
+          "letra": "E",
+          "texto": "6.",
+          "correta": false
+        }
+      ],
+      "explicacao": "r = (a₁₂ − a₁)/(12 − 1) = (38 − 5)/11 = 33/11 = 3. São 11 intervalos entre o primeiro e o último termo."
+    },
+    {
+      "id": 11,
+      "assunto": "Progressão Aritmética",
+      "enunciado": "Três números consecutivos formam uma progressão aritmética: o primeiro é 4, o segundo é x e o terceiro é 14. O valor de x é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "7.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "8.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "11.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "10.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "9.",
+          "correta": true
+        }
+      ],
+      "explicacao": "O termo intermediário é a média dos vizinhos: x = (4 + 14)/2 = 9. A PA é 4, 9, 14 (razão 5)."
+    },
+    {
+      "id": 12,
+      "assunto": "Progressão Aritmética",
+      "enunciado": "Uma PA tem primeiro termo 100 e razão −5. O 10º termo dessa sequência é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "55.",
+          "correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "50.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "45.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "60.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "65.",
+          "correta": false
+        }
+      ],
+      "explicacao": "a₁₀ = a₁ + (n−1)·r = 100 + 9·(−5) = 100 − 45 = 55. A PA é decrescente: 100, 95, 90, ..."
+    },
+    {
+      "id": 13,
+      "assunto": "Progressão Aritmética",
+      "enunciado": "Um serviço de entrega cobra R$ 15,00 pela primeira entrega e R$ 4,00 a mais em cada entrega seguinte. O valor cobrado pela 8ª entrega é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 39,00.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 43,00.",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 47,00.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 40,00.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "R$ 51,00.",
+          "correta": false
+        }
+      ],
+      "explicacao": "PA com a₁ = 15 e r = 4. a₈ = 15 + 7·4 = 15 + 28 = 43. Logo, R$ 43,00."
+    },
+    {
+      "id": 14,
+      "assunto": "Progressão Aritmética",
+      "enunciado": "A soma dos 20 primeiros números pares positivos é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "400.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "440.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "420.",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "410.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "380.",
+          "correta": false
+        }
+      ],
+      "explicacao": "É a PA 2, 4, 6, ..., 40, com a₁ = 2, r = 2 e a₂₀ = 40. S₂₀ = (2 + 40)·20/2 = 42·10 = 420."
+    },
+    {
+      "id": 15,
+      "assunto": "Progressão Aritmética",
+      "enunciado": "Em uma progressão aritmética, o terceiro termo é 13 e o sétimo termo é 29. A razão dessa PA é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "2.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "5.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "4.",
+          "correta": true
+        },
+        {
+          "letra": "E",
+          "texto": "6.",
+          "correta": false
+        }
+      ],
+      "explicacao": "r = (a₇ − a₃)/(7 − 3) = (29 − 13)/4 = 16/4 = 4. Conferindo a partir de a₃ = 13: 13, 17, 21, 25, 29."
+    },
+    {
+      "id": 16,
+      "assunto": "Progressão Aritmética",
+      "enunciado": "A população de uma cidade cresce segundo uma progressão aritmética: 12.000 habitantes no primeiro ano, 12.500 no segundo, 13.000 no terceiro, e assim por diante. Qual a população estimada no 10º ano?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "16.000.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "15.500.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "17.000.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "16.250.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "16.500.",
+          "correta": true
+        }
+      ],
+      "explicacao": "PA com a₁ = 12.000 e r = 500. a₁₀ = 12.000 + 9·500 = 12.000 + 4.500 = 16.500 habitantes."
+    },
+    {
+      "id": 17,
+      "assunto": "Progressão Aritmética",
+      "enunciado": "O termo geral de uma progressão aritmética é dado por aₙ = 3n + 7. O valor do 15º termo dessa PA é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "52.",
+          "correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "45.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "48.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "50.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "55.",
+          "correta": false
+        }
+      ],
+      "explicacao": "Basta substituir n = 15: a₁₅ = 3·15 + 7 = 45 + 7 = 52."
+    },
+    {
+      "id": 18,
+      "assunto": "Progressão Aritmética",
+      "enunciado": "A soma dos n primeiros termos de uma progressão aritmética é dada por S(n) = 5n² + 3n. A razão dessa PA é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "8.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "10.",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "5.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "12.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "6.",
+          "correta": false
+        }
+      ],
+      "explicacao": "O n-ésimo termo é a diferença S(n) − S(n−1). Calculando: S(n) − S(n−1) = (5n² + 3n) − [5(n−1)² + 3(n−1)] = 10n − 2. Esse é o termo geral, cuja razão é 10."
+    },
+    {
+      "id": 19,
+      "assunto": "Progressão Aritmética",
+      "enunciado": "Em uma progressão aritmética, o quinto termo é 21 e o sétimo termo é 31. O sexto termo é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "25.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "27.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "26.",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "24.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "28.",
+          "correta": false
+        }
+      ],
+      "explicacao": "Do 5º ao 7º termo a razão é (31 − 21)/2 = 5. Logo a₆ = 21 + 5 = 26 (ou, de forma equivalente, a₆ = (a₅ + a₇)/2 = 26)."
+    },
+    {
+      "id": 20,
+      "assunto": "Progressão Aritmética",
+      "enunciado": "Em uma horta, as fileiras de plantas são formadas em progressão aritmética: a primeira fileira tem 8 plantas, a segunda tem 11, a terceira tem 14, e assim por diante. Quantas plantas há na 20ª fileira?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "58.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "62.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "68.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "65.",
+          "correta": true
+        },
+        {
+          "letra": "E",
+          "texto": "70.",
+          "correta": false
+        }
+      ],
+      "explicacao": "PA com a₁ = 8 e r = 3. a₂₀ = 8 + 19·3 = 8 + 57 = 65 plantas."
+    },
+    {
+      "id": 21,
+      "assunto": "Progressão Geométrica",
+      "enunciado": "Um atleta decide aumentar sua meta diária de flexões em padrão geométrico: faz 2 flexões no 1º dia, 4 no 2º dia, 8 no 3º dia, e assim por diante, até o 6º dia de treinamento. O total acumulado de flexões feitas do 1º ao 6º dia foi de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "62.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "64.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "126.",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "128.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "252.",
+          "correta": false
+        }
+      ],
+      "explicacao": "PG com a₁ = 2 e q = 2: os termos são 2, 4, 8, 16, 32, 64. A soma é 2 + 4 + 8 + 16 + 32 + 64 = 126 flexões. (252 seria apenas o 6º termo.)"
+    },
+    {
+      "id": 22,
+      "assunto": "Progressão Geométrica",
+      "enunciado": "Três números positivos formam, nesta ordem, uma Progressão Geométrica. Se o primeiro termo é x, o segundo termo é 6 e o terceiro termo é 18, o valor da variável x será",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2.",
+          "correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "3.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "4.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "6.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "12.",
+          "correta": false
+        }
+      ],
+      "explicacao": "Na PG, o termo intermediário ao quadrado é igual ao produto dos vizinhos: 6² = 18x → 36 = 18x → x = 2. Conferindo: 2, 6, 18 tem razão 3."
+    },
+    {
+      "id": 23,
+      "assunto": "Progressão Geométrica",
+      "enunciado": "Um medicamento aplicado na corrente sanguínea tem sua concentração reduzida à metade a cada 2 horas. Se a dose inicial administrada foi de 80 mg, a quantidade de miligramas desse princípio ativo presente no sangue após 6 horas será de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0 mg.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "10 mg.",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "20 mg.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "30 mg.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "40 mg.",
+          "correta": false
+        }
+      ],
+      "explicacao": "É uma PG de razão 1/2: 80 → 40 (2 h) → 20 (4 h) → 10 (6 h). Após 6 horas restam 10 mg, ou seja, a₄ = 80·(1/2)³ = 10."
+    },
+    {
+      "id": 24,
+      "assunto": "Progressão Geométrica",
+      "enunciado": "Uma cultura de células inicia com 3 células e triplica a cada hora. Se em um determinado momento a cultura atinge 243 células, o número total de termos (n) nessa progressão até atingir essa quantidade será de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "4.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "5.",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "6.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "7.",
+          "correta": false
+        }
+      ],
+      "explicacao": "PG com a₁ = 3 e q = 3: 3, 9, 27, 81, 243. O valor 243 é o 5º termo, logo n = 5."
+    },
+    {
+      "id": 25,
+      "assunto": "Progressão Geométrica",
+      "enunciado": "Em uma progressão geométrica de primeiro termo 2 e razão 3, o 6º termo é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "162.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "512.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "324.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "243.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "486.",
+          "correta": true
+        }
+      ],
+      "explicacao": "a₆ = a₁·qⁿ⁻¹ = 2·3⁵ = 2·243 = 486. A sequência é 2, 6, 18, 54, 162, 486."
+    },
+    {
+      "id": 26,
+      "assunto": "Progressão Geométrica",
+      "enunciado": "A soma dos 8 primeiros termos da progressão geométrica 1, 2, 4, 8, 16, ... é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "255.",
+          "correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "128.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "256.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "254.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "511.",
+          "correta": false
+        }
+      ],
+      "explicacao": "Soma de PG com a₁ = 1 e q = 2: S₈ = a₁·(qⁿ − 1)/(q − 1) = (2⁸ − 1)/(2 − 1) = 256 − 1 = 255. Equivalentemente, 1 + 2 + 4 + ... + 128 = 255."
+    },
+    {
+      "id": 27,
+      "assunto": "Progressão Geométrica",
+      "enunciado": "Em uma progressão geométrica, o segundo termo é 6 e o terceiro termo é 18. O primeiro termo dessa PG é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "2.",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "4.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "9.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "12.",
+          "correta": false
+        }
+      ],
+      "explicacao": "A razão é q = 18/6 = 3. Como a₂ = a₁·q, temos 6 = a₁·3 → a₁ = 2. Conferindo: 2, 6, 18, 54."
+    },
+    {
+      "id": 28,
+      "assunto": "Progressão Geométrica",
+      "enunciado": "Uma colônia de bactérias dobra de tamanho a cada hora. Se inicialmente há 5 bactérias, quantas haverá após 4 horas?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "40.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "60.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "80.",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "160.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "320.",
+          "correta": false
+        }
+      ],
+      "explicacao": "PG com a₁ = 5 e q = 2: a₅ = 5·2⁴ = 5·16 = 80 bactérias."
+    },
+    {
+      "id": 29,
+      "assunto": "Progressão Geométrica",
+      "enunciado": "A soma dos 5 primeiros termos de uma progressão geométrica é 62 e a razão é 2. O primeiro termo dessa PG é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "4.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "3.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "2.",
+          "correta": true
+        },
+        {
+          "letra": "E",
+          "texto": "6.",
+          "correta": false
+        }
+      ],
+      "explicacao": "S₅ = a₁·(2⁵ − 1)/(2 − 1) = 31a₁. Como S₅ = 62, temos a₁ = 62/31 = 2. Conferindo: 2 + 4 + 8 + 16 + 32 = 62."
+    },
+    {
+      "id": 30,
+      "assunto": "Progressão Geométrica",
+      "enunciado": "Em uma progressão geométrica de razão 1/2, o primeiro termo é 64. O sétimo termo dessa PG é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "32.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "2.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "4.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "8.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "1.",
+          "correta": true
+        }
+      ],
+      "explicacao": "a₇ = a₁·qⁿ⁻¹ = 64·(1/2)⁶ = 64/64 = 1. A sequência é 64, 32, 16, 8, 4, 2, 1."
+    },
+    {
+      "id": 31,
+      "assunto": "Progressão Geométrica",
+      "enunciado": "Um investimento de R$ 1.000,00 rende 10% ao mês em regime de juros compostos. Qual será o valor do investimento após 2 meses?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 1.210,00.",
+          "correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 1.200,00.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 1.220,00.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 1.100,00.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "R$ 1.230,00.",
+          "correta": false
+        }
+      ],
+      "explicacao": "PG com a₁ = 1000 e q = 1,1: a₃ = 1000·(1,1)² = 1000·1,21 = R$ 1.210,00. Nos juros compostos, os juros incidem sobre o valor já atualizado."
+    },
+    {
+      "id": 32,
+      "assunto": "Progressão Geométrica",
+      "enunciado": "O termo geral de uma progressão geométrica é dado por aₙ = 3·2ⁿ⁻¹. O valor do 6º termo dessa PG é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "48.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "96.",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "64.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "32.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "192.",
+          "correta": false
+        }
+      ],
+      "explicacao": "a₆ = 3·2⁵ = 3·32 = 96. Conferindo a sequência: 3, 6, 12, 24, 48, 96."
+    },
+    {
+      "id": 33,
+      "assunto": "Progressão Geométrica",
+      "enunciado": "Em uma progressão geométrica, o primeiro termo é 4 e o quinto termo é 324. A razão dessa PG é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "4.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "3.",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "5.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "6.",
+          "correta": false
+        }
+      ],
+      "explicacao": "a₅ = a₁·q⁴ → 324 = 4·q⁴ → q⁴ = 81 → q = 3. Conferindo: 4, 12, 36, 108, 324."
+    },
+    {
+      "id": 34,
+      "assunto": "Progressão Geométrica",
+      "enunciado": "Três números em progressão geométrica são 2, x e 18. O valor de x é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "5.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "8.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "6.",
+          "correta": true
+        },
+        {
+          "letra": "E",
+          "texto": "9.",
+          "correta": false
+        }
+      ],
+      "explicacao": "x² = 2·18 = 36 → x = 6 (a PG é 2, 6, 18, com razão 3)."
+    },
+    {
+      "id": 35,
+      "assunto": "Progressão Geométrica",
+      "enunciado": "A sequência 3, 6, 12, 24, 48, ... é uma progressão geométrica de razão 2. O 10º termo dessa PG é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "768.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "1024.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "2048.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "512.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "1536.",
+          "correta": true
+        }
+      ],
+      "explicacao": "a₁₀ = a₁·qⁿ⁻¹ = 3·2⁹ = 3·512 = 1536."
+    },
+    {
+      "id": 36,
+      "assunto": "Progressão Geométrica",
+      "enunciado": "Uma progressão geométrica tem primeiro termo 2 e razão 3. A soma dos seus 5 primeiros termos é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "242.",
+          "correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "120.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "160.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "486.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "244.",
+          "correta": false
+        }
+      ],
+      "explicacao": "S₅ = a₁·(qⁿ − 1)/(q − 1) = 2·(3⁵ − 1)/(3 − 1) = 2·242/2 = 242. Conferindo: 2 + 6 + 18 + 54 + 162 = 242."
+    },
+    {
+      "id": 37,
+      "assunto": "Razão e Proporção",
+      "enunciado": "Um trabalhador recebe R$ 150,00 por 6 horas de trabalho. Mantendo-se o mesmo valor por hora, a quantia que esse trabalhador deverá receber se trabalhar 10 horas será de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 200,00.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 225,00.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 250,00.",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 300,00.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "R$ 350,00.",
+          "correta": false
+        }
+      ],
+      "explicacao": "Valor por hora: 150/6 = R$ 25,00. Em 10 horas: 25·10 = R$ 250,00. É uma proporção direta (horas e pagamento crescem juntos)."
+    },
+    {
+      "id": 38,
+      "assunto": "Razão e Proporção",
+      "enunciado": "Para preparar 15 biscoitos, um confeiteiro utiliza 300 gramas de farinha de trigo. Quantos gramas de farinha serão necessários para preparar 45 biscoitos, mantendo a mesma proporção?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "450 g.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "600 g.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "750 g.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "900 g.",
+          "correta": true
+        },
+        {
+          "letra": "E",
+          "texto": "1 200 g.",
+          "correta": false
+        }
+      ],
+      "explicacao": "Regra de três: 300 g / 15 biscoitos = x / 45 biscoitos → x = 300·45/15 = 900 g. A quantidade de farinha é diretamente proporcional ao número de biscoitos."
+    },
+    {
+      "id": 39,
+      "assunto": "Razão e Proporção",
+      "enunciado": "Uma máquina de impressão produz 500 páginas em 10 minutos de funcionamento contínuo. A quantidade de páginas que essa máquina imprimirá em 24 minutos será de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "1 000.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "1 050.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "1 100.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "1 200.",
+          "correta": true
+        },
+        {
+          "letra": "E",
+          "texto": "1 500.",
+          "correta": false
+        }
+      ],
+      "explicacao": "Ritmo: 500/10 = 50 páginas por minuto. Em 24 minutos: 50·24 = 1.200 páginas."
+    },
+    {
+      "id": 40,
+      "assunto": "Razão e Proporção",
+      "enunciado": "Para pintar uma parede de uma escola, são necessários 3 litros de tinta para cobrir uma área de 12 m². A quantidade de litros de tinta que serão necessários para pintar uma área de 40 m² com o mesmo rendimento será de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "8,0.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "8,5.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "9,0.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "9,5.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "10,0.",
+          "correta": true
+        }
+      ],
+      "explicacao": "Regra de três: 3 L / 12 m² = x / 40 m² → x = 3·40/12 = 10 litros. Cada m² exige 0,25 L, e 40·0,25 = 10 L."
+    },
+    {
+      "id": 41,
+      "assunto": "Razão e Proporção",
+      "enunciado": "A razão entre 15 e 20 é",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "4/3.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "3/4.",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "3/5.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "5/3.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "15.",
+          "correta": false
+        }
+      ],
+      "explicacao": "a/b = 15/20 = 3/4 = 0,75. Note que inverter a ordem inverte o valor da razão."
+    },
+    {
+      "id": 42,
+      "assunto": "Razão e Proporção",
+      "enunciado": "Um carro percorre 240 km utilizando 3 litros de gasolina. Quantos quilômetros esse carro percorre com 7 litros de gasolina, mantendo o mesmo consumo?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "480 km.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "630 km.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "560 km.",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "700 km.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "420 km.",
+          "correta": false
+        }
+      ],
+      "explicacao": "Consumo: 240/3 = 80 km por litro. Com 7 litros: 80·7 = 560 km. Distância e volume são diretamente proporcionais."
+    },
+    {
+      "id": 43,
+      "assunto": "Razão e Proporção",
+      "enunciado": "Em um mapa na escala 1:200.000, a distância entre duas cidades é de 3,5 cm. Qual é a distância real, em quilômetros, entre essas cidades?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,7 km.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "70 km.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "3,5 km.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "7 km.",
+          "correta": true
+        },
+        {
+          "letra": "E",
+          "texto": "700 km.",
+          "correta": false
+        }
+      ],
+      "explicacao": "Distância real = distância no mapa × denominador da escala = 3,5 × 200.000 = 700.000 cm = 7.000 m = 7 km."
+    },
+    {
+      "id": 44,
+      "assunto": "Razão e Proporção",
+      "enunciado": "Se 4 máquinas produzem 120 peças em 3 horas, quantas peças 6 máquinas produzem no mesmo tempo de 3 horas?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "150.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "240.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "200.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "160.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "180.",
+          "correta": true
+        }
+      ],
+      "explicacao": "Produção por máquina: 120/4 = 30 peças. Com 6 máquinas: 30·6 = 180 peças. No mesmo tempo, mais máquinas significa mais produção (proporção direta)."
+    },
+    {
+      "id": 45,
+      "assunto": "Razão e Proporção",
+      "enunciado": "Uma solução aquosa tem 20 gramas de sal dissolvidos em 500 mL de solução. Quantos gramas de sal há em 1,5 L dessa mesma solução?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "60 g.",
+          "correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "50 g.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "40 g.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "75 g.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "90 g.",
+          "correta": false
+        }
+      ],
+      "explicacao": "Concentração: 20/500 = 0,04 g por mL. Como 1,5 L = 1.500 mL, a quantidade de sal é 0,04·1.500 = 60 g."
+    },
+    {
+      "id": 46,
+      "assunto": "Razão e Proporção",
+      "enunciado": "Um tanque recebe água a uma vazão constante de 12 litros por hora. Quanto tempo, em horas, o tanque leva para encher completamente, sabendo que seu volume é de 96 litros?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "6 horas.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "8 horas.",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "10 horas.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "12 horas.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "4 horas.",
+          "correta": false
+        }
+      ],
+      "explicacao": "Tempo = volume/vazão = 96/12 = 8 horas."
+    },
+    {
+      "id": 47,
+      "assunto": "Razão e Proporção",
+      "enunciado": "Em uma escola, há 3 meninas para cada 2 meninos. Se a turma tem 40 alunos ao todo, quantas meninas há na turma?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "20.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "22.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "24.",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "26.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "30.",
+          "correta": false
+        }
+      ],
+      "explicacao": "Cada grupo de 5 alunos tem 3 meninas. Como 40/5 = 8 grupos, o número de meninas é 3·8 = 24 (e meninos são 2·8 = 16)."
+    },
+    {
+      "id": 48,
+      "assunto": "Razão e Proporção",
+      "enunciado": "Um trem percorre 300 km em 4 horas. Qual é a velocidade média, em km/h, desse trem?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "60 km/h.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "90 km/h.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "80 km/h.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "75 km/h.",
+          "correta": true
+        },
+        {
+          "letra": "E",
+          "texto": "120 km/h.",
+          "correta": false
+        }
+      ],
+      "explicacao": "v = distância/tempo = 300/4 = 75 km/h."
+    },
+    {
+      "id": 49,
+      "assunto": "Razão e Proporção",
+      "enunciado": "Uma garrafa de refrigerante de 2,1 L tem o mesmo volume que um certo número de latinhas de 350 mL. Quantas latinhas equivalem a uma garrafa?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "10.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "7.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "8.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "6.",
+          "correta": true
+        }
+      ],
+      "explicacao": "2,1 L = 2.100 mL. Razão: 2.100/350 = 6 latinhas."
+    },
+    {
+      "id": 50,
+      "assunto": "Geometria Plana Circular",
+      "enunciado": "Uma mesa redonda tem um raio de 0,8 m. Adotando π = 3, a área da superfície dessa mesa será de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,64 m².",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "1,92 m².",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "2,4 m².",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "3,84 m².",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "4,8 m².",
+          "correta": false
+        }
+      ],
+      "explicacao": "Área do círculo: A = πr² = 3·(0,8)² = 3·0,64 = 1,92 m². O quadrado do raio (0,64) sozinho é apenas a área do quadrado inscrito."
+    },
+    {
+      "id": 51,
+      "assunto": "Geometria Plana Circular",
+      "enunciado": "Um canteiro circular possui diâmetro igual a 6 metros. Utilizando π = 3,14, a área desse canteiro é de",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "9,42 m².",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "18,84 m².",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "28,26 m².",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "56,52 m².",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "113,04 m².",
+          "correta": false
+        }
+      ],
+      "explicacao": "Primeiro converta diâmetro em raio: r = 6/2 = 3 m. A = πr² = 3,14·9 = 28,26 m². Usar o diâmetro direto na fórmula daria o quádruplo do valor correto."
+    },
+    {
+      "id": 52,
+      "assunto": "Geometria Plana Circular",
+      "enunciado": "Uma pista de atletismo circular possui um raio de 50 metros. Um atleta dá 4 voltas completas nessa pista. A distância total aproximada percorrida pelo atleta foi de (Considere π = 3,14)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "314 m.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "628 m.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "1 256 m.",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "2 512 m.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "31 400 m.",
+          "correta": false
+        }
+      ],
+      "explicacao": "Comprimento da circunferência: C = 2πr = 2·3,14·50 = 314 m. Em 4 voltas: 314·4 = 1.256 m."
+    },
+    {
+      "id": 53,
+      "assunto": "Geometria Plana Circular",
+      "enunciado": "Uma prefeitura decide construir uma pista de caminhada em formato de coroa circular ao redor de um canteiro central circular. O raio da circunferência externa da pista mede 20 metros, e o raio da circunferência interna (limite do canteiro) mede 12 metros. Para o piso, deseja-se aplicar um revestimento que custa R$ 40,00 por metro quadrado. O custo total para revestir toda a pista de caminhada será de (Considere π = 3)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "R$ 3 840,00.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "R$ 7 680,00.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "R$ 15 360,00.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "R$ 30 720,00.",
+          "correta": true
+        },
+        {
+          "letra": "E",
+          "texto": "R$ 48 000,00.",
+          "correta": false
+        }
+      ],
+      "explicacao": "Área da coroa circular: A = π(R² − r²) = 3·(20² − 12²) = 3·(400 − 144) = 3·256 = 768 m². Custo: 768·40 = R$ 30.720,00. (Multiplicar π apenas pela largura da pista daria um valor errado.)"
+    },
+    {
+      "id": 54,
+      "assunto": "Geometria Plana Circular",
+      "enunciado": "A área de um círculo de raio 10 metros é (Considere π = 3,14)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "314 m².",
+          "correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "62,8 m².",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "31,4 m².",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "628 m².",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "100 m².",
+          "correta": false
+        }
+      ],
+      "explicacao": "A = πr² = 3,14·10² = 3,14·100 = 314 m²."
+    },
+    {
+      "id": 55,
+      "assunto": "Geometria Plana Circular",
+      "enunciado": "O comprimento da circunferência de um círculo cujo diâmetro mede 20 cm é (Considere π = 3,14)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "15,7 cm.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "62,8 cm.",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "31,4 cm.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "125,6 cm.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "314 cm.",
+          "correta": false
+        }
+      ],
+      "explicacao": "r = 20/2 = 10 cm. C = 2πr = 2·3,14·10 = 62,8 cm."
+    },
+    {
+      "id": 56,
+      "assunto": "Geometria Plana Circular",
+      "enunciado": "A área de um círculo é 100π cm². O raio desse círculo mede",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "5 cm.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "20 cm.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "10 cm.",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "50 cm.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "100 cm.",
+          "correta": false
+        }
+      ],
+      "explicacao": "A = πr² = 100π → r² = 100 → r = 10 cm (a área do círculo de raio 10 é π·10² = 100π)."
+    },
+    {
+      "id": 57,
+      "assunto": "Geometria Plana Circular",
+      "enunciado": "Se o raio de um círculo dobra de tamanho, o que acontece com sua área?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Permanece igual.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Dobra.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Triplica.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Quadruplica.",
+          "correta": true
+        },
+        {
+          "letra": "E",
+          "texto": "Reduz à metade.",
+          "correta": false
+        }
+      ],
+      "explicacao": "Como A = πr², ao dobrar o raio a área passa a ser π·(2r)² = 4πr², ou seja, o QUÁDRUPLO da área original. Esse é o motivo de a área crescer mais rápido que o raio."
+    },
+    {
+      "id": 58,
+      "assunto": "Geometria Plana Circular",
+      "enunciado": "Um setor circular de 90° tem raio 10 cm. A área desse setor é (Considere π = 3,14)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "9,42 cm².",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "25,12 cm².",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "157 cm².",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "314 cm².",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "78,5 cm².",
+          "correta": true
+        }
+      ],
+      "explicacao": "O setor de 90° é um quarto do círculo completo. A = (90/360)·π·r² = (1/4)·3,14·100 = 78,5 cm²."
+    },
+    {
+      "id": 59,
+      "assunto": "Geometria Plana Circular",
+      "enunciado": "Quantos metros de arame são necessários para cercar um terreno circular de raio 7 metros? (Considere π = 22/7)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "44 m.",
+          "correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "22 m.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "14 m.",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "88 m.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "49 m.",
+          "correta": false
+        }
+      ],
+      "explicacao": "C = 2πr = 2·(22/7)·7 = 44 m. Com π = 22/7 o resultado sai exato, sem aproximação."
+    },
+    {
+      "id": 60,
+      "assunto": "Geometria Plana Circular",
+      "enunciado": "Um anel (coroa circular) tem raio externo de 10 cm e raio interno de 6 cm. A área do anel é (Considere π = 3,14)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "64 cm².",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "200,96 cm².",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "125 cm².",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "706,5 cm².",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "314 cm².",
+          "correta": false
+        }
+      ],
+      "explicacao": "A = π(R² − r²) = 3,14·(100 − 36) = 3,14·64 = 200,96 cm². A área do anel é a diferença entre a área do círculo maior e a do menor."
+    },
+    {
+      "id": 61,
+      "assunto": "Geometria Plana Circular",
+      "enunciado": "Uma roda de diâmetro 60 cm percorre 942 cm em um movimento sem escorregar. Quantas voltas completas a roda deu? (Considere π = 3,14)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3 voltas.",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "4 voltas.",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "5 voltas.",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "6 voltas.",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "10 voltas.",
+          "correta": false
+        }
+      ],
+      "explicacao": "r = 60/2 = 30 cm. Cada volta percorre uma circunferência de C = 2πr = 2·3,14·30 = 188,4 cm. Número de voltas: 942/188,4 = 5."
+    }
+  ]
+}
