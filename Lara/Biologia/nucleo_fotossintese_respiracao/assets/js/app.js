@@ -444,12 +444,16 @@ const DS = {
 
   // Cada topic tem o seu proprio armazenamento de simulado: a chave e
   // escopada pelo path da pagina para nao misturar simulados entre topics.
-  examStorageKey() {
-    return `ds_exam_progress:${location.pathname}`;
+  // O path e normalizado (/topic/ e /topic/index.html sao a mesma pagina).
+  examTopicId() {
+    let path = location.pathname;
+    if (path.endsWith('/index.html')) path = path.slice(0, -'index.html'.length);
+    if (!path.endsWith('/')) path += '/';
+    return path;
   },
 
-  examTopicId() {
-    return location.pathname;
+  examStorageKey() {
+    return `ds_exam_progress:${this.examTopicId()}`;
   },
 
   readSavedExam() {

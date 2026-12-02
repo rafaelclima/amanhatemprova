@@ -70,7 +70,7 @@ section#simulado  → hidden by default, activated via JS
 
 **Como a retomada funciona**: o simulado persiste uma `seed` determinística (PRNG mulberry32) em `localStorage`, junto com a lista de IDs das questões sorteadas. Ao recarregar, `startExam({ resume: true })` reconstrói exatamente o mesmo simulado (mesma ordem, mesmas letras de alternativa) e reaplica as respostas. Se o banco de questões tiver mudado, a retomada é descartada e um simulado novo começa.
 
-**Chave de armazenamento por topic**: `localStorage` usa a chave `ds_exam_progress:<path da página>` — simulados de topics diferentes não se misturam. Nunca use a chave global `ds_exam_progress`.
+**Chave de armazenamento por topic**: `localStorage` usa a chave `ds_exam_progress:<path normalizado>` — simulados de topics diferentes não se misturam. O path é normalizado (`/topic/index.html` → `/topic/`), então as duas formas de acessar a mesma página compartilham o mesmo progresso. Nunca use a chave global `ds_exam_progress`.
 
 **Important**: Quiz/Simulado will not work when opened via `file://` protocol (CORS). The app shows a dev warning. Use a local HTTP server or GitHub Pages.
 
