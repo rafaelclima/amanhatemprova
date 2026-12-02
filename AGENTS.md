@@ -65,8 +65,12 @@ section#simulado  → hidden by default, activated via JS
 - 45-minute countdown timer with pause/resume
 - **10 questions** (shuffled order + shuffled alternatives on every page load) — simula uma prova real
 - Question navigator bar (numbered buttons)
-- Free navigation between questions; saves to `localStorage`
+- Free navigation between questions; **progress survives page reload** (answers, current question and remaining time are restored)
 - Results with per-subject breakdown, auto-finish when timer hits 0
+
+**Como a retomada funciona**: o simulado persiste uma `seed` determinística (PRNG mulberry32) em `localStorage`, junto com a lista de IDs das questões sorteadas. Ao recarregar, `startExam({ resume: true })` reconstrói exatamente o mesmo simulado (mesma ordem, mesmas letras de alternativa) e reaplica as respostas. Se o banco de questões tiver mudado, a retomada é descartada e um simulado novo começa.
+
+**Chave de armazenamento por topic**: `localStorage` usa a chave `ds_exam_progress:<path da página>` — simulados de topics diferentes não se misturam. Nunca use a chave global `ds_exam_progress`.
 
 **Important**: Quiz/Simulado will not work when opened via `file://` protocol (CORS). The app shows a dev warning. Use a local HTTP server or GitHub Pages.
 

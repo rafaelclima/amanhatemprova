@@ -7,7 +7,8 @@ const DS = {
   state: {
     currentSection: 'resumo',
     quiz: { index: 0, total: 0, answered: [], score: 0, locked: false },
-    exam: { timeLeft: 2700, timerId: null, answers: {}, currentIndex: 0, total: 0, paused: false }
+    exam: { timeLeft: 2700, timerId: null, answers: {}, currentIndex: 0, total: 0, paused: false, seed: null },
+    savedExam: null
   },
 
   init() {
@@ -97,12 +98,6 @@ const DS = {
     });
   },
 
-  finishExam() {
-    clearInterval(this.state.exam.timerId);
-    alert('Simulado finalizado! Em produção, redirecionaria para o painel de revisão.');
-    localStorage.removeItem('ds_exam_progress');
-  },
-
   // ========== QUIZ LOGIC ==========
   async initQuiz() {
     if (!document.getElementById('quiz')) return;
@@ -136,10 +131,23 @@ const DS = {
     document.body.appendChild(warn);
   },
 
-  shuffleArray(array) {
+  // PRNG deterministico (mulberry32): a mesma seed gera sempre o mesmo
+  // embaralhamento, o que permite reconstruir o simulado salvo.
+  makeRng(seed) {
+    let s = (seed >>> 0) || 1;
+    return () => {
+      s = (s + 0x6D2B79F5) >>> 0;
+      let t = s;
+      t = Math.imul(t ^ (t >>> 15), 1 | t);
+      t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t;
+      return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+    };
+  },
+
+  shuffleArray(array, rng = Math.random) {
     const arr = [...array];
     for (let i = arr.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
+      const j = Math.floor(rng() * (i + 1));
       [arr[i], arr[j]] = [arr[j], arr[i]];
     }
     return arr;
@@ -255,34 +263,38 @@ const DS = {
   async initExam() {
     if (!document.getElementById('simulado')) return;
     if (!this.questions) await this.loadQuestions();
-    this.startExam();
+    this.startExam({ resume: true });
   },
 
-  startExam() {
-    const shuffled = this.shuffleArray(this.questions).slice(0, 10);
+  startExam(options = {}) {
+    const saved = options.resume === true ? this.state.savedExam : null;
+    const seed = saved && typeof saved.seed === 'number'
+      ? saved.seed
+      : Math.floor(Math.random() * 0xFFFFFFFF);
+    const rng = this.makeRng(seed);
+
+    const shuffled = this.shuffleArray(this.questions, rng).slice(0, 10);
+
+    // So retoma o simulado salvo se o banco de questoes nao mudou.
+    const resumable = !!saved && Array.isArray(saved.questionIds)
+      && saved.questionIds.length === shuffled.length
+      && saved.questionIds.every((id, i) => id === shuffled[i].id);
+
     this.state.exam = {
       ...this.state.exam,
       questions: shuffled,
-      currentIndex: 0,
+      currentIndex: resumable ? Math.min(saved.currentIndex || 0, shuffled.length - 1) : 0,
       total: shuffled.length,
-      answers: {},
-      paused: false
+      answers: resumable ? { ...(saved.answers || {}) } : {},
+      paused: false,
+      timeLeft: resumable && typeof saved.timeLeft === 'number' ? saved.timeLeft : 2700,
+      seed
     };
     this.renderExamNavigator();
     this.renderExamQuestion();
 
     const timerEl = document.getElementById('exam-timer');
     if (timerEl) this.startTimer(this.state.exam.timeLeft);
-
-    document.getElementById('exam-pause')?.addEventListener('click', () => {
-      this.state.exam.paused = !this.state.exam.paused;
-      const btn = document.getElementById('exam-pause');
-      if (btn) btn.textContent = this.state.exam.paused ? 'Continuar' : 'Pausar';
-    });
-
-    document.getElementById('exam-finish')?.addEventListener('click', () => {
-      if (confirm('Tem certeza que deseja finalizar o simulado?')) this.finishExam();
-    });
   },
 
   renderExamNavigator() {
@@ -368,7 +380,10 @@ const DS = {
 
   saveExamProgress() {
     const { exam } = this.state;
-    localStorage.setItem('ds_exam_progress', JSON.stringify({
+    localStorage.setItem(this.examStorageKey(), JSON.stringify({
+      topic: this.examTopicId(),
+      seed: exam.seed,
+      questionIds: (exam.questions || []).map(q => q.id),
       answers: exam.answers,
       timeLeft: exam.timeLeft,
       currentIndex: exam.currentIndex
@@ -412,10 +427,14 @@ const DS = {
         </div>
       `;
 
-      document.getElementById('exam-restart')?.addEventListener('click', () => this.startExam());
+      document.getElementById('exam-restart')?.addEventListener('click', () => {
+        this.state.savedExam = null;
+        localStorage.removeItem(this.examStorageKey());
+        this.startExam();
+      });
     }
 
-    localStorage.removeItem('ds_exam_progress');
+    localStorage.removeItem(this.examStorageKey());
   },
 
   handleRouteChange() {
@@ -423,14 +442,31 @@ const DS = {
     this.navigateTo(hash, false);
   },
 
-  restoreProgress() {
-    // Persistência simples para LLM usar como exemplo
-    const saved = localStorage.getItem('ds_exam_progress');
-    if (saved) {
-      try {
-        this.state.exam = { ...this.state.exam, ...JSON.parse(saved) };
-      } catch {}
+  // Cada topic tem o seu proprio armazenamento de simulado: a chave e
+  // escopada pelo path da pagina para nao misturar simulados entre topics.
+  examStorageKey() {
+    return `ds_exam_progress:${location.pathname}`;
+  },
+
+  examTopicId() {
+    return location.pathname;
+  },
+
+  readSavedExam() {
+    try {
+      const raw = localStorage.getItem(this.examStorageKey());
+      if (!raw) return null;
+      const data = JSON.parse(raw);
+      if (!data || typeof data.seed !== 'number') return null;
+      if (data.topic !== this.examTopicId()) return null;
+      return data;
+    } catch {
+      return null;
     }
+  },
+
+  restoreProgress() {
+    this.state.savedExam = this.readSavedExam();
   }
 };
 
