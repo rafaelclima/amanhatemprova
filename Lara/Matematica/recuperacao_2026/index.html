@@ -38,7 +38,7 @@
     <section id="resumo" class="ds-section" aria-label="Sessão de Resumo">
       <article class="ds-summary-card ds-card">
         <h1 id="summary-title">Matemática — Recuperação 2026</h1>
-        <p class="ds-lead">Revisão completa para a Recuperação Final do Primeiro Ano do Ensino Médio: progressões aritmética e geométrica, razão e proporção, e geometria plana circular. Estude os conceitos, treine as fórmulas e evite os erros mais comuns.</p>
+        <p class="ds-lead">Revisão completa para a Recuperação Final do Primeiro Ano do Ensino Médio: progressões aritmética e geométrica, razão e proporção, geometria plana circular e áreas de triângulos e paralelogramos. Inclui as 14 questões oficiais da Lista 02 de Recuperação Final. Estude os conceitos, treine as fórmulas e evite os erros mais comuns.</p>
 
         <div class="ds-summary-content" id="summary-content">
 
@@ -83,15 +83,28 @@
 
           <section class="ds-study-block">
             <h2>⭕ Geometria Plana Circular</h2>
-            <p>As figuras circulares aparecem em canteiros, mesas, rodas, pistas e pizzas. O <strong>comprimento da circunferência</strong> (o "perímetro" do círculo) é dado por <strong>C = 2πr</strong>, e a <strong>área do círculo</strong> por <strong>A = πr²</strong>. Quando uma figura é a diferença entre dois círculos concêntricos, temos a <strong>coroa circular</strong> (ou anel): <strong>A = π(R² − r²)</strong>, com R o raio externo e r o interno.</p>
-            <div class="ds-highlight ds-highlight--formula">Circunferência: <strong>C = 2πr</strong> | Área do círculo: <strong>A = πr²</strong> | Coroa circular: <strong>A = π(R² − r²)</strong> | Setor de ângulo θ: <strong>A = (θ/360)·πr²</strong> | π ≈ 3,14 (ou 22/7 quando o exercício pedir) | 1 ha = 10.000 m² | 1 cm² = 0,0001 m²</div>
+            <p>As figuras circulares aparecem em canteiros, mesas, rodas, pistas e pizzas. O <strong>comprimento da circunferência</strong> (o "perímetro" do círculo) é dado por <strong>C = 2πr</strong>, e a <strong>área do círculo</strong> por <strong>A = πr²</strong>. Quando uma figura é a diferença entre dois círculos concêntricos, temos a <strong>coroa circular</strong> (ou anel): <strong>A = π(R² − r²)</strong>, com R o raio externo e r o interno. Um pedaço da volta é o <strong>arco de setor</strong>: para um ângulo central θ, <strong>L = (θ/360)·2πr</strong> — por exemplo, 60º é 1/6 da volta. E o número de voltas de uma roda é <strong>N = distância total / C da roda</strong>.</p>
+            <div class="ds-highlight ds-highlight--formula">Circunferência: <strong>C = 2πr</strong> | Área do círculo: <strong>A = πr²</strong> | Coroa circular: <strong>A = π(R² − r²)</strong> | Arco de setor de ângulo θ: <strong>L = (θ/360)·2πr</strong> | Voltas da roda: <strong>N = D / (2πr_roda)</strong> | Setor de ângulo θ: <strong>A = (θ/360)·πr²</strong> | π ≈ 3,14 (ou 22/7 quando o exercício pedir) | 1 ha = 10.000 m² | 1 cm² = 0,0001 m²</div>
             <details class="ds-collapsible">
               <summary>⚠️ Erros comuns &amp; pegadinhas</summary>
               <div class="ds-collapsible__content">
                 <div class="ds-highlight ds-highlight--warning">O erro mais comum é <strong>usar o diâmetro como se fosse o raio</strong> — sempre divida o diâmetro por 2 (r = d/2). Em números com vírgula, <strong>erre o quadrado, não o raio</strong>: (0,8)² = 0,64, e não 1,6. Na coroa circular, <strong>subtraia as áreas</strong> (πR² − πr²) — nunca multiplique π apenas pela largura do anel. Um segundo erro clássico: trocar os papéis de πr² e 2πr (área não é comprimento!). E note que, ao dobrar o raio, a área <strong>quadruplica</strong>, porque π(2r)² = 4πr².</div>
               </div>
             </details>
-            <p><strong>Exemplo rápido:</strong> Uma mesa redonda de raio 0,8 m tem área πr² = 3·(0,8)² = <strong>1,92 m²</strong>. E uma pista circular de raio 50 m (π = 3,14) tem circunferência 314 m; 4 voltas somam <strong>1.256 m</strong>.</p>
+            <p><strong>Exemplo rápido:</strong> Uma mesa redonda de raio 0,8 m tem área πr² = 3·(0,8)² = <strong>1,92 m²</strong>. E uma pista circular de raio 50 m (π = 3,14) tem circunferência 314 m; 4 voltas somam <strong>1.256 m</strong>. Um setor de 60º e raio 6 m tem arco L = (60/360)·2·3,14·6 = <strong>6,28 m</strong> (Lista 02, Q10).</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>🔺 Geometria Plana: Triângulos e Paralelogramos</h2>
+            <p>Na Lista 02 aparecem duas áreas novas que não são circulares. O <strong>triângulo</strong> tem área igual à metade do retângulo que o envolve: <strong>A = (base · altura) / 2</strong>, onde a altura é o segmento perpendicular à base escolhida. O <strong>paralelogramo</strong> (inclui retângulo, losango e quadrado como casos particulares) tem área <strong>A = base · altura</strong>, onde a altura é a distância perpendicular entre a base e o lado oposto — não o lado inclinado.</p>
+            <div class="ds-highlight ds-highlight--formula">Triângulo: <strong>A = (b · h) / 2</strong> | Paralelogramo: <strong>A = b · h</strong> (h perpendicular à base) | Retângulo e quadrado são paralelogramos particulares | Unidades de área sempre ao quadrado (cm², m²)</div>
+            <details class="ds-collapsible">
+              <summary>⚠️ Erros comuns &amp; pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">No triângulo, o erro clássico é <strong>esquecer de dividir por 2</strong>: 12 × 8 = 96, mas a área é 96/2 = <strong>48 cm²</strong> (Lista 02, Q12). No paralelogramo, o erro é usar o <strong>lado inclinado</strong> no lugar da altura perpendicular: a área usa sempre base × altura relativa a essa base (15 × 6 = <strong>90 m²</strong>, Lista 02, Q13). Confira se base e altura estão na mesma unidade antes de multiplicar.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Triângulo de base 12 cm e altura 8 cm: A = 12·8/2 = <strong>48 cm²</strong>. Paralelogramo de base 15 m e altura 6 m: A = 15·6 = <strong>90 m²</strong>.</p>
           </section>
 
           <section class="ds-study-block">
@@ -104,7 +117,8 @@
               <li>Encontro o termo intermediário: média na PA, raiz do produto na PG</li>
               <li>Distingo proporção direta de inversa e aplico a regra de três corretamente</li>
               <li>Resolvo problemas de escala de mapa e velocidade média</li>
-              <li>Calculo área de círculo, comprimento de circunferência e coroa circular</li>
+              <li>Calculo área de círculo, comprimento de circunferência, coroa circular, arco de setor e voltas de roda</li>
+              <li>Calculo área de triângulo (b·h/2) e de paralelogramo (b·h)</li>
               <li>Converto diâmetro em raio e metro quadrado em hectare</li>
             </ul>
             <div class="ds-highlight ds-highlight--formula" style="margin-top: var(--space-4);">
