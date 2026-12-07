@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plataforma de estudos para Ensino Fundamental e Médio">
+  <title>Estuda+ | Plataforma de Estudos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+  <header class="ds-header">
+    <div class="container ds-nav">
+      <a href="../index.html" class="ds-nav__back" aria-label="Voltar para a matéria">← Voltar</a>
+      <span class="ds-nav__brand">Estuda+</span>
+      <button class="ds-nav__toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-list">
+        <span class="ds-nav__hamburger"></span>
+      </button>
+      <nav aria-label="Navegação principal" class="ds-nav__menu" id="nav-menu">
+        <ul class="ds-nav__list" id="nav-list" role="list">
+          <li><a href="#resumo" class="ds-nav__link" data-section="resumo" aria-current="page">Resumo</a></li>
+          <li><a href="#quiz" class="ds-nav__link" data-section="quiz">Quiz</a></li>
+          <li><a href="#simulado" class="ds-nav__link" data-section="simulado">Simulado</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <div class="ds-progress-bar" id="reading-progress" aria-label="Progresso de leitura" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <div class="ds-progress-bar__fill"></div>
+    </div>
+
+    <section id="resumo" class="ds-section" aria-label="Sessão de Resumo">
+      <article class="ds-summary-card ds-card">
+        <h1 id="summary-title">Física — 2ª Lei de Newton (F = m·a)</h1>
+        <p class="ds-lead">Revisão completa da 2ª Lei de Newton para o Primeiro Ano do Ensino Médio: resultante, unidades, relação massa/aceleração, diagrama de forças, peso, normal, atrito e plano inclinado básico. Estude os conceitos, fórmulas e evite os erros mais comuns.</p>
+
+        <div class="ds-summary-content" id="summary-content">
+          <section class="ds-study-block">
+            <h2>2ª Lei de Newton — F_R = m·a</h2>
+            <p>A <strong>força resultante</strong> que atua sobre um corpo é igual ao produto da sua <strong>massa</strong> pela <strong>aceleração</strong> adquirida. É a lei que quantifica como as forças alteram o movimento. A aceleração tem a mesma direção e sentido da força resultante.</p>
+            <div class="ds-highlight ds-highlight--formula">F_R = m·a | a = F_R/m | m = F_R/a | Unidade de força: Newton (N) = kg·m/s² | Unidade de massa: kg | Unidade de aceleração: m/s²</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir massa com peso: massa (m) é escalar em kg; peso (P = m·g) é força em N. Outro erro: esquecer que F_R é a soma vetorial de TODAS as forças — se houver atrito, tração etc., é preciso somá-las antes de usar F = m·a. Também é comum trocar unidades (usar gramas em vez de kg ou km/h em vez de m/s). Atenção ao sinal: aceleração negativa não significa "desaceleração" absoluta; depende do referencial.</div>
+              </div>
+            </details>
+            <p><strong>Relação inversa massa/aceleração:</strong> para uma força resultante constante, a aceleração é <strong>inversamente proporcional</strong> à massa (a = F/m). Dobrar a massa com a mesma força reduz a aceleração pela metade. Com massa constante, a aceleração é <strong>diretamente proporcional</strong> à força. <strong>Exemplo rápido:</strong> um corpo de 4 kg submetido a F_R = 20 N adquire a = 20/4 = 5 m/s². Se a massa fosse 8 kg, a = 20/8 = 2,5 m/s².</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>Diagrama de Corpo Livre (DCL)</h2>
+            <p>O DCL é a representação gráfica de <strong>todas as forças</strong> que atuam sobre um corpo, desenhadas como vetores a partir de um ponto (o centro de massa). É o passo essencial antes de aplicar F = m·a: escolha o corpo, isole-o e desenhe as forças (peso, normal, tração, atrito, empuxo, etc.).</p>
+            <div class="ds-highlight ds-highlight--formula">Forças comuns: Peso (P = m·g, para baixo) | Normal (N, perpendicular à superfície) | Tração (T, ao longo de cordas/cabos) | Atrito (f, paralelo à superfície, oposto ao movimento) | Empuxo (E, para cima, em fluidos)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Incluir forças que NÃO atuam no corpo (ex: ação de terceira lei que atua no outro corpo). Confundir normal com peso em planos inclinados ou em movimentos acelerados. Esquecer o atrito quando o problema menciona superfície "rugosa". Desenhar a força resultante como se fosse uma força aplicada — a resultante é a soma, não uma força a mais no diagrama.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> um bloco sobre uma mesa horizontal: forças peso (P = mg para baixo) e normal (N para cima). Como não há aceleração vertical, N = P e F_R horizontal = 0 (se não houver outras forças). Se empurrarmos com F horizontal e houver atrito f, então F_R = F − f = m·a.</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>Peso e Força Normal</h2>
+            <p>O <strong>peso</strong> é a força gravitacional: P = m·g (g ≈ 9,8 m/s² ou 10 m/s² conforme o problema). A <strong>força normal</strong> é a reação de contato da superfície, perpendicular a ela. Em repouso sobre superfície horizontal, N = P. Em situações aceleradas verticalmente, N ≠ P.</p>
+            <div class="ds-highlight ds-highlight--formula">P = m·g | g ≈ 9,8 m/s² (ou 10 m/s²) | Superfície horizontal em repouso: N = P = m·g | Elevador acelerando para cima: N = m(g + a) | Elevador acelerando para baixo: N = m(g − a) | Queda livre: N = 0</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Achar que normal sempre iguala o peso. Em um plano inclinado, N = P·cos θ (não P). Em elevadores, a sensação de "mais pesado/mais leve" vem da variação da normal, não da massa. Outro erro: usar g = 9,8 quando o problema adota g = 10 (ou vice-versa) — verifique o enunciado.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> pessoa de 60 kg em elevador que sobe com a = 2 m/s² (g = 10 m/s²): N = 60·(10 + 2) = 720 N (mais que o peso de 600 N). Se o cabo se rompesse (queda livre), N = 0 e a pessoa sentiria "ausência de peso".</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>Atrito</h2>
+            <p>O <strong>atrito</strong> é a força que se opõe ao movimento relativo (ou à tendência de movimento) entre superfícies em contato. Atrito estático: f_s ≤ μ_s·N (varia até um máximo). Atrito cinético: f_c = μ_c·N (constante durante o deslizamento). Em geral μ_s > μ_c.</p>
+            <div class="ds-highlight ds-highlight--formula">Atrito estático: 0 ≤ f_s ≤ f_s,máx = μ_s·N | Atrito cinético: f_c = μ_c·N | μ (coeficiente de atrito) é adimensional | Atrito sempre paralelo à superfície e oposto ao movimento/tendência</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Usar f = μ·N como se fosse sempre o máximo estático: se o corpo está em repouso e a força aplicada é menor que o máximo, o atrito estático IGUALA a força aplicada (não μN). Confundir μ_s e μ_c. Achar que atrito depende da área de contato — para o modelo clássico, depende apenas de μ e N. Esquecer que o atrito pode ser a própria força resultante que causa a aceleração (ex: pessoa andando, carro acelerando).</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> bloco de 5 kg sobre superfície com μ_c = 0,2 (N = 50 N, g = 10). Atrito cinético f_c = 0,2·50 = 10 N. Se empurrarmos com F = 30 N, F_R = 30 − 10 = 20 N e a = 20/5 = 4 m/s². Se F = 8 N (< f_s,máx), o bloco não se move e f_s = 8 N.</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>Plano Inclinado Básico</h2>
+            <p>No plano inclinado, decompomos o peso em componentes paralela e perpendicular ao plano. A componente paralela (mg·sen θ) tende a fazer o corpo descer; a perpendicular (mg·cos θ) determina a normal. Sem atrito, a aceleração é a = g·sen θ, independente da massa.</p>
+            <div class="ds-highlight ds-highlight--formula">Componente paralela: P_∥ = m·g·sen θ | Componente perpendicular: P_⊥ = m·g·cos θ | Normal: N = m·g·cos θ | Sem atrito: a = g·sen θ | Com atrito (descendo): a = g·(sen θ − μ·cos θ) | Condição para descer: tan θ > μ</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Trocar seno por cosseno nas componentes (erro clássico). Usar N = mg em plano inclinado. Esquecer que o atrito se opõe ao movimento (sinal negativo na aceleração). Achar que corpos mais pesados descem mais rápido — sem atrito, a independe da massa. Condição de equilíbrio (não desce): tan θ ≤ μ.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> bloco em plano com θ = 30°, g = 10, sem atrito: a = 10·sen 30° = 10·0,5 = 5 m/s². Com μ = 0,2: a = 10·(0,5 − 0,2·0,866) = 10·(0,5 − 0,173) ≈ 3,27 m/s². A normal vale N = m·g·cos 30° ≈ m·8,66.</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>Checklist de Preparação</h2>
+            <ul>
+              <li>Sei aplicar F_R = m·a e isolar qualquer uma das grandezas</li>
+              <li>Domino as unidades: N = kg·m/s², e converto corretamente</li>
+              <li>Entendo a relação inversa entre massa e aceleração para força constante</li>
+              <li>Sei montar o diagrama de corpo livre identificando todas as forças</li>
+              <li>Diferencio peso (P = mg) de massa e sei quando N ≠ P</li>
+              <li>Sei calcular atrito estático e cinético e quando cada um se aplica</li>
+              <li>Decomponho o peso em plano inclinado (mg sen θ e mg cos θ)</li>
+              <li>Sei calcular a aceleração em plano inclinado com e sem atrito</li>
+            </ul>
+            <div class="ds-highlight ds-highlight--formula" style="margin-top: var(--space-4);">
+              Dica final: Sempre comece pelo diagrama de corpo livre! Identifique todas as forças, escreva F_R = m·a em cada eixo (x e y) e resolva. Atenção às unidades (kg, m/s²) e ao valor de g usado no problema (9,8 ou 10).
+            </div>
+          </section>
+        </div>
+      </article>
+    </section>
+
+    <section id="quiz" class="ds-section" aria-label="Sessão de Quiz" hidden>
+      <div class="ds-quiz-container">
+        <article class="ds-question-card ds-card" id="current-question" aria-live="polite">
+          <div class="ds-options" role="radiogroup" aria-label="Alternativas">
+          </div>
+          <div class="ds-feedback-panel" id="quiz-feedback" aria-live="assertive" hidden></div>
+          <div style="text-align: right; margin-top: var(--space-6);">
+            <button class="ds-btn ds-btn--primary" id="quiz-next" disabled>Próxima Questão</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="simulado" class="ds-section" aria-label="Sessão de Simulado" hidden>
+      <div class="ds-exam-panel">
+        <div class="ds-exam-info">
+          <time class="ds-timer-display" id="exam-timer" aria-live="off">45:00</time>
+          <p style="font-size: var(--fs-sm); color: var(--ds-text-light); margin: 0;">Tempo restante</p>
+        </div>
+        <nav class="ds-question-nav" id="question-navigator" aria-label="Navegação entre questões"></nav>
+        <div class="ds-exam-actions">
+          <button class="ds-btn ds-btn--secondary" id="exam-pause">Pausar</button>
+          <button class="ds-btn ds-btn--primary" id="exam-finish">Finalizar</button>
+        </div>
+      </div>
+
+      <div class="ds-exam-content" style="margin-top: var(--space-8); padding-bottom: var(--space-12);">
+        <article class="ds-question-card ds-card" id="exam-question-view">
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/app.js" type="module"></script>
+</body>
+</html>

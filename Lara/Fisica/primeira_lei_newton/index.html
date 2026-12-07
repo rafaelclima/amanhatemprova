@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plataforma de estudos para Ensino Fundamental e Médio">
+  <title>Estuda+ | Plataforma de Estudos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+  <header class="ds-header">
+    <div class="container ds-nav">
+      <a href="../index.html" class="ds-nav__back" aria-label="Voltar para a matéria">← Voltar</a>
+      <span class="ds-nav__brand">Estuda+</span>
+      <button class="ds-nav__toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-list">
+        <span class="ds-nav__hamburger"></span>
+      </button>
+      <nav aria-label="Navegação principal" class="ds-nav__menu" id="nav-menu">
+        <ul class="ds-nav__list" id="nav-list" role="list">
+          <li><a href="#resumo" class="ds-nav__link" data-section="resumo" aria-current="page">Resumo</a></li>
+          <li><a href="#quiz" class="ds-nav__link" data-section="quiz">Quiz</a></li>
+          <li><a href="#simulado" class="ds-nav__link" data-section="simulado">Simulado</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <div class="ds-progress-bar" id="reading-progress" aria-label="Progresso de leitura" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <div class="ds-progress-bar__fill"></div>
+    </div>
+
+    <section id="resumo" class="ds-section" aria-label="Sessão de Resumo">
+      <article class="ds-summary-card ds-card">
+        <h1 id="summary-title">Física — 1ª Lei de Newton (Inércia)</h1>
+        <p class="ds-lead">Revisão completa da 1ª Lei de Newton para o Primeiro Ano do Ensino Médio. Estude o conceito de inércia, referencial inercial, equilíbrio e aplicações do dia a dia.</p>
+
+        <div class="ds-summary-content" id="summary-content">
+          <section class="ds-study-block">
+            <h2>1ª Lei de Newton — Lei da Inércia</h2>
+            <p>A <strong>1ª Lei de Newton</strong> (ou Lei da Inércia) afirma que <strong>todo corpo permanece em repouso ou em movimento retilíneo uniforme (MRU), a menos que uma força resultante não nula atue sobre ele</strong>. A <strong>inércia</strong> é a tendência natural do corpo de manter seu estado de movimento: se está parado, fica parado; se está em movimento, continua se movendo em linha reta com velocidade constante, sem precisar de força para "manter" o movimento.</p>
+            <div class="ds-highlight ds-highlight--formula">ΣF = 0 ⇔ a = 0 | v = 0 → repouso | v = constante ≠ 0 → MRU | Força não é necessária para manter o movimento, apenas para alterá-lo</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">O erro mais clássico é achar que é preciso uma força para "manter" o movimento (ideia aristotélica). Na física newtoniana, a força altera o movimento (acelera ou desacelera); sem força resultante, o corpo continua como está. Outro erro: confundir inércia com "força da inércia" — inércia não é força, é propriedade da massa. Atenção também: se ΣF = 0, a aceleração é zero, mas a velocidade pode ser qualquer valor (inclusive zero).</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um disco de ar (air hockey) desliza sobre a mesa quase sem atrito: uma vez impulsionado, continua deslizando em linha reta com velocidade aproximadamente constante até que uma força (atrito, borda) o altere. No espaço, longe de forças, um objeto lançado segue em linha reta indefinidamente.</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>Referencial Inercial</h2>
+            <p>A 1ª Lei só vale em <strong>referenciais inerciais</strong>: sistemas de referência que <strong>não estão acelerados</strong> (a_ref = 0). Um referencial em repouso ou em MRU em relação a outro inercial também é inercial. A Terra é aproximadamente inercial para experimentos curtos, mas não é perfeitamente (rotação e translação). Em referenciais <strong>não-inerciais</strong> (acelerados), surgem <strong>forças fictícias</strong> (como a "força para frente" sentida em um carro que freia).</p>
+            <div class="ds-highlight ds-highlight--formula">Referencial inercial: a_ref = 0 | Referencial não-inercial: a_ref ≠ 0 (forças fictícias aparecem) | Se A é inercial e B se move com v constante em relação a A, então B também é inercial</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir "referencial em repouso" com "referencial inercial": um referencial pode estar em movimento retilíneo uniforme e ainda ser inercial. Outro erro: tratar a Terra como inercial perfeito — para fenômenos de longa duração (Foucault, Coriolis) a rotação importa. Em um carro que freia, o referencial do carro é não-inercial: o passageiro "jogado para frente" não é empurrado por uma força real, mas pela inércia.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um passageiro em um ônibus que arranca bruscamente sente-se "jogado para trás". No referencial do ônibus (não-inercial), parece haver uma força para trás; na verdade, o corpo do passageiro tende a permanecer em repouso (inércia) enquanto o ônibus acelera para frente.</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>Força Resultante Zero e Equilíbrio</h2>
+            <p>Quando a <strong>força resultante é zero (ΣF = 0)</strong>, o corpo está em <strong>equilíbrio</strong>. Há dois tipos: <strong>equilíbrio estático</strong> (corpo em repouso, v = 0) e <strong>equilíbrio dinâmico</strong> (corpo em MRU, v = constante ≠ 0). Em ambos, a aceleração é nula. Em 2D, as condições são ΣF_x = 0 e ΣF_y = 0.</p>
+            <div class="ds-highlight ds-highlight--formula">Equilíbrio estático: v = 0 e ΣF = 0 | Equilíbrio dinâmico: v = constante ≠ 0 e ΣF = 0 | Condições: ΣF_x = 0 e ΣF_y = 0</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Pensar que equilíbrio significa "parado". Um avião em voo nivelado com velocidade constante está em equilíbrio dinâmico, embora se mova. Outro erro: esquecer de decompor forças em eixos; duas forças podem se cancelar em uma direção mas não em outra. Atenção: forças de mesmo módulo e direção oposta (ação/reação) atuam em corpos diferentes — não se cancelam no mesmo corpo.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um livro sobre uma mesa: o peso (para baixo) e a força normal da mesa (para cima) têm mesmo módulo e sentidos opostos, cancelando-se. O livro está em equilíbrio estático. Um carro a 90 km/h em reta plana (ignorando atrito) estaria em equilíbrio dinâmico.</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>Exemplos do Cotidiano</h2>
+            <p><strong>Carro freando:</strong> quando o carro desacelera, o corpo do passageiro tende a continuar em movimento (inércia) até que o cinto de segurança aplique uma força. <strong>Objeto em nave:</strong> em microgravidade, um objeto solto permanece onde está (ou segue em linha reta) até que uma força o altere. <strong>Ônibus arrancando:</strong> passageiros são "jogados para trás" pela inércia. <strong>Moeda sobre cartão:</strong> ao puxar o cartão rápido, a moeda cai na vertical (inércia horizontal).</p>
+            <div class="ds-highlight ds-highlight--formula">Carro freando: passageiro tende a manter v → cinto aplica força | Nave (microgravidade): corpo permanece em repouso/MRU até força externa | Ônibus: inércia mantém corpo em repouso enquanto veículo acelera</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir o movimento do veículo com o movimento do passageiro: o passageiro não é "empurrado para frente" ao frear — é o carro que desacelera enquanto o corpo mantém a velocidade. Outro erro: achar que em microgravidade não há inércia; na verdade, a inércia é ainda mais evidente porque não há atrito nem peso para "segurar" o corpo.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um carro a 60 km/h freia bruscamente. O passageiro sem cinto continua a 60 km/h até colidir com o para-brisa. Com cinto, a força é aplicada gradualmente, reduzindo o risco. Em uma estação espacial, uma ferramenta solta flutua (inércia) até ser recolhida.</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>Massa, Inércia e Aplicações</h2>
+            <p>A <strong>massa</strong> é a medida quantitativa da inércia: quanto maior a massa, maior a resistência do corpo à mudança de seu estado de movimento. Massa (kg) é escalar e não depende da gravidade; já o <strong>peso</strong> (P = m·g) é uma força e varia com g. Aplicações de segurança: <strong>cinto de segurança</strong>, <strong>airbag</strong>, <strong>apoio de cabeça</strong> (evita chicote cervical), <strong>embalagens</strong> com amortecimento, <strong>transporte de cargas</strong> (amarração para evitar deslocamento por inércia).</p>
+            <div class="ds-highlight ds-highlight--formula">m = medida da inércia (kg) | Quanto maior m, maior a inércia | P = m·g (peso, força) ≠ inércia | Inércia ∝ massa</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir massa com peso: massa não muda na Lua, mas o peso sim. Outro erro: achar que objetos "mais pesados" caem mais rápido — a inércia maior compensa a força peso maior, resultando na mesma aceleração g. Também: confundir inércia com força; inércia não "empurra", apenas descreve a resistência à mudança de movimento.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Empurrar um carrinho de supermercado vazio exige menos força do que empurrar um cheio, para a mesma aceleração, porque o cheio tem mais massa e, portanto, mais inércia. Na Lua, um astronauta tem a mesma massa (inércia) que na Terra, embora pese menos.</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>Checklist de Preparação</h2>
+            <ul>
+              <li>Sei enunciar a 1ª Lei de Newton e o conceito de inércia</li>
+              <li>Entendo que força resultante zero implica aceleração zero (repouso ou MRU)</li>
+              <li>Sei distinguir equilíbrio estático de equilíbrio dinâmico</li>
+              <li>Compreendo o que é um referencial inercial e quando surgem forças fictícias</li>
+              <li>Consigo explicar exemplos do cotidiano (carro freando, nave, ônibus)</li>
+              <li>Sei que a massa é a medida da inércia e distingo massa de peso</li>
+              <li>Conheço aplicações de segurança baseadas na inércia</li>
+            </ul>
+            <div class="ds-highlight ds-highlight--formula" style="margin-top: var(--space-4);">
+              Dica final: Lembre-se — força não mantém movimento, força muda movimento. Se ΣF = 0, o corpo segue como está (parado ou em MRU). Sempre verifique se o referencial é inercial antes de aplicar a lei.
+            </div>
+          </section>
+        </div>
+      </article>
+    </section>
+
+    <section id="quiz" class="ds-section" aria-label="Sessão de Quiz" hidden>
+      <div class="ds-quiz-container">
+        <article class="ds-question-card ds-card" id="current-question" aria-live="polite">
+          <div class="ds-options" role="radiogroup" aria-label="Alternativas">
+          </div>
+          <div class="ds-feedback-panel" id="quiz-feedback" aria-live="assertive" hidden></div>
+          <div style="text-align: right; margin-top: var(--space-6);">
+            <button class="ds-btn ds-btn--primary" id="quiz-next" disabled>Próxima Questão</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="simulado" class="ds-section" aria-label="Sessão de Simulado" hidden>
+      <div class="ds-exam-panel">
+        <div class="ds-exam-info">
+          <time class="ds-timer-display" id="exam-timer" aria-live="off">45:00</time>
+          <p style="font-size: var(--fs-sm); color: var(--ds-text-light); margin: 0;">Tempo restante</p>
+        </div>
+        <nav class="ds-question-nav" id="question-navigator" aria-label="Navegação entre questões"></nav>
+        <div class="ds-exam-actions">
+          <button class="ds-btn ds-btn--secondary" id="exam-pause">Pausar</button>
+          <button class="ds-btn ds-btn--primary" id="exam-finish">Finalizar</button>
+        </div>
+      </div>
+
+      <div class="ds-exam-content" style="margin-top: var(--space-8); padding-bottom: var(--space-12);">
+        <article class="ds-question-card ds-card" id="exam-question-view">
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/app.js" type="module"></script>
+</body>
+</html>

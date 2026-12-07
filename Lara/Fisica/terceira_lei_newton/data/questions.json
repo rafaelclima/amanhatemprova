@@ -1,0 +1,423 @@
+{
+  "serie": "Primeiro Ano do ensino médio",
+  "disciplina": "Física",
+  "assuntos": ["Enunciado da 3ª Lei", "Características do par", "Exemplos clássicos", "Ação-reação vs. forças equilibradas"],
+  "questoes": [
+    {
+      "id": 1,
+      "assunto": "Enunciado da 3ª Lei",
+      "enunciado": "A Terceira Lei de Newton afirma que:",
+      "alternativas": [
+        { "letra": "A", "texto": "A força resultante sobre um corpo é igual à sua massa vezes a aceleração.", "correta": false },
+        { "letra": "B", "texto": "Para toda ação existe uma reação igual e contrária, atuando em corpos diferentes.", "correta": true },
+        { "letra": "C", "texto": "Um corpo em repouso permanece em repouso se não houver força resultante.", "correta": false },
+        { "letra": "D", "texto": "A força de atrito é sempre oposta ao movimento.", "correta": false },
+        { "letra": "E", "texto": "A energia se conserva em sistemas isolados.", "correta": false }
+      ],
+      "explicacao": "A 3ª Lei de Newton (ação e reação) diz que, se A exerce força sobre B, então B exerce sobre A uma força de mesmo módulo, mesma direção e sentido oposto, em corpo diferente."
+    },
+    {
+      "id": 2,
+      "assunto": "Enunciado da 3ª Lei",
+      "enunciado": "Em notação vetorial, o par ação-reação é representado por:",
+      "alternativas": [
+        { "letra": "A", "texto": "\\vec{F}_{AB} = \\vec{F}_{BA}", "correta": false },
+        { "letra": "B", "texto": "\\vec{F}_{AB} = -\\vec{F}_{BA}", "correta": true },
+        { "letra": "C", "texto": "\\vec{F}_{AB} + \\vec{F}_{BA} = 2\\vec{F}", "correta": false },
+        { "letra": "D", "texto": "\\vec{F}_{AB} = 0", "correta": false },
+        { "letra": "E", "texto": "\\vec{F}_{BA} = 2\\vec{F}_{AB}", "correta": false }
+      ],
+      "explicacao": "A força que A exerce em B é a negativa da força que B exerce em A: \\vec{F}_{AB} = -\\vec{F}_{BA}."
+    },
+    {
+      "id": 3,
+      "assunto": "Enunciado da 3ª Lei",
+      "enunciado": "Se o corpo A exerce sobre B uma força de 30 N, então a força de reação de B sobre A tem módulo:",
+      "alternativas": [
+        { "letra": "A", "texto": "15 N", "correta": false },
+        { "letra": "B", "texto": "30 N", "correta": true },
+        { "letra": "C", "texto": "60 N", "correta": false },
+        { "letra": "D", "texto": "0 N", "correta": false },
+        { "letra": "E", "texto": "Depende das massas.", "correta": false }
+      ],
+      "explicacao": "No par ação-reação, os módulos das forças são sempre iguais, independentemente das massas dos corpos."
+    },
+    {
+      "id": 4,
+      "assunto": "Enunciado da 3ª Lei",
+      "enunciado": "Por que ação e reação não se cancelam, mesmo tendo mesmo módulo e sentidos opostos?",
+      "alternativas": [
+        { "letra": "A", "texto": "Porque atuam em corpos diferentes.", "correta": true },
+        { "letra": "B", "texto": "Porque têm naturezas diferentes.", "correta": false },
+        { "letra": "C", "texto": "Porque uma é maior que a outra.", "correta": false },
+        { "letra": "D", "texto": "Porque atuam no mesmo corpo.", "correta": false },
+        { "letra": "E", "texto": "Porque são perpendiculares.", "correta": false }
+      ],
+      "explicacao": "Forças só se cancelam quando atuam no mesmo corpo. Ação e reação atuam em corpos distintos, então não se anulam."
+    },
+    {
+      "id": 5,
+      "assunto": "Características do par",
+      "enunciado": "Quais das alternativas abaixo NÃO é uma característica do par ação-reação?",
+      "alternativas": [
+        { "letra": "A", "texto": "Mesma natureza.", "correta": false },
+        { "letra": "B", "texto": "Mesmo módulo.", "correta": false },
+        { "letra": "C", "texto": "Mesma direção.", "correta": false },
+        { "letra": "D", "texto": "Mesmo sentido.", "correta": true },
+        { "letra": "E", "texto": "Atuam em corpos diferentes.", "correta": false }
+      ],
+      "explicacao": "No par ação-reação, os sentidos são OPOSTOS, não iguais."
+    },
+    {
+      "id": 6,
+      "assunto": "Características do par",
+      "enunciado": "Para que duas forças formem um par ação-reação, é necessário que:",
+      "alternativas": [
+        { "letra": "A", "texto": "Atuem no mesmo corpo e se cancelem.", "correta": false },
+        { "letra": "B", "texto": "Tenham a mesma natureza e atuem em corpos diferentes.", "correta": true },
+        { "letra": "C", "texto": "Tenham módulos diferentes.", "correta": false },
+        { "letra": "D", "texto": "Sejam perpendiculares.", "correta": false },
+        { "letra": "E", "texto": "Atuem em corpos de massas iguais.", "correta": false }
+      ],
+      "explicacao": "Mesma natureza e corpos diferentes são condições essenciais; os módulos são iguais e as direções a mesma, com sentidos opostos."
+    },
+    {
+      "id": 7,
+      "assunto": "Características do par",
+      "enunciado": "No par ação-reação, a direção das duas forças é:",
+      "alternativas": [
+        { "letra": "A", "texto": "Sempre perpendicular.", "correta": false },
+        { "letra": "B", "texto": "A mesma (mesma linha de ação).", "correta": true },
+        { "letra": "C", "texto": "Oposta (linhas diferentes).", "correta": false },
+        { "letra": "D", "texto": "Qualquer, desde que os sentidos sejam opostos.", "correta": false },
+        { "letra": "E", "texto": "Depende da massa dos corpos.", "correta": false }
+      ],
+      "explicacao": "A direção (linha de ação) é a mesma; apenas os sentidos são opostos."
+    },
+    {
+      "id": 8,
+      "assunto": "Características do par",
+      "enunciado": "Duas forças formam par ação-reação. Se uma é de contato, a outra:",
+      "alternativas": [
+        { "letra": "A", "texto": "É gravitacional.", "correta": false },
+        { "letra": "B", "texto": "Também é de contato (mesma natureza).", "correta": true },
+        { "letra": "C", "texto": "Pode ser de qualquer natureza.", "correta": false },
+        { "letra": "D", "texto": "É elétrica.", "correta": false },
+        { "letra": "E", "texto": "É magnética.", "correta": false }
+      ],
+      "explicacao": "O par tem a mesma natureza: se uma é de contato, a outra também é de contato."
+    },
+    {
+      "id": 9,
+      "assunto": "Características do par",
+      "enunciado": "Um objeto de 2 kg e outro de 10 kg interagem. As forças do par ação-reação entre eles:",
+      "alternativas": [
+        { "letra": "A", "texto": "São maiores no objeto mais pesado.", "correta": false },
+        { "letra": "B", "texto": "São iguais em módulo nos dois objetos.", "correta": true },
+        { "letra": "C", "texto": "São proporcionais às massas.", "correta": false },
+        { "letra": "D", "texto": "Dependem da velocidade.", "correta": false },
+        { "letra": "E", "texto": "São nulas.", "correta": false }
+      ],
+      "explicacao": "O módulo das forças do par é sempre igual, independentemente das massas."
+    },
+    {
+      "id": 10,
+      "assunto": "Exemplos clássicos",
+      "enunciado": "No exemplo do foguete, a ação é a força exercida pelos gases expelidos para trás e a reação é:",
+      "alternativas": [
+        { "letra": "A", "texto": "A força do ar empurrando o foguete para frente.", "correta": false },
+        { "letra": "B", "texto": "A força do foguete sobre os gases para frente.", "correta": false },
+        { "letra": "C", "texto": "A força dos gases sobre o foguete para frente.", "correta": true },
+        { "letra": "D", "texto": "A força da gravidade sobre o foguete.", "correta": false },
+        { "letra": "E", "texto": "A força de atrito do ar.", "correta": false }
+      ],
+      "explicacao": "A reação é a força que os gases expelidos exercem sobre o foguete, empurrando-o para frente. Não depende do ar externo."
+    },
+    {
+      "id": 11,
+      "assunto": "Exemplos clássicos",
+      "enunciado": "Por que um foguete pode se mover no vácuo?",
+      "alternativas": [
+        { "letra": "A", "texto": "Porque não há atrito.", "correta": false },
+        { "letra": "B", "texto": "Porque a reação é com os gases expelidos, não com o ar.", "correta": true },
+        { "letra": "C", "texto": "Porque a gravidade é nula no vácuo.", "correta": false },
+        { "letra": "D", "texto": "Porque a massa do foguete é zero no vácuo.", "correta": false },
+        { "letra": "E", "texto": "Porque não há ação e reação no vácuo.", "correta": false }
+      ],
+      "explicacao": "A propulsão ocorre pela expulsão de gases (ação) e a força de reação sobre o foguete; não precisa de ar externo."
+    },
+    {
+      "id": 12,
+      "assunto": "Exemplos clássicos",
+      "enunciado": "Ao caminhar, a pessoa empurra o chão para trás (ação). A reação é:",
+      "alternativas": [
+        { "letra": "A", "texto": "O peso da pessoa sobre o chão.", "correta": false },
+        { "letra": "B", "texto": "A força do chão sobre a pessoa para frente.", "correta": true },
+        { "letra": "C", "texto": "A força de atrito do ar sobre a pessoa.", "correta": false },
+        { "letra": "D", "texto": "A força da pessoa sobre si mesma.", "correta": false },
+        { "letra": "E", "texto": "A força normal da pessoa sobre o chão.", "correta": false }
+      ],
+      "explicacao": "O chão empurra a pessoa para frente (reação), permitindo o movimento. Sem atrito, a caminhada não seria possível."
+    },
+    {
+      "id": 13,
+      "assunto": "Exemplos clássicos",
+      "enunciado": "Sem atrito com o chão, uma pessoa:",
+      "alternativas": [
+        { "letra": "A", "texto": "Consegue caminhar normalmente.", "correta": false },
+        { "letra": "B", "texto": "Não consegue caminhar, pois não há reação horizontal.", "correta": true },
+        { "letra": "C", "texto": "Caminha mais rápido.", "correta": false },
+        { "letra": "D", "texto": "Caminha para trás.", "correta": false },
+        { "letra": "E", "texto": "Fica em equilíbrio estático.", "correta": false }
+      ],
+      "explicacao": "Sem atrito, o pé não consegue empurrar o chão para trás, logo não há reação para frente."
+    },
+    {
+      "id": 14,
+      "assunto": "Exemplos clássicos",
+      "enunciado": "Em uma colisão entre dois carros, as forças de interação:",
+      "alternativas": [
+        { "letra": "A", "texto": "São maiores no carro mais pesado.", "correta": false },
+        { "letra": "B", "texto": "Têm o mesmo módulo nos dois carros.", "correta": true },
+        { "letra": "C", "texto": "Dependem da velocidade inicial.", "correta": false },
+        { "letra": "D", "texto": "São nulas se as massas forem iguais.", "correta": false },
+        { "letra": "E", "texto": "São maiores no carro mais rápido.", "correta": false }
+      ],
+      "explicacao": "As forças do par ação-reação têm sempre o mesmo módulo, mesmo que massas e velocidades sejam diferentes."
+    },
+    {
+      "id": 15,
+      "assunto": "Exemplos clássicos",
+      "enunciado": "Em uma colisão entre um carro leve e um caminhão, por que o carro sofre maior aceleração?",
+      "alternativas": [
+        { "letra": "A", "texto": "Porque a força sobre o carro é maior.", "correta": false },
+        { "letra": "B", "texto": "Porque a massa do carro é menor (a = F/m).", "correta": true },
+        { "letra": "C", "texto": "Porque o caminhão não exerce força.", "correta": false },
+        { "letra": "D", "texto": "Porque a força sobre o caminhão é zero.", "correta": false },
+        { "letra": "E", "texto": "Porque a velocidade do caminhão é maior.", "correta": false }
+      ],
+      "explicacao": "As forças são iguais em módulo; pela 2ª Lei (a = F/m), o corpo de menor massa tem maior aceleração."
+    },
+    {
+      "id": 16,
+      "assunto": "Exemplos clássicos",
+      "enunciado": "Um nadador empurra a água para trás com as mãos. A reação move:",
+      "alternativas": [
+        { "letra": "A", "texto": "A água para frente.", "correta": false },
+        { "letra": "B", "texto": "O nadador para frente.", "correta": true },
+        { "letra": "C", "texto": "O fundo da piscina.", "correta": false },
+        { "letra": "D", "texto": "A gravidade.", "correta": false },
+        { "letra": "E", "texto": "Nada, pois as forças se cancelam.", "correta": false }
+      ],
+      "explicacao": "A água empurra o nadador para frente (reação), resultando em seu movimento."
+    },
+    {
+      "id": 17,
+      "assunto": "Exemplos clássicos",
+      "enunciado": "Ao atirar, o recuo da arma é explicado pela:",
+      "alternativas": [
+        { "letra": "A", "texto": "1ª Lei de Newton.", "correta": false },
+        { "letra": "B", "texto": "2ª Lei de Newton.", "correta": false },
+        { "letra": "C", "texto": "3ª Lei de Newton.", "correta": true },
+        { "letra": "D", "texto": "Lei da gravitação.", "correta": false },
+        { "letra": "E", "texto": "Conservação da energia.", "correta": false }
+      ],
+      "explicacao": "A força que a arma exerce na bala (ação) tem reação igual e oposta na arma, causando o recuo."
+    },
+    {
+      "id": 18,
+      "assunto": "Exemplos clássicos",
+      "enunciado": "Ao saltar de um barco para o cais, o barco se move para trás. Isso ocorre porque:",
+      "alternativas": [
+        { "letra": "A", "texto": "A força da pessoa sobre o barco tem reação no cais.", "correta": false },
+        { "letra": "B", "texto": "A força da pessoa sobre o barco (ação) tem reação do barco sobre a pessoa; o barco recua pela força da pessoa sobre ele.", "correta": true },
+        { "letra": "C", "texto": "Não há força sobre o barco.", "correta": false },
+        { "letra": "D", "texto": "A gravidade puxa o barco.", "correta": false },
+        { "letra": "E", "texto": "O barco é empurrado pelo ar.", "correta": false }
+      ],
+      "explicacao": "A pessoa empurra o barco para trás (ação) ao saltar; o barco recua. O par ação-reação é pessoa-barco."
+    },
+    {
+      "id": 19,
+      "assunto": "Exemplos clássicos",
+      "enunciado": "Um imã atrai um clipe de ferro. O par ação-reação é formado por:",
+      "alternativas": [
+        { "letra": "A", "texto": "Peso do clipe e normal da mesa.", "correta": false },
+        { "letra": "B", "texto": "Força do imã sobre o clipe e força do clipe sobre o imã.", "correta": true },
+        { "letra": "C", "texto": "Força magnética e força gravitacional.", "correta": false },
+        { "letra": "D", "texto": "Tensão do ar e peso do imã.", "correta": false },
+        { "letra": "E", "texto": "Atrito e normal.", "correta": false }
+      ],
+      "explicacao": "A interação magnética entre imã e clipe forma um par: força do imã sobre o clipe e força do clipe sobre o imã, de mesma natureza (magnética)."
+    },
+    {
+      "id": 20,
+      "assunto": "Exemplos clássicos",
+      "enunciado": "Na interação entre a Terra e a Lua, a força gravitacional da Terra sobre a Lua e a da Lua sobre a Terra:",
+      "alternativas": [
+        { "letra": "A", "texto": "São diferentes em módulo.", "correta": false },
+        { "letra": "B", "texto": "Têm o mesmo módulo, direção e sentidos opostos.", "correta": true },
+        { "letra": "C", "texto": "São perpendiculares.", "correta": false },
+        { "letra": "D", "texto": "Dependem das massas de forma desigual.", "correta": false },
+        { "letra": "E", "texto": "São nulas.", "correta": false }
+      ],
+      "explicacao": "Pela 3ª Lei, as forças gravitacionais entre dois corpos formam par ação-reação: mesmo módulo, direção e sentidos opostos."
+    },
+    {
+      "id": 21,
+      "assunto": "Ação-reação vs. forças equilibradas",
+      "enunciado": "Um livro em repouso sobre uma mesa: peso e força normal são:",
+      "alternativas": [
+        { "letra": "A", "texto": "Um par ação-reação.", "correta": false },
+        { "letra": "B", "texto": "Forças equilibradas no mesmo corpo.", "correta": true },
+        { "letra": "C", "texto": "Forças de naturezas iguais.", "correta": false },
+        { "letra": "D", "texto": "Forças que não existem.", "correta": false },
+        { "letra": "E", "texto": "Forças perpendiculares.", "correta": false }
+      ],
+      "explicacao": "Peso e normal atuam no mesmo corpo (livro), cancelam-se e resultam em equilíbrio. Não são par ação-reação (naturezas diferentes e mesmo corpo)."
+    },
+    {
+      "id": 22,
+      "assunto": "Ação-reação vs. forças equilibradas",
+      "enunciado": "Qual é o par ação-reação do peso de um livro (Terra → livro)?",
+      "alternativas": [
+        { "letra": "A", "texto": "A força normal da mesa sobre o livro.", "correta": false },
+        { "letra": "B", "texto": "A força que o livro exerce sobre a Terra.", "correta": true },
+        { "letra": "C", "texto": "O peso da mesa.", "correta": false },
+        { "letra": "D", "texto": "A força de atrito do ar.", "correta": false },
+        { "letra": "E", "texto": "A tensão do fio.", "correta": false }
+      ],
+      "explicacao": "O par do peso (Terra → livro) é a força gravitacional que o livro exerce sobre a Terra."
+    },
+    {
+      "id": 23,
+      "assunto": "Ação-reação vs. forças equilibradas",
+      "enunciado": "Qual é o par ação-reação da força normal que a mesa exerce sobre o livro?",
+      "alternativas": [
+        { "letra": "A", "texto": "O peso do livro.", "correta": false },
+        { "letra": "B", "texto": "A força que o livro exerce sobre a mesa.", "correta": true },
+        { "letra": "C", "texto": "A força da Terra sobre a mesa.", "correta": false },
+        { "letra": "D", "texto": "A força de atrito.", "correta": false },
+        { "letra": "E", "texto": "A tensão do ar.", "correta": false }
+      ],
+      "explicacao": "O par da normal (mesa → livro) é a força de contato que o livro exerce sobre a mesa."
+    },
+    {
+      "id": 24,
+      "assunto": "Ação-reação vs. forças equilibradas",
+      "enunciado": "A principal diferença entre forças equilibradas e par ação-reação é:",
+      "alternativas": [
+        { "letra": "A", "texto": "As equilibradas atuam em corpos diferentes; a ação-reação no mesmo corpo.", "correta": false },
+        { "letra": "B", "texto": "As equilibradas atuam no mesmo corpo; a ação-reação em corpos diferentes.", "correta": true },
+        { "letra": "C", "texto": "As equilibradas têm naturezas diferentes; a ação-reação iguais.", "correta": false },
+        { "letra": "D", "texto": "As equilibradas têm módulos diferentes.", "correta": false },
+        { "letra": "E", "texto": "Não há diferença.", "correta": false }
+      ],
+      "explicacao": "Equilibradas: mesmo corpo, resultante nula. Ação-reação: corpos diferentes, não se cancelam."
+    },
+    {
+      "id": 25,
+      "assunto": "Ação-reação vs. forças equilibradas",
+      "enunciado": "Um corpo em equilíbrio (resultante nula) significa que:",
+      "alternativas": [
+        { "letra": "A", "texto": "Não há forças atuando.", "correta": false },
+        { "letra": "B", "texto": "As forças se cancelam, mas existem.", "correta": true },
+        { "letra": "C", "texto": "A massa do corpo é zero.", "correta": false },
+        { "letra": "D", "texto": "A velocidade é infinita.", "correta": false },
+        { "letra": "E", "texto": "A energia é nula.", "correta": false }
+      ],
+      "explicacao": "Em equilíbrio, há forças, mas a resultante é zero; elas se cancelam."
+    },
+    {
+      "id": 26,
+      "assunto": "Ação-reação vs. forças equilibradas",
+      "enunciado": "Peso e força normal, em um livro sobre a mesa, têm a mesma natureza?",
+      "alternativas": [
+        { "letra": "A", "texto": "Sim, ambas são de contato.", "correta": false },
+        { "letra": "B", "texto": "Sim, ambas são gravitacionais.", "correta": false },
+        { "letra": "C", "texto": "Não; peso é gravitacional e normal é de contato.", "correta": true },
+        { "letra": "D", "texto": "Não; peso é elétrica e normal magnética.", "correta": false },
+        { "letra": "E", "texto": "Sim, ambas são magnéticas.", "correta": false }
+      ],
+      "explicacao": "Peso (gravitacional) e normal (contato) têm naturezas diferentes, por isso não formam par ação-reação."
+    },
+    {
+      "id": 27,
+      "assunto": "Características do par",
+      "enunciado": "Um menino empurra uma parede com 40 N. A força da parede sobre o menino é:",
+      "alternativas": [
+        { "letra": "A", "texto": "40 N no mesmo sentido.", "correta": false },
+        { "letra": "B", "texto": "40 N no sentido oposto.", "correta": true },
+        { "letra": "C", "texto": "80 N no sentido oposto.", "correta": false },
+        { "letra": "D", "texto": "0 N.", "correta": false },
+        { "letra": "E", "texto": "20 N no sentido oposto.", "correta": false }
+      ],
+      "explicacao": "Pela 3ª Lei, a reação tem mesmo módulo (40 N) e sentido oposto."
+    },
+    {
+      "id": 28,
+      "assunto": "Enunciado da 3ª Lei",
+      "enunciado": "A 3ª Lei de Newton também é conhecida como:",
+      "alternativas": [
+        { "letra": "A", "texto": "Lei da inércia.", "correta": false },
+        { "letra": "B", "texto": "Lei fundamental da dinâmica.", "correta": false },
+        { "letra": "C", "texto": "Lei da ação e reação.", "correta": true },
+        { "letra": "D", "texto": "Lei da gravitação universal.", "correta": false },
+        { "letra": "E", "texto": "Lei de conservação da energia.", "correta": false }
+      ],
+      "explicacao": "A 3ª Lei é chamada de Lei da Ação e Reação."
+    },
+    {
+      "id": 29,
+      "assunto": "Exemplos clássicos",
+      "enunciado": "Na tração de uma corda puxando dois blocos, as forças que a corda exerce em cada bloco:",
+      "alternativas": [
+        { "letra": "A", "texto": "São um par ação-reação entre si.", "correta": false },
+        { "letra": "B", "texto": "São forças de mesma natureza (contato) mas não formam par ação-reação entre os blocos.", "correta": true },
+        { "letra": "C", "texto": "São nulas.", "correta": false },
+        { "letra": "D", "texto": "São iguais e opostas no mesmo corpo.", "correta": false },
+        { "letra": "E", "texto": "São gravitacionais.", "correta": false }
+      ],
+      "explicacao": "A tensão em cada extremidade é uma força de contato; o par ação-reação da tensão em um bloco é a força que esse bloco exerce na corda, não a tensão no outro bloco."
+    },
+    {
+      "id": 30,
+      "assunto": "Exemplos clássicos",
+      "enunciado": "Quando dois patinadores se empurram e se afastam, as forças de interação:",
+      "alternativas": [
+        { "letra": "A", "texto": "São maiores no patinador mais leve.", "correta": false },
+        { "letra": "B", "texto": "Têm o mesmo módulo nos dois.", "correta": true },
+        { "letra": "C", "texto": "Dependem da velocidade inicial.", "correta": false },
+        { "letra": "D", "texto": "São nulas.", "correta": false },
+        { "letra": "E", "texto": "São diferentes.", "correta": false }
+      ],
+      "explicacao": "As forças do par ação-reação têm sempre o mesmo módulo; as acelerações diferem conforme as massas."
+    },
+    {
+      "id": 31,
+      "assunto": "Ação-reação vs. forças equilibradas",
+      "enunciado": "Em um quadro pendurado em repouso na parede, peso e tração do fio são:",
+      "alternativas": [
+        { "letra": "A", "texto": "Um par ação-reação.", "correta": false },
+        { "letra": "B", "texto": "Forças equilibradas no quadro.", "correta": true },
+        { "letra": "C", "texto": "Forças de naturezas iguais.", "correta": false },
+        { "letra": "D", "texto": "Forças perpendiculares.", "correta": false },
+        { "letra": "E", "texto": "Forças inexistentes.", "correta": false }
+      ],
+      "explicacao": "Peso e tração atuam no mesmo corpo (quadro), cancelam-se: forças equilibradas, não par ação-reação."
+    },
+    {
+      "id": 32,
+      "assunto": "Enunciado da 3ª Lei",
+      "enunciado": "Qual afirmação sobre ação e reação é VERDADEIRA?",
+      "alternativas": [
+        { "letra": "A", "texto": "Ação e reação atuam no mesmo corpo e se cancelam.", "correta": false },
+        { "letra": "B", "texto": "Ação e reação têm sentidos iguais.", "correta": false },
+        { "letra": "C", "texto": "Ação e reação têm módulos iguais e atuam em corpos diferentes.", "correta": true },
+        { "letra": "D", "texto": "Ação e reação têm naturezas diferentes.", "correta": false },
+        { "letra": "E", "texto": "A reação é sempre maior que a ação.", "correta": false }
+      ],
+      "explicacao": "Ação e reação têm mesmo módulo, mesma direção, sentidos opostos, mesma natureza e atuam em corpos diferentes."
+    }
+  ]
+}

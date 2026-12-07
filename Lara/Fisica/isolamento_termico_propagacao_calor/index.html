@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plataforma de estudos para Ensino Fundamental e Médio">
+  <title>Estuda+ | Plataforma de Estudos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+  <header class="ds-header">
+    <div class="container ds-nav">
+      <a href="../index.html" class="ds-nav__back" aria-label="Voltar para a matéria">← Voltar</a>
+      <span class="ds-nav__brand">Estuda+</span>
+      <button class="ds-nav__toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-list">
+        <span class="ds-nav__hamburger"></span>
+      </button>
+      <nav aria-label="Navegação principal" class="ds-nav__menu" id="nav-menu">
+        <ul class="ds-nav__list" id="nav-list" role="list">
+          <li><a href="#resumo" class="ds-nav__link" data-section="resumo" aria-current="page">Resumo</a></li>
+          <li><a href="#quiz" class="ds-nav__link" data-section="quiz">Quiz</a></li>
+          <li><a href="#simulado" class="ds-nav__link" data-section="simulado">Simulado</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <div class="ds-progress-bar" id="reading-progress" aria-label="Progresso de leitura" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <div class="ds-progress-bar__fill"></div>
+    </div>
+
+    <section id="resumo" class="ds-section" aria-label="Sessão de Resumo">
+      <article class="ds-summary-card ds-card">
+        <h1 id="summary-title">Física — Isolamento Térmico e Propagação do Calor</h1>
+        <p class="ds-lead">Revisão completa de Isolamento Térmico e Propagação do Calor para o Primeiro Ano do Ensino Médio. Estude os mecanismos de condução, convecção e radiação, a diferença entre condutores e isolantes, o isolamento em construções e as leis qualitativas da transferência de calor.</p>
+
+        <div class="ds-summary-content" id="summary-content">
+          <section class="ds-study-block">
+            <h2>🌡️ Calor, Temperatura e Unidades</h2>
+            <p><strong>Temperatura</strong> mede o grau de agitação das moléculas de um corpo (estado térmico). <strong>Calor</strong> é a energia térmica que se transfere de um corpo para outro em virtude de uma <strong>diferença de temperatura</strong>. O calor flui sempre do corpo mais quente para o mais frio, nunca o contrário. Quando as temperaturas se igualam, cessa a troca líquida de calor: é o <strong>equilíbrio térmico</strong>.</p>
+            <div class="ds-highlight ds-highlight--formula">Unidades de temperatura: °C (Celsius), K (Kelvin), °F (Fahrenheit) | Conversão: K = °C + 273,15 | °F = 1,8·°C + 32 | Unidades de calor: caloria (cal), quilocaloria (kcal), joule (J) | Relação: 1 cal = 4,186 J (1 kcal = 4.186 J) | Calor específico da água: c ≈ 1 cal/g·°C = 4.186 J/kg·K</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir temperatura com calor é o erro mais frequente: um iceberg tem baixa temperatura mas grande quantidade de calor (por causa da massa). Outro erro: usar a temperatura em °C em fórmulas que exigem Kelvin (conversões de gás, radiação). Atenção à direção do fluxo: calor sempre vai do mais quente para o mais frio. A caloria é uma unidade de energia, não de temperatura.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Uma xícara de café a 80 °C esfria até 20 °C. O calor cedido pelo café é absorvido pelo ambiente. A transferência ocorre por diferença de temperatura e cessa quando ambos atingem a mesma temperatura (equilíbrio térmico).</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>🔗 Condução Térmica</h2>
+            <p>Na <strong>condução</strong>, o calor se propaga por <strong>contato direto</strong>, sem movimento de matéria. As moléculas mais agitadas (mais quentes) transmitem energia às vizinhas por colisões. É o principal mecanismo em <strong>sólidos</strong>. A taxa de condução depende do material, da área, da diferença de temperatura e da espessura.</p>
+            <div class="ds-highlight ds-highlight--formula">Lei de Fourier (qualitativa): Q/t = k · A · (ΔT / d) | k = condutividade térmica (W/m·K) | A = área da seção (m²) | ΔT = diferença de temperatura (K ou °C) | d = espessura (m) | Quanto maior k, melhor condutor; quanto menor k, melhor isolante</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Achar que a condução ocorre por movimento de massa — isso é convecção. Outro erro: confundir condutividade térmica com capacidade térmica. A condução é mais eficiente em metais por causa dos elétrons livres. Cuidado: um material pode ser bom condutor elétrico e térmico (metais) ou mau condutor dos dois (plásticos, madeira).</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> O cabo de uma panela de alumínio aquece rapidamente (bom condutor), enquanto o cabo de madeira permanece frio (isolante). A colher de metal dentro do chá quente esquenta mais rápido que a de plástico.</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>🪵 Condutores e Isolantes Térmicos</h2>
+            <p><strong>Condutores</strong> permitem a passagem fácil do calor (alta condutividade k). <strong>Isolantes</strong> dificultam a passagem (baixa k). A escolha do material determina a eficiência do isolamento. Metais são excelentes condutores; ar, madeira, plásticos, lã de vidro e isopor são bons isolantes. O ar parado é um dos melhores isolantes, por isso materiais porosos (que aprisionam ar) são muito usados.</p>
+            <div class="ds-highlight ds-highlight--formula">Bons condutores: cobre, alumínio, ferro, prata, ouro (k alto) | Bons isolantes: ar, madeira, plástico, borracha, lã de vidro, isopor, cortiça (k baixo) | Comparação: k_cobre ≈ 400 W/m·K | k_ar ≈ 0,026 W/m·K (cerca de 15.000 vezes menor)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Achar que "frio" passa — na verdade é o calor que sai. O isolante não "gera frio", apenas reduz a troca. Outro erro: esquecer que o ar movimenta-se (convecção) e perde seu poder isolante; por isso isolantes porosos devem ser selados. Metais brilhantes podem ser bons refletores de radiação mesmo sendo condutores.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Uma garrafa térmica (ampola de Dewar) usa vácuo entre duas paredes de vidro para eliminar condução e convecção, e superfícies espelhadas para refletir a radiação. Assim conserva a temperatura por horas.</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>🌀 Convecção Térmica</h2>
+            <p>Na <strong>convecção</strong>, o calor se propaga por <strong>movimento de massa</strong> de um fluido (líquido ou gás). O fluido aquecido torna-se menos denso e sobe; o mais frio, mais denso, desce. Esse ciclo cria <strong>correntes de convecção</strong>. Pode ser <strong>natural</strong> (por diferença de densidade) ou <strong>forçada</strong> (com ventiladores, bombas).</p>
+            <div class="ds-highlight ds-highlight--formula">Convecção natural: fluido aquecido expande → densidade diminui → sobe | fluido frio contrai → densidade aumenta → desce | Convecção forçada: uso de ventiladores/bombas para acelerar a troca | Exemplos: brisa marítima, fervura da água, aquecedor de ambiente, ar-condicionado</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir convecção com condução: na convecção há transporte de massa do fluido; na condução, não. Outro erro: achar que o ar quente "sobe" por ser mais pesado — na verdade é menos denso. Em ambientes fechados, a convecção pode criar camadas de ar quente no teto e frio no chão.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Ao aquecer água em uma panela, a água do fundo (mais quente) sobe e a do topo (mais fria) desce, criando um ciclo. No verão, a brisa marítima ocorre porque a terra aquece mais rápido que o mar, gerando convecção.</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>☀️ Radiação Térmica</h2>
+            <p>Na <strong>radiação</strong>, o calor se propaga por <strong>ondas eletromagnéticas</strong>, sem necessidade de meio material — atravessa o vácuo. Todos os corpos emitem radiação térmica; a intensidade depende da temperatura e da natureza da superfície. Superfícies escuras e mates absorvem e emitem mais radiação; superfícies claras e brilhantes refletem mais.</p>
+            <div class="ds-highlight ds-highlight--formula">Lei de Stefan-Boltzmann (qualitativa): P = ε · σ · A · T⁴ | P = potência radiada (W) | ε = emissividade (0 a 1) | σ = constante de Stefan-Boltzmann | A = área (m²) | T = temperatura absoluta (K) | Superfícies: escuras/mates → ε alto (absorvem/emitem mais) | claras/brilhantes → ε baixo (refletem mais)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Achar que a radiação precisa de ar ou meio — ela atravessa o vácuo (é assim que o Sol aquece a Terra). Outro erro: confundir radiação térmica com radiação ionizante (raios X, gama) — são fenômenos diferentes. Lembrar que a temperatura deve estar em Kelvin na lei de Stefan-Boltzmann (T⁴). Superfícies pretas são boas absorvedoras E emissores.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> No verão, roupas claras refletem a radiação solar e mantêm o corpo mais fresco; roupas escuras absorvem e aquecem. O efeito estufa ocorre porque gases da atmosfera absorvem radiação infravermelha emitida pela Terra.</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>🏠 Isolamento Térmico em Construções</h2>
+            <p>O <strong>isolamento térmico</strong> reduz a troca de calor entre o interior e o exterior de um edifício, diminuindo o consumo de energia (aquecimento no inverno, refrigeração no verão). Usa-se materiais de baixa condutividade, barreiras a vapor, paredes duplas com ar, vidro duplo (duplo envidraçado), telhados com isolante e cores claras nas superfícies externas.</p>
+            <div class="ds-highlight ds-highlight--formula">Estratégias: paredes duplas com câmara de ar | vidro duplo (ar entre duas lâminas) | lã de vidro/mineral no telhado | isopor (EPS) em paredes | barreira a vapor | cores claras nas fachadas (refletem radiação) | vegetação no telhado (telhado verde) | evite pontes térmicas (elementos metálicos contínuos)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Pensar que isolamento "bloqueia" todo calor — ele apenas reduz o fluxo. Pontes térmicas (vigas metálicas, janelas sem ruptura de ponte térmica) podem anular o efeito do isolante. Outro erro: isolar sem ventilação adequada, causando condensação e mofo. O isolamento deve ser contínuo e sem falhas.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Uma casa com paredes de tijolo maciço e telhado sem isolante perde muito calor no inverno. Adicionar lã de vidro no telhado e vidro duplo nas janelas reduz drasticamente a perda, economizando energia.</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>⚖️ Leis Qualitativas da Propagação do Calor</h2>
+            <p>Resumo das leis qualitativas: (1) O calor flui espontaneamente do corpo mais quente para o mais frio. (2) A taxa de transferência é proporcional à diferença de temperatura e à área, e inversamente proporcional à espessura. (3) Materiais com alta condutividade transferem mais rápido. (4) A convecção requer fluido e depende da densidade. (5) A radiação independe de meio e cresce com a quarta potência da temperatura absoluta. (6) No equilíbrio térmico, não há troca líquida.</p>
+            <div class="ds-highlight ds-highlight--formula">Lei zero da termodinâmica: equilíbrio térmico é transitivo (A=B e B=C ⇒ A=C) | 1ª lei: conservação da energia (calor = variação de energia interna + trabalho) | Fluxo de calor: doente → frio (sempre) | Gradiente térmico: ΔT/d (maior gradiente → maior fluxo)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Achar que o "frio" se propaga — é o calor que se afasta. Outro erro: esquecer que a radiação depende de T⁴ (em Kelvin), então pequenas variações de temperatura causam grandes variações de radiação. Confundir condução (sólidos) com convecção (fluidos) é comum em problemas mistos.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Uma xícara de café quente perde calor por condução (xícara), convecção (ar ao redor) e radiação (superfície). Colocar uma tampa reduz a convecção (evaporação) e mantém o café quente por mais tempo.</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>☕ Exemplos Cotidianos</h2>
+            <p>A propagação do calor está presente em inúmeras situações do dia a dia: cozinhar (condução na panela, convecção no forno, radiação no grill), vestuário (lã isola, algodão respira), construção (isolamento, ventilação), transporte (garrafa térmica, radiador do carro) e clima (brisa, efeito estufa).</p>
+            <div class="ds-highlight ds-highlight--formula">Cotidiano: panela de cobre (condução) | cabo de madeira (isolante) | casaco de lã (isolamento) | garrafa térmica (vácuo + reflexão) | roupas claras no verão (reflexão da radiação) | ventilação cruzada (convecção forçada) | fogão a lenha (radiação + convecção) | radiador (convecção)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Achar que uma roupa "aquece" — ela apenas reduz a perda de calor do corpo. Outro erro: esquecer que o suor resfria por evaporação (mudança de fase), não por condução. Em problemas, identifique qual mecanismo predomina em cada situação.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> No inverno, vestir várias camadas finas isola melhor que uma grossa, pois o ar entre as camadas é isolante. No verão, roupas leves e claras refletem a radiação solar e permitem a evaporação do suor.</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>✅ Checklist de Preparação</h2>
+            <ul>
+              <li>Sei diferenciar temperatura de calor e suas unidades (°C, K, cal, J)</li>
+              <li>Compreendo a condução térmica e a lei de Fourier (qualitativa)</li>
+              <li>Sei distinguir condutores (metais) de isolantes (ar, madeira, plásticos, lã)</li>
+              <li>Entendo a convecção (natural e forçada) em fluidos</li>
+              <li>Compreendo a radiação térmica e a lei de Stefan-Boltzmann (qualitativa)</li>
+              <li>Sei que superfícies escuras/mates absorvem e emitem mais radiação</li>
+              <li>Conheço estratégias de isolamento térmico em construções</li>
+              <li>Sei aplicar as leis qualitativas da propagação do calor</li>
+              <li>Consigo identificar o mecanismo predominante em exemplos cotidianos</li>
+            </ul>
+            <div class="ds-highlight ds-highlight--formula" style="margin-top: var(--space-4);">
+              Dica final: O calor sempre flui do mais quente para o mais frio. Identifique o mecanismo (condução em sólidos, convecção em fluidos, radiação sem meio) e o material (condutor vs isolante) antes de responder. Lembre-se: 1 cal = 4,186 J e a radiação cresce com T⁴ (em Kelvin)!
+            </div>
+          </section>
+        </div>
+      </article>
+    </section>
+
+    <section id="quiz" class="ds-section" aria-label="Sessão de Quiz" hidden>
+      <div class="ds-quiz-container">
+        <article class="ds-question-card ds-card" id="current-question" aria-live="polite">
+          <div class="ds-options" role="radiogroup" aria-label="Alternativas">
+          </div>
+          <div class="ds-feedback-panel" id="quiz-feedback" aria-live="assertive" hidden></div>
+          <div style="text-align: right; margin-top: var(--space-6);">
+            <button class="ds-btn ds-btn--primary" id="quiz-next" disabled>Próxima Questão</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="simulado" class="ds-section" aria-label="Sessão de Simulado" hidden>
+      <div class="ds-exam-panel">
+        <div class="ds-exam-info">
+          <time class="ds-timer-display" id="exam-timer" aria-live="off">45:00</time>
+          <p style="font-size: var(--fs-sm); color: var(--ds-text-light); margin: 0;">Tempo restante</p>
+        </div>
+        <nav class="ds-question-nav" id="question-navigator" aria-label="Navegação entre questões"></nav>
+        <div class="ds-exam-actions">
+          <button class="ds-btn ds-btn--secondary" id="exam-pause">Pausar</button>
+          <button class="ds-btn ds-btn--primary" id="exam-finish">Finalizar</button>
+        </div>
+      </div>
+
+      <div class="ds-exam-content" style="margin-top: var(--space-8); padding-bottom: var(--space-12);">
+        <article class="ds-question-card ds-card" id="exam-question-view">
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/app.js" type="module"></script>
+</body>
+</html>

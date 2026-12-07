@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plataforma de estudos para Ensino Fundamental e Médio">
+  <title>Estuda+ | Plataforma de Estudos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+  <header class="ds-header">
+    <div class="container ds-nav">
+      <a href="../index.html" class="ds-nav__back" aria-label="Voltar para a matéria">← Voltar</a>
+      <span class="ds-nav__brand">Estuda+</span>
+      <button class="ds-nav__toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-list">
+        <span class="ds-nav__hamburger"></span>
+      </button>
+      <nav aria-label="Navegação principal" class="ds-nav__menu" id="nav-menu">
+        <ul class="ds-nav__list" id="nav-list" role="list">
+          <li><a href="#resumo" class="ds-nav__link" data-section="resumo" aria-current="page">Resumo</a></li>
+          <li><a href="#quiz" class="ds-nav__link" data-section="quiz">Quiz</a></li>
+          <li><a href="#simulado" class="ds-nav__link" data-section="simulado">Simulado</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <div class="ds-progress-bar" id="reading-progress" aria-label="Progresso de leitura" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <div class="ds-progress-bar__fill"></div>
+    </div>
+
+    <section id="resumo" class="ds-section" aria-label="Sessão de Resumo">
+      <article class="ds-summary-card ds-card">
+        <h1 id="summary-title">Física — Primeira Equação da Cinemática</h1>
+        <p class="ds-lead">Equação v = v₀ + a·t: significado dos termos, sinais, gráfico v×t e relação com o MRUV. Primeiro Ano do Ensino Médio.</p>
+
+        <div class="ds-summary-content" id="summary-content">
+          <section class="ds-study-block">
+            <h2>A Primeira Equação da Cinemática</h2>
+            <p>No MRUV a <strong>aceleração é constante</strong> e diferente de zero. A velocidade varia de forma uniforme ao longo do tempo. A <strong>primeira equação da cinemática</strong> (função horária da velocidade) relaciona a velocidade final <strong>v</strong> com a velocidade inicial <strong>v₀</strong>, a aceleração <strong>a</strong> e o tempo <strong>t</strong>:</p>
+            <div class="ds-highlight ds-highlight--formula">v = v₀ + a·t | v, v₀ em m/s | a em m/s² | t em s | Se a = 0, então v = v₀ (caso do MRU)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir a velocidade inicial (v₀) com a velocidade final (v). Outro erro: esquecer o sinal da aceleração — aceleração negativa reduz a velocidade quando os sinais são opostos. Atenção às unidades: não misture km/h com segundos; converta km/h para m/s dividindo por 3,6. Lembre-se que a equação vale apenas para aceleração constante (MRUV).</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um carro parte com v₀ = 10 m/s e acelera a 2 m/s². Em t = 5 s: v = 10 + 2·5 = 20 m/s. Se a aceleração fosse nula, a velocidade permaneceria 10 m/s para sempre (MRU).</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>Significado dos Termos</h2>
+            <p><strong>v₀</strong> é a velocidade no instante inicial (t = 0). <strong>a</strong> é a taxa de variação da velocidade (aceleração). <strong>t</strong> é o tempo decorrido. <strong>v</strong> é a velocidade no instante t. A equação diz que a velocidade final é a inicial mais a variação <strong>a·t</strong> (que pode ser positiva ou negativa).</p>
+            <div class="ds-highlight ds-highlight--formula">Δv = v − v₀ = a·t | a = Δv/Δt = (v − v₀)/t | Aceleração média: aₘ = Δv/Δt</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Usar (v + v₀)/t em vez de (v − v₀)/t ao calcular a aceleração. Outro erro: inverter a ordem da subtração, obtendo o sinal oposto. Lembre-se que a aceleração é a variação da velocidade dividida pela variação do tempo, e a ordem deve ser consistente (final menos inicial).</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um veículo freia de 30 m/s até parar em 6 s. a = (0 − 30)/6 = −5 m/s². O sinal negativo indica que a aceleração se opõe ao movimento (retardado).</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>Gráfico v × t</h2>
+            <p>No MRUV, o gráfico da velocidade em função do tempo é uma <strong>reta</strong>. A <strong>inclinação</strong> (coeficiente angular) da reta é a aceleração: <strong>a = Δv/Δt</strong>. A <strong>área sob a reta</strong> entre dois instantes é numericamente igual ao <strong>deslocamento</strong> ΔS no intervalo.</p>
+            <div class="ds-highlight ds-highlight--formula">a = tg θ = Δv/Δt (inclinação) | ΔS = área sob a reta | Reta horizontal → a = 0 (MRU) | Inclinação positiva → a > 0 | Inclinação negativa → a < 0</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir inclinação com área: a inclinação dá a aceleração, a área dá o deslocamento. Outro erro: calcular a área como retângulo quando a figura é um trapézio (use ΔS = (v₀ + v)·t/2). Também é comum esquecer que a área pode ser negativa quando a reta fica abaixo do eixo do tempo.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Reta passando por (0, 10) e (5, 20) (SI): a = (20 − 10)/5 = 2 m/s². Área do trapézio = (10 + 20)/2 · 5 = 75 m de deslocamento.</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>Acelerado vs. Retardado (sinais)</h2>
+            <p>A classificação depende dos <strong>sinais</strong> de v e a, não do sentido do movimento. Quando v e a têm o <strong>mesmo sinal</strong>, o módulo da velocidade aumenta: movimento <strong>acelerado</strong>. Quando têm <strong>sinais opostos</strong>, o módulo diminui: movimento <strong>retardado</strong>.</p>
+            <div class="ds-highlight ds-highlight--formula">Acelerado: v·a > 0 (mesmo sinal) | Retardado: v·a < 0 (sinais opostos) | Progressivo: v > 0 | Retrógrado: v < 0</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Associar aceleração negativa sempre a movimento retardado. Um corpo descendo (v < 0) com aceleração negativa (a < 0) está ACELERADO (mesmo sinal). Outro erro: dizer que a velocidade é negativa porque o movimento é retardado — a velocidade negativa indica apenas sentido oposto ao referencial.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Subindo: v > 0 e a < 0 → retardado. Descendo: v < 0 e a < 0 → acelerado. Um objeto lançado para cima sobe retardado e desce acelerado, ambos com a = −g.</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>Relação com as Demais Equações (contexto)</h2>
+            <p>A primeira equação é uma das três equações do MRUV. Integrando-a (ou combinando com a definição de velocidade média) obtém-se a <strong>equação horária da posição</strong> e a <strong>equação de Torricelli</strong>, usada quando o tempo não é conhecido.</p>
+            <div class="ds-highlight ds-highlight--formula">v = v₀ + a·t (1ª equação) | S = S₀ + v₀·t + (a/2)·t² (horária da posição) | v² = v₀² + 2·a·ΔS (Torricelli) | Use Torricelli quando t não é dado</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Usar a primeira equação quando o problema pede posição/distância (use a horária). Usar Torricelli quando o tempo é dado e solicitado. Outro erro: esquecer que ΔS = S − S₀ na Torricelli pode ser negativo, afetando o resultado de v².</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um corpo parte do repouso (v₀ = 0) com a = 4 m/s². Em 3 s: v = 12 m/s e S = 0 + 0 + (4/2)·9 = 18 m. Por Torricelli: v² = 0 + 2·4·18 = 144 → v = 12 m/s (confere).</p>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>Checklist de Preparação</h2>
+            <ul>
+              <li>Sei escrever e aplicar v = v₀ + a·t</li>
+              <li>Identifico corretamente v₀, v, a e t em um problema</li>
+              <li>Converto km/h para m/s quando necessário</li>
+              <li>Classifico o movimento como acelerado ou retardado pelos sinais de v e a</li>
+              <li>Interpreto a inclinação e a área do gráfico v×t</li>
+              <li>Sei quando usar a equação horária da posição e a de Torricelli</li>
+              <li>Resolvo problemas de frenagem (tempo e distância até parar)</li>
+            </ul>
+            <div class="ds-highlight ds-highlight--formula" style="margin-top: var(--space-4);">
+              Dica final: Sempre verifique o sinal da aceleração e da velocidade antes de classificar o movimento. Aceleração negativa não é sinônimo de retardado — depende do sinal da velocidade!
+            </div>
+          </section>
+        </div>
+      </article>
+    </section>
+
+    <section id="quiz" class="ds-section" aria-label="Sessão de Quiz" hidden>
+      <div class="ds-quiz-container">
+        <article class="ds-question-card ds-card" id="current-question" aria-live="polite">
+          <div class="ds-options" role="radiogroup" aria-label="Alternativas">
+          </div>
+          <div class="ds-feedback-panel" id="quiz-feedback" aria-live="assertive" hidden></div>
+          <div style="text-align: right; margin-top: var(--space-6);">
+            <button class="ds-btn ds-btn--primary" id="quiz-next" disabled>Próxima Questão</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="simulado" class="ds-section" aria-label="Sessão de Simulado" hidden>
+      <div class="ds-exam-panel">
+        <div class="ds-exam-info">
+          <time class="ds-timer-display" id="exam-timer" aria-live="off">45:00</time>
+          <p style="font-size: var(--fs-sm); color: var(--ds-text-light); margin: 0;">Tempo restante</p>
+        </div>
+        <nav class="ds-question-nav" id="question-navigator" aria-label="Navegação entre questões"></nav>
+        <div class="ds-exam-actions">
+          <button class="ds-btn ds-btn--secondary" id="exam-pause">Pausar</button>
+          <button class="ds-btn ds-btn--primary" id="exam-finish">Finalizar</button>
+        </div>
+      </div>
+
+      <div class="ds-exam-content" style="margin-top: var(--space-8); padding-bottom: var(--space-12);">
+        <article class="ds-question-card ds-card" id="exam-question-view">
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/app.js" type="module"></script>
+</body>
+</html>

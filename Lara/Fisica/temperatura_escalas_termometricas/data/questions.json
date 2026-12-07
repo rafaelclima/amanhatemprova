@@ -1,0 +1,423 @@
+{
+  "serie": "Primeiro Ano do ensino médio",
+  "disciplina": "Física",
+  "assuntos": ["Conceito de temperatura", "Escalas termométricas", "Conversões", "Pontos fixos e termômetros", "Dilatação térmica"],
+  "questoes": [
+    {
+      "id": 1,
+      "assunto": "Conceito de temperatura",
+      "enunciado": "A temperatura de um corpo está diretamente relacionada a:",
+      "alternativas": [
+        { "letra": "A", "texto": "Quantidade de calor contida no corpo", "correta": false },
+        { "letra": "B", "texto": "Energia cinética média das partículas", "correta": true },
+        { "letra": "C", "texto": "Massa do corpo", "correta": false },
+        { "letra": "D", "texto": "Volume do corpo", "correta": false },
+        { "letra": "E", "texto": "Pressão exercida pelo corpo", "correta": false }
+      ],
+      "explicacao": "A temperatura mede o estado térmico de um corpo e está associada à energia cinética média das partículas que o compõem. Quanto maior a temperatura, maior a agitação térmica."
+    },
+    {
+      "id": 2,
+      "assunto": "Conceito de temperatura",
+      "enunciado": "Qual afirmação distingue corretamente temperatura de calor?",
+      "alternativas": [
+        { "letra": "A", "texto": "São a mesma grandeza física", "correta": false },
+        { "letra": "B", "texto": "Temperatura é propriedade do corpo; calor é energia em trânsito", "correta": true },
+        { "letra": "C", "texto": "Calor mede a agitação térmica das moléculas", "correta": false },
+        { "letra": "D", "texto": "Temperatura depende da massa do corpo", "correta": false },
+        { "letra": "E", "texto": "Calor não depende da diferença de temperatura", "correta": false }
+      ],
+      "explicacao": "Temperatura é uma propriedade de estado (mede agitação térmica), enquanto calor é energia transferida entre corpos devido à diferença de temperatura."
+    },
+    {
+      "id": 3,
+      "assunto": "Conceito de temperatura",
+      "enunciado": "A unidade de temperatura no Sistema Internacional (SI) é:",
+      "alternativas": [
+        { "letra": "A", "texto": "Grau Celsius (°C)", "correta": false },
+        { "letra": "B", "texto": "Grau Fahrenheit (°F)", "correta": false },
+        { "letra": "C", "texto": "Kelvin (K)", "correta": true },
+        { "letra": "D", "texto": "Joule (J)", "correta": false },
+        { "letra": "E", "texto": "Caloria (cal)", "correta": false }
+      ],
+      "explicacao": "No SI, a unidade de temperatura é o Kelvin (K). Celsius e Fahrenheit são escalas de uso prático, mas não são unidades SI."
+    },
+    {
+      "id": 4,
+      "assunto": "Conceito de temperatura",
+      "enunciado": "O zero absoluto corresponde, aproximadamente, a:",
+      "alternativas": [
+        { "letra": "A", "texto": "0 °C", "correta": false },
+        { "letra": "B", "texto": "−273 °C", "correta": true },
+        { "letra": "C", "texto": "0 K convertido em 273 °C", "correta": false },
+        { "letra": "D", "texto": "−100 °C", "correta": false },
+        { "letra": "E", "texto": "−373 °C", "correta": false }
+      ],
+      "explicacao": "O zero absoluto é 0 K, que corresponde a −273,15 °C (aproximadamente −273 °C), a menor temperatura possível."
+    },
+    {
+      "id": 5,
+      "assunto": "Escalas termométricas",
+      "enunciado": "Qual escala termométrica não apresenta valores negativos?",
+      "alternativas": [
+        { "letra": "A", "texto": "Celsius", "correta": false },
+        { "letra": "B", "texto": "Fahrenheit", "correta": false },
+        { "letra": "C", "texto": "Kelvin", "correta": true },
+        { "letra": "D", "texto": "Todas as escalas", "correta": false },
+        { "letra": "E", "texto": "Nenhuma escala", "correta": false }
+      ],
+      "explicacao": "A escala Kelvin é absoluta: seu zero é o zero absoluto, portanto não há valores negativos."
+    },
+    {
+      "id": 6,
+      "assunto": "Escalas termométricas",
+      "enunciado": "Uma variação de 1 °C corresponde, em Kelvin, a:",
+      "alternativas": [
+        { "letra": "A", "texto": "1 K", "correta": true },
+        { "letra": "B", "texto": "1,8 K", "correta": false },
+        { "letra": "C", "texto": "2 K", "correta": false },
+        { "letra": "D", "texto": "0,5 K", "correta": false },
+        { "letra": "E", "texto": "5 K", "correta": false }
+      ],
+      "explicacao": "As escalas Celsius e Kelvin têm intervalos de mesma magnitude: 1 °C = 1 K. A diferença está apenas no zero (offset de 273)."
+    },
+    {
+      "id": 7,
+      "assunto": "Escalas termométricas",
+      "enunciado": "Na escala Fahrenheit, o ponto de fusão do gelo (a 1 atm) é:",
+      "alternativas": [
+        { "letra": "A", "texto": "0 °F", "correta": false },
+        { "letra": "B", "texto": "32 °F", "correta": true },
+        { "letra": "C", "texto": "100 °F", "correta": false },
+        { "letra": "D", "texto": "212 °F", "correta": false },
+        { "letra": "E", "texto": "−32 °F", "correta": false }
+      ],
+      "explicacao": "A escala Fahrenheit define 32 °F para a fusão do gelo e 212 °F para a ebulição da água (a 1 atm)."
+    },
+    {
+      "id": 8,
+      "assunto": "Escalas termométricas",
+      "enunciado": "Na escala Fahrenheit, o ponto de ebulição da água (a 1 atm) é:",
+      "alternativas": [
+        { "letra": "A", "texto": "100 °F", "correta": false },
+        { "letra": "B", "texto": "180 °F", "correta": false },
+        { "letra": "C", "texto": "212 °F", "correta": true },
+        { "letra": "D", "texto": "32 °F", "correta": false },
+        { "letra": "E", "texto": "0 °F", "correta": false }
+      ],
+      "explicacao": "A água ferve a 212 °F (a 1 atm). O intervalo entre fusão (32 °F) e ebulição (212 °F) é de 180 °F, equivalente a 100 °C."
+    },
+    {
+      "id": 9,
+      "assunto": "Escalas termométricas",
+      "enunciado": "A escala Kelvin é considerada absoluta porque:",
+      "alternativas": [
+        { "letra": "A", "texto": "Seu zero corresponde ao menor valor possível de temperatura", "correta": true },
+        { "letra": "B", "texto": "Não utiliza números decimais", "correta": false },
+        { "letra": "C", "texto": "Mede apenas a temperatura de gases", "correta": false },
+        { "letra": "D", "texto": "É usada somente em laboratórios", "correta": false },
+        { "letra": "E", "texto": "Tem intervalos de 1,8", "correta": false }
+      ],
+      "explicacao": "O zero da escala Kelvin é o zero absoluto, a menor temperatura possível, o que a torna absoluta (termodinâmica)."
+    },
+    {
+      "id": 10,
+      "assunto": "Conversões",
+      "enunciado": "Convertendo 25 °C para Kelvin (aproximação), obtém-se:",
+      "alternativas": [
+        { "letra": "A", "texto": "298 K", "correta": true },
+        { "letra": "B", "texto": "273 K", "correta": false },
+        { "letra": "C", "texto": "323 K", "correta": false },
+        { "letra": "D", "texto": "248 K", "correta": false },
+        { "letra": "E", "texto": "25 K", "correta": false }
+      ],
+      "explicacao": "K = C + 273 = 25 + 273 = 298 K."
+    },
+    {
+      "id": 11,
+      "assunto": "Conversões",
+      "enunciado": "A temperatura de 300 K corresponde a:",
+      "alternativas": [
+        { "letra": "A", "texto": "27 °C", "correta": true },
+        { "letra": "B", "texto": "300 °C", "correta": false },
+        { "letra": "C", "texto": "273 °C", "correta": false },
+        { "letra": "D", "texto": "23 °C", "correta": false },
+        { "letra": "E", "texto": "573 °C", "correta": false }
+      ],
+      "explicacao": "C = K − 273 = 300 − 273 = 27 °C."
+    },
+    {
+      "id": 12,
+      "assunto": "Conversões",
+      "enunciado": "Converter 68 °F para graus Celsius:",
+      "alternativas": [
+        { "letra": "A", "texto": "20 °C", "correta": true },
+        { "letra": "B", "texto": "30 °C", "correta": false },
+        { "letra": "C", "texto": "15 °C", "correta": false },
+        { "letra": "D", "texto": "25 °C", "correta": false },
+        { "letra": "E", "texto": "10 °C", "correta": false }
+      ],
+      "explicacao": "C = (5/9)·(F − 32) = (5/9)·(68 − 32) = (5/9)·36 = 20 °C."
+    },
+    {
+      "id": 13,
+      "assunto": "Conversões",
+      "enunciado": "Converter 100 °C para graus Fahrenheit:",
+      "alternativas": [
+        { "letra": "A", "texto": "180 °F", "correta": false },
+        { "letra": "B", "texto": "212 °F", "correta": true },
+        { "letra": "C", "texto": "100 °F", "correta": false },
+        { "letra": "D", "texto": "32 °F", "correta": false },
+        { "letra": "E", "texto": "72 °F", "correta": false }
+      ],
+      "explicacao": "F = (9/5)·C + 32 = (9/5)·100 + 32 = 180 + 32 = 212 °F."
+    },
+    {
+      "id": 14,
+      "assunto": "Conversões",
+      "enunciado": "A temperatura de −40 °C equivale a:",
+      "alternativas": [
+        { "letra": "A", "texto": "−40 °F", "correta": true },
+        { "letra": "B", "texto": "0 °F", "correta": false },
+        { "letra": "C", "texto": "−72 °F", "correta": false },
+        { "letra": "D", "texto": "40 °F", "correta": false },
+        { "letra": "E", "texto": "−104 °F", "correta": false }
+      ],
+      "explicacao": "F = (9/5)·(−40) + 32 = −72 + 32 = −40 °F. É o ponto em que as escalas Celsius e Fahrenheit coincidem."
+    },
+    {
+      "id": 15,
+      "assunto": "Conversões",
+      "enunciado": "Converter 98,6 °F (temperatura corporal) para Celsius:",
+      "alternativas": [
+        { "letra": "A", "texto": "37 °C", "correta": true },
+        { "letra": "B", "texto": "36 °C", "correta": false },
+        { "letra": "C", "texto": "38 °C", "correta": false },
+        { "letra": "D", "texto": "35 °C", "correta": false },
+        { "letra": "E", "texto": "40 °C", "correta": false }
+      ],
+      "explicacao": "C = (5/9)·(98,6 − 32) = (5/9)·66,6 = 37 °C."
+    },
+    {
+      "id": 16,
+      "assunto": "Conversões",
+      "enunciado": "A temperatura de 0 °F corresponde, aproximadamente, a:",
+      "alternativas": [
+        { "letra": "A", "texto": "−17,8 °C", "correta": true },
+        { "letra": "B", "texto": "0 °C", "correta": false },
+        { "letra": "C", "texto": "−32 °C", "correta": false },
+        { "letra": "D", "texto": "17,8 °C", "correta": false },
+        { "letra": "E", "texto": "−10 °C", "correta": false }
+      ],
+      "explicacao": "C = (5/9)·(0 − 32) = (5/9)·(−32) ≈ −17,8 °C."
+    },
+    {
+      "id": 17,
+      "assunto": "Conversões",
+      "enunciado": "Converter 50 °C para graus Fahrenheit:",
+      "alternativas": [
+        { "letra": "A", "texto": "122 °F", "correta": true },
+        { "letra": "B", "texto": "100 °F", "correta": false },
+        { "letra": "C", "texto": "90 °F", "correta": false },
+        { "letra": "D", "texto": "132 °F", "correta": false },
+        { "letra": "E", "texto": "82 °F", "correta": false }
+      ],
+      "explicacao": "F = (9/5)·50 + 32 = 90 + 32 = 122 °F."
+    },
+    {
+      "id": 18,
+      "assunto": "Conversões",
+      "enunciado": "Converter 212 °F para Kelvin (aproximação):",
+      "alternativas": [
+        { "letra": "A", "texto": "373 K", "correta": true },
+        { "letra": "B", "texto": "273 K", "correta": false },
+        { "letra": "C", "texto": "100 K", "correta": false },
+        { "letra": "D", "texto": "491 K", "correta": false },
+        { "letra": "E", "texto": "32 K", "correta": false }
+      ],
+      "explicacao": "212 °F = 100 °C; K = 100 + 273 = 373 K."
+    },
+    {
+      "id": 19,
+      "assunto": "Conversões",
+      "enunciado": "Converter 37 °C para Kelvin (aproximação):",
+      "alternativas": [
+        { "letra": "A", "texto": "310 K", "correta": true },
+        { "letra": "B", "texto": "37 K", "correta": false },
+        { "letra": "C", "texto": "273 K", "correta": false },
+        { "letra": "D", "texto": "346 K", "correta": false },
+        { "letra": "E", "texto": "410 K", "correta": false }
+      ],
+      "explicacao": "K = 37 + 273 = 310 K."
+    },
+    {
+      "id": 20,
+      "assunto": "Conversões",
+      "enunciado": "Qual expressão converte corretamente graus Fahrenheit para graus Celsius?",
+      "alternativas": [
+        { "letra": "A", "texto": "(F − 32) · 5/9", "correta": true },
+        { "letra": "B", "texto": "F · 5/9 − 32", "correta": false },
+        { "letra": "C", "texto": "F · 9/5 + 32", "correta": false },
+        { "letra": "D", "texto": "(F − 32) · 9/5", "correta": false },
+        { "letra": "E", "texto": "F − 32 · 5/9", "correta": false }
+      ],
+      "explicacao": "Primeiro subtrai-se 32 (ajuste do zero) e depois multiplica-se por 5/9 (ajuste do intervalo). A expressão correta é C = (5/9)·(F − 32)."
+    },
+    {
+      "id": 21,
+      "assunto": "Pontos fixos e termômetros",
+      "enunciado": "Um termômetro mede a temperatura utilizando:",
+      "alternativas": [
+        { "letra": "A", "texto": "Uma propriedade termométrica", "correta": true },
+        { "letra": "B", "texto": "A massa do líquido", "correta": false },
+        { "letra": "C", "texto": "A cor do corpo", "correta": false },
+        { "letra": "D", "texto": "A pressão atmosférica", "correta": false },
+        { "letra": "E", "texto": "O volume fixo do bulbo", "correta": false }
+      ],
+      "explicacao": "O termômetro baseia-se em uma propriedade termométrica, ou seja, uma grandeza que varia com a temperatura (expansão, resistência elétrica, radiação etc.)."
+    },
+    {
+      "id": 22,
+      "assunto": "Pontos fixos e termômetros",
+      "enunciado": "Em um termômetro de mercúrio, a propriedade termométrica utilizada é:",
+      "alternativas": [
+        { "letra": "A", "texto": "Expansão volumétrica do líquido", "correta": true },
+        { "letra": "B", "texto": "Resistência elétrica", "correta": false },
+        { "letra": "C", "texto": "Radiação infravermelha", "correta": false },
+        { "letra": "D", "texto": "Tensão termoelétrica", "correta": false },
+        { "letra": "E", "texto": "Densidade constante", "correta": false }
+      ],
+      "explicacao": "O mercúrio (e outros líquidos) se expande quando aquecido; essa expansão volumétrica é a propriedade termométrica do termômetro de mercúrio."
+    },
+    {
+      "id": 23,
+      "assunto": "Pontos fixos e termômetros",
+      "enunciado": "Termômetros digitais clínicos medem a temperatura com base em:",
+      "alternativas": [
+        { "letra": "A", "texto": "Variação da resistência elétrica de um sensor", "correta": true },
+        { "letra": "B", "texto": "Expansão de mercúrio", "correta": false },
+        { "letra": "C", "texto": "Radiação visível", "correta": false },
+        { "letra": "D", "texto": "Pressão do ar", "correta": false },
+        { "letra": "E", "texto": "Cor do visor", "correta": false }
+      ],
+      "explicacao": "Termômetros digitais usam sensores (termistores) cuja resistência elétrica varia com a temperatura."
+    },
+    {
+      "id": 24,
+      "assunto": "Pontos fixos e termômetros",
+      "enunciado": "Um termômetro de infravermelho mede:",
+      "alternativas": [
+        { "letra": "A", "texto": "A radiação térmica emitida pelo corpo", "correta": true },
+        { "letra": "B", "texto": "A temperatura do ar ambiente", "correta": false },
+        { "letra": "C", "texto": "A pressão sanguínea", "correta": false },
+        { "letra": "D", "texto": "A umidade do ar", "correta": false },
+        { "letra": "E", "texto": "A condutividade térmica", "correta": false }
+      ],
+      "explicacao": "Termômetros de infravermelho captam a radiação térmica emitida pelo corpo, permitindo medição sem contato."
+    },
+    {
+      "id": 25,
+      "assunto": "Pontos fixos e termômetros",
+      "enunciado": "Os pontos fixos da água (fusão e ebulição) são válidos a:",
+      "alternativas": [
+        { "letra": "A", "texto": "1 atm de pressão", "correta": true },
+        { "letra": "B", "texto": "Qualquer pressão", "correta": false },
+        { "letra": "C", "texto": "0 atm", "correta": false },
+        { "letra": "D", "texto": "2 atm de pressão", "correta": false },
+        { "letra": "E", "texto": "Vácuo", "correta": false }
+      ],
+      "explicacao": "Os pontos fixos da água (0 °C e 100 °C) valem a 1 atm. Em outras pressões, os pontos de fusão/ebulição se alteram."
+    },
+    {
+      "id": 26,
+      "assunto": "Pontos fixos e termômetros",
+      "enunciado": "O ponto de fusão da água, em Kelvin (aproximação), é:",
+      "alternativas": [
+        { "letra": "A", "texto": "273 K", "correta": true },
+        { "letra": "B", "texto": "373 K", "correta": false },
+        { "letra": "C", "texto": "0 K", "correta": false },
+        { "letra": "D", "texto": "100 K", "correta": false },
+        { "letra": "E", "texto": "212 K", "correta": false }
+      ],
+      "explicacao": "0 °C + 273 = 273 K."
+    },
+    {
+      "id": 27,
+      "assunto": "Pontos fixos e termômetros",
+      "enunciado": "O ponto de ebulição da água, em Kelvin (aproximação), é:",
+      "alternativas": [
+        { "letra": "A", "texto": "373 K", "correta": true },
+        { "letra": "B", "texto": "273 K", "correta": false },
+        { "letra": "C", "texto": "100 K", "correta": false },
+        { "letra": "D", "texto": "212 K", "correta": false },
+        { "letra": "E", "texto": "473 K", "correta": false }
+      ],
+      "explicacao": "100 °C + 273 = 373 K."
+    },
+    {
+      "id": 28,
+      "assunto": "Conceito de temperatura",
+      "enunciado": "A água apresenta densidade máxima a:",
+      "alternativas": [
+        { "letra": "A", "texto": "0 °C", "correta": false },
+        { "letra": "B", "texto": "4 °C", "correta": true },
+        { "letra": "C", "texto": "100 °C", "correta": false },
+        { "letra": "D", "texto": "−4 °C", "correta": false },
+        { "letra": "E", "texto": "20 °C", "correta": false }
+      ],
+      "explicacao": "A água é uma exceção: sua densidade é máxima a 4 °C, contraindo-se ao ser aquecida de 0 °C a 4 °C (anomalia da água)."
+    },
+    {
+      "id": 29,
+      "assunto": "Dilatação térmica",
+      "enunciado": "Entre os materiais abaixo, qual apresenta maior coeficiente de dilatação linear?",
+      "alternativas": [
+        { "letra": "A", "texto": "Vidro", "correta": false },
+        { "letra": "B", "texto": "Aço", "correta": false },
+        { "letra": "C", "texto": "Cobre", "correta": false },
+        { "letra": "D", "texto": "Alumínio", "correta": true },
+        { "letra": "E", "texto": "Quartzo", "correta": false }
+      ],
+      "explicacao": "O alumínio (~2,4×10⁻⁵ °C⁻¹) tem coeficiente maior que cobre (~1,7), aço (~1,2) e vidro (~0,9)."
+    },
+    {
+      "id": 30,
+      "assunto": "Dilatação térmica",
+      "enunciado": "A fórmula da dilatação linear é:",
+      "alternativas": [
+        { "letra": "A", "texto": "ΔL = α · L₀ · ΔT", "correta": true },
+        { "letra": "B", "texto": "ΔL = α · L₀ · T", "correta": false },
+        { "letra": "C", "texto": "ΔL = α · ΔL · T", "correta": false },
+        { "letra": "D", "texto": "ΔL = β · A₀ · ΔT", "correta": false },
+        { "letra": "E", "texto": "ΔL = γ · V₀ · ΔT", "correta": false }
+      ],
+      "explicacao": "A dilatação linear depende do coeficiente linear α, do comprimento inicial L₀ e da variação de temperatura ΔT (não da temperatura absoluta)."
+    },
+    {
+      "id": 31,
+      "assunto": "Dilatação térmica",
+      "enunciado": "A relação entre os coeficientes de dilatação (linear α, superficial β e volumétrica γ) é, aproximadamente:",
+      "alternativas": [
+        { "letra": "A", "texto": "β ≈ 2α e γ ≈ 3α", "correta": true },
+        { "letra": "B", "texto": "β ≈ α e γ ≈ 2α", "correta": false },
+        { "letra": "C", "texto": "β ≈ 3α e γ ≈ 2α", "correta": false },
+        { "letra": "D", "texto": "Todos são iguais", "correta": false },
+        { "letra": "E", "texto": "γ ≈ α", "correta": false }
+      ],
+      "explicacao": "Para sólidos isotrópicos, o coeficiente superficial é cerca do dobro do linear e o volumétrico é cerca do triplo: β ≈ 2α, γ ≈ 3α."
+    },
+    {
+      "id": 32,
+      "assunto": "Dilatação térmica",
+      "enunciado": "Uma barra de aço de 2,0 m é aquecida de 20 °C para 70 °C (α = 1,2×10⁻⁵ °C⁻¹). O aumento do comprimento é:",
+      "alternativas": [
+        { "letra": "A", "texto": "1,2 mm", "correta": true },
+        { "letra": "B", "texto": "0,6 mm", "correta": false },
+        { "letra": "C", "texto": "2,4 mm", "correta": false },
+        { "letra": "D", "texto": "1,0 mm", "correta": false },
+        { "letra": "E", "texto": "0,12 mm", "correta": false }
+      ],
+      "explicacao": "ΔT = 50 °C. ΔL = 1,2×10⁻⁵ · 2,0 · 50 = 0,0012 m = 1,2 mm."
+    }
+  ]
+}

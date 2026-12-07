@@ -1,0 +1,423 @@
+{
+  "serie": "Primeiro Ano do ensino médio",
+  "disciplina": "Física",
+  "assuntos": ["MRU", "MRUV"],
+  "questoes": [
+    {
+      "id": 1,
+      "assunto": "MRU",
+      "enunciado": "Um carro trafega em uma rodovia com velocidade constante de 90 km/h. Em quanto tempo ele percorrerá uma distância de 225 km?",
+      "alternativas": [
+        { "letra": "A", "texto": "2,0 h", "correta": false },
+        { "letra": "B", "texto": "2,5 h", "correta": true },
+        { "letra": "C", "texto": "3,0 h", "correta": false },
+        { "letra": "D", "texto": "3,5 h", "correta": false },
+        { "letra": "E", "texto": "4,0 h", "correta": false }
+      ],
+      "explicacao": "No MRU, a velocidade é constante e vale v = ΔS/Δt. Assim, Δt = ΔS/v = 225 km / 90 km/h = 2,5 h."
+    },
+    {
+      "id": 2,
+      "assunto": "MRU",
+      "enunciado": "A função horária da posição de um móvel é S = 20 + 5t (no SI). Qual a posição do móvel no instante t = 8 s?",
+      "alternativas": [
+        { "letra": "A", "texto": "40 m", "correta": false },
+        { "letra": "B", "texto": "50 m", "correta": false },
+        { "letra": "C", "texto": "60 m", "correta": true },
+        { "letra": "D", "texto": "70 m", "correta": false },
+        { "letra": "E", "texto": "80 m", "correta": false }
+      ],
+      "explicacao": "Substituindo t = 8 s na função S = 20 + 5t: S = 20 + 5·8 = 20 + 40 = 60 m."
+    },
+    {
+      "id": 3,
+      "assunto": "MRU",
+      "enunciado": "Dois móveis A e B partem simultaneamente de pontos opostos de uma pista retilínea de 400 m. A velocidade de A é 15 m/s e a de B é 10 m/s. Em quanto tempo eles se encontrarão?",
+      "alternativas": [
+        { "letra": "A", "texto": "10 s", "correta": false },
+        { "letra": "B", "texto": "12 s", "correta": false },
+        { "letra": "C", "texto": "16 s", "correta": true },
+        { "letra": "D", "texto": "20 s", "correta": false },
+        { "letra": "E", "texto": "25 s", "correta": false }
+      ],
+      "explicacao": "A velocidade relativa de aproximação é 15 + 10 = 25 m/s. O tempo de encontro é t = distância / velocidade relativa = 400 / 25 = 16 s."
+    },
+    {
+      "id": 4,
+      "assunto": "MRU",
+      "enunciado": "No gráfico da posição em função do tempo (S x t) de um MRU, a inclinação da reta representa:",
+      "alternativas": [
+        { "letra": "A", "texto": "A aceleração do móvel", "correta": false },
+        { "letra": "B", "texto": "A posição inicial do móvel", "correta": false },
+        { "letra": "C", "texto": "A velocidade do móvel", "correta": true },
+        { "letra": "D", "texto": "O deslocamento do móvel", "correta": false },
+        { "letra": "E", "texto": "O tempo total do percurso", "correta": false }
+      ],
+      "explicacao": "No gráfico S x t do MRU, a reta tem equação S = S₀ + v·t. O coeficiente angular da reta é a velocidade (v = ΔS/Δt), que corresponde à inclinação da reta."
+    },
+    {
+      "id": 5,
+      "assunto": "MRU",
+      "enunciado": "Um trem de 200 m de comprimento atravessa completamente um túnel de 300 m com velocidade constante de 20 m/s. Quanto tempo dura a travessia?",
+      "alternativas": [
+        { "letra": "A", "texto": "15 s", "correta": false },
+        { "letra": "B", "texto": "20 s", "correta": false },
+        { "letra": "C", "texto": "25 s", "correta": true },
+        { "letra": "D", "texto": "30 s", "correta": false },
+        { "letra": "E", "texto": "35 s", "correta": false }
+      ],
+      "explicacao": "A distância total percorrida é o comprimento do trem mais o túnel: 200 + 300 = 500 m. Com v = 20 m/s: t = 500/20 = 25 s."
+    },
+    {
+      "id": 6,
+      "assunto": "MRU",
+      "enunciado": "Um atleta corre 100 m em 10 s mantendo velocidade constante. Qual é sua velocidade em km/h?",
+      "alternativas": [
+        { "letra": "A", "texto": "10 km/h", "correta": false },
+        { "letra": "B", "texto": "18 km/h", "correta": false },
+        { "letra": "C", "texto": "24 km/h", "correta": false },
+        { "letra": "D", "texto": "30 km/h", "correta": false },
+        { "letra": "E", "texto": "36 km/h", "correta": true }
+      ],
+      "explicacao": "v = ΔS/Δt = 100 m / 10 s = 10 m/s. Para converter m/s em km/h, multiplica-se por 3,6: 10 × 3,6 = 36 km/h."
+    },
+    {
+      "id": 7,
+      "assunto": "MRU",
+      "enunciado": "A função horária S = 50 - 8t (SI) descreve o movimento de um móvel. Podemos afirmar que:",
+      "alternativas": [
+        { "letra": "A", "texto": "O movimento é progressivo e a posição inicial é 50 m", "correta": false },
+        { "letra": "B", "texto": "O movimento é retrógrado e a posição inicial é -8 m", "correta": false },
+        { "letra": "C", "texto": "O movimento é retrógrado e a posição inicial é 50 m", "correta": true },
+        { "letra": "D", "texto": "O movimento é progressivo e a velocidade é -8 m/s", "correta": false },
+        { "letra": "E", "texto": "O movimento é acelerado e a posição inicial é 50 m", "correta": false }
+      ],
+      "explicacao": "Na função S = 50 - 8t, S₀ = 50 m e v = -8 m/s. A velocidade negativa indica movimento retrógrado (sentido contrário ao da trajetória)."
+    },
+    {
+      "id": 8,
+      "assunto": "MRU",
+      "enunciado": "Uma pessoa caminha 3 km para o norte e, em seguida, 4 km para o leste, sempre com velocidade constante. A distância total percorrida e o módulo do deslocamento vetorial são, respectivamente:",
+      "alternativas": [
+        { "letra": "A", "texto": "7 km e 5 km", "correta": true },
+        { "letra": "B", "texto": "5 km e 7 km", "correta": false },
+        { "letra": "C", "texto": "7 km e 7 km", "correta": false },
+        { "letra": "D", "texto": "5 km e 5 km", "correta": false },
+        { "letra": "E", "texto": "12 km e 5 km", "correta": false }
+      ],
+      "explicacao": "A distância percorrida é a soma dos percursos: 3 + 4 = 7 km. O módulo do deslocamento vetorial é a hipotenusa: √(3² + 4²) = √25 = 5 km."
+    },
+    {
+      "id": 9,
+      "assunto": "MRU",
+      "enunciado": "Qual das situações abaixo caracteriza um Movimento Retilíneo Uniforme?",
+      "alternativas": [
+        { "letra": "A", "texto": "Um carro freando antes de um semáforo", "correta": false },
+        { "letra": "B", "texto": "Uma pedra caindo em queda livre", "correta": false },
+        { "letra": "C", "texto": "Um satélite em órbita circular ao redor da Terra", "correta": false },
+        { "letra": "D", "texto": "Uma escada rolante em funcionamento normal", "correta": true },
+        { "letra": "E", "texto": "Um elevador partindo do térreo", "correta": false }
+      ],
+      "explicacao": "A escada rolante em funcionamento normal move-se em linha reta com velocidade aproximadamente constante, caracterizando um MRU. As demais opções envolvem aceleração ou trajetória curva."
+    },
+    {
+      "id": 10,
+      "assunto": "MRU",
+      "enunciado": "Dois móveis, A e B, movem-se na mesma trajetória com funções horárias Sₐ = 10 + 6t e S_b = 70 - 4t (SI). O instante e a posição de encontro são:",
+      "alternativas": [
+        { "letra": "A", "texto": "t = 4 s e S = 34 m", "correta": false },
+        { "letra": "B", "texto": "t = 5 s e S = 50 m", "correta": false },
+        { "letra": "C", "texto": "t = 6 s e S = 46 m", "correta": true },
+        { "letra": "D", "texto": "t = 8 s e S = 58 m", "correta": false },
+        { "letra": "E", "texto": "t = 10 s e S = 70 m", "correta": false }
+      ],
+      "explicacao": "No encontro, Sₐ = S_b. Logo: 10 + 6t = 70 - 4t → 10t = 60 → t = 6 s. Substituindo: S = 10 + 6·6 = 46 m."
+    },
+    {
+      "id": 11,
+      "assunto": "MRU",
+      "enunciado": "Um móvel percorre 120 m com velocidade de 8 m/s e, em seguida, mais 180 m com velocidade de 12 m/s. A velocidade média no percurso total é, aproximadamente:",
+      "alternativas": [
+        { "letra": "A", "texto": "8,0 m/s", "correta": false },
+        { "letra": "B", "texto": "9,0 m/s", "correta": false },
+        { "letra": "C", "texto": "10,0 m/s", "correta": true },
+        { "letra": "D", "texto": "11,0 m/s", "correta": false },
+        { "letra": "E", "texto": "12,0 m/s", "correta": false }
+      ],
+      "explicacao": "Tempo no 1º trecho: t₁ = 120/8 = 15 s. Tempo no 2º trecho: t₂ = 180/12 = 15 s. vₘ = ΔS_total/Δt_total = 300/30 = 10 m/s."
+    },
+    {
+      "id": 12,
+      "assunto": "MRU",
+      "enunciado": "No gráfico da velocidade em função do tempo (v x t) de um MRU, a área sob a reta entre dois instantes representa:",
+      "alternativas": [
+        { "letra": "A", "texto": "A aceleração do móvel", "correta": false },
+        { "letra": "B", "texto": "A velocidade média", "correta": false },
+        { "letra": "C", "texto": "O deslocamento do móvel", "correta": true },
+        { "letra": "D", "texto": "A posição final do móvel", "correta": false },
+        { "letra": "E", "texto": "O tempo total de percurso", "correta": false }
+      ],
+      "explicacao": "No gráfico v x t, a área sob a curva (que é um retângulo no MRU) é numericamente igual ao deslocamento: ΔS = v × Δt."
+    },
+    {
+      "id": 13,
+      "assunto": "MRU",
+      "enunciado": "Um barco sobe um rio com velocidade de 4 m/s em relação à água. A correnteza tem velocidade de 3 m/s em sentido contrário. A velocidade do barco em relação às margens é:",
+      "alternativas": [
+        { "letra": "A", "texto": "7 m/s rio acima", "correta": false },
+        { "letra": "B", "texto": "7 m/s rio abaixo", "correta": false },
+        { "letra": "C", "texto": "1 m/s rio acima", "correta": true },
+        { "letra": "D", "texto": "1 m/s rio abaixo", "correta": false },
+        { "letra": "E", "texto": "4 m/s rio acima", "correta": false }
+      ],
+      "explicacao": "Como o barco sobe o rio (contra a correnteza), as velocidades se subtraem: v_resultante = 4 - 3 = 1 m/s no sentido rio acima."
+    },
+    {
+      "id": 14,
+      "assunto": "MRU",
+      "enunciado": "Um móvel em MRU obedece à função horária S = -30 + 5t (SI). O instante em que o móvel passa pela origem da trajetória é:",
+      "alternativas": [
+        { "letra": "A", "texto": "2 s", "correta": false },
+        { "letra": "B", "texto": "4 s", "correta": false },
+        { "letra": "C", "texto": "5 s", "correta": false },
+        { "letra": "D", "texto": "6 s", "correta": true },
+        { "letra": "E", "texto": "8 s", "correta": false }
+      ],
+      "explicacao": "O móvel passa pela origem quando S = 0: 0 = -30 + 5t → 5t = 30 → t = 6 s."
+    },
+    {
+      "id": 15,
+      "assunto": "MRU",
+      "enunciado": "A luz solar demora aproximadamente 8 minutos para chegar à Terra. Sabendo que a velocidade da luz é 3,0 × 10⁸ m/s, a distância aproximada entre o Sol e a Terra é:",
+      "alternativas": [
+        { "letra": "A", "texto": "1,44 × 10⁸ km", "correta": true },
+        { "letra": "B", "texto": "1,44 × 10⁹ km", "correta": false },
+        { "letra": "C", "texto": "2,40 × 10⁸ km", "correta": false },
+        { "letra": "D", "texto": "3,00 × 10⁸ km", "correta": false },
+        { "letra": "E", "texto": "5,76 × 10⁸ km", "correta": false }
+      ],
+      "explicacao": "d = v × t = 3,0×10⁸ × (8×60) = 3,0×10⁸ × 480 = 1,44×10¹¹ m = 1,44×10⁸ km."
+    },
+    {
+      "id": 16,
+      "assunto": "MRU",
+      "enunciado": "Um móvel em MRU obedece à função horária S = 40 - 5t (SI). Podemos afirmar que:",
+      "alternativas": [
+        { "letra": "A", "texto": "O movimento é progressivo e a posição inicial é 40 m", "correta": false },
+        { "letra": "B", "texto": "O movimento é retrógrado e a posição inicial é -5 m", "correta": false },
+        { "letra": "C", "texto": "O movimento é retrógrado e a posição inicial é 40 m", "correta": true },
+        { "letra": "D", "texto": "O movimento é progressivo e a velocidade é -5 m/s", "correta": false },
+        { "letra": "E", "texto": "O movimento é acelerado e a posição inicial é 40 m", "correta": false }
+      ],
+      "explicacao": "Na função S = 40 - 5t, S₀ = 40 m e v = -5 m/s. A velocidade negativa indica movimento retrógrado uniforme (a = 0)."
+    },
+    {
+      "id": 17,
+      "assunto": "MRUV",
+      "enunciado": "Um corpo parte do repouso com aceleração constante de 4 m/s². Sua velocidade após 5 segundos será:",
+      "alternativas": [
+        { "letra": "A", "texto": "10 m/s", "correta": false },
+        { "letra": "B", "texto": "15 m/s", "correta": false },
+        { "letra": "C", "texto": "20 m/s", "correta": true },
+        { "letra": "D", "texto": "25 m/s", "correta": false },
+        { "letra": "E", "texto": "40 m/s", "correta": false }
+      ],
+      "explicacao": "Usando v = v₀ + a·t, com v₀ = 0: v = 0 + 4·5 = 20 m/s."
+    },
+    {
+      "id": 18,
+      "assunto": "MRUV",
+      "enunciado": "A função horária da velocidade de um móvel é v = 10 + 2t (SI). A aceleração do móvel e sua classificação são:",
+      "alternativas": [
+        { "letra": "A", "texto": "2 m/s² e movimento retardado", "correta": false },
+        { "letra": "B", "texto": "2 m/s² e movimento acelerado progressivo", "correta": true },
+        { "letra": "C", "texto": "10 m/s² e movimento acelerado", "correta": false },
+        { "letra": "D", "texto": "10 m/s² e movimento progressivo", "correta": false },
+        { "letra": "E", "texto": "5 m/s² e movimento retardado", "correta": false }
+      ],
+      "explicacao": "Da função v = 10 + 2t, a = 2 m/s². Como v₀ = 10 m/s (positiva) e a = 2 m/s² (positiva), velocidade e aceleração têm mesmo sinal: movimento acelerado progressivo."
+    },
+    {
+      "id": 19,
+      "assunto": "MRUV",
+      "enunciado": "Um veículo se move com velocidade de 30 m/s quando começa a frear uniformemente, parando em 6 s. A distância percorrida durante a frenagem é:",
+      "alternativas": [
+        { "letra": "A", "texto": "60 m", "correta": false },
+        { "letra": "B", "texto": "75 m", "correta": false },
+        { "letra": "C", "texto": "90 m", "correta": true },
+        { "letra": "D", "texto": "120 m", "correta": false },
+        { "letra": "E", "texto": "180 m", "correta": false }
+      ],
+      "explicacao": "A aceleração é a = (v - v₀)/t = (0 - 30)/6 = -5 m/s². A distância: ΔS = v₀·t + a·t²/2 = 30·6 + (-5)·36/2 = 180 - 90 = 90 m."
+    },
+    {
+      "id": 20,
+      "assunto": "MRUV",
+      "enunciado": "O gráfico v x t de um MRUV é uma reta inclinada. A aceleração do móvel é numericamente igual:",
+      "alternativas": [
+        { "letra": "A", "texto": "À área sob a reta", "correta": false },
+        { "letra": "B", "texto": "À inclinação da reta", "correta": true },
+        { "letra": "C", "texto": "Ao coeficiente linear da reta", "correta": false },
+        { "letra": "D", "texto": "À área do triângulo formado", "correta": false },
+        { "letra": "E", "texto": "À distância percorrida", "correta": false }
+      ],
+      "explicacao": "No gráfico v x t do MRUV (v = v₀ + a·t), a aceleração é o coeficiente angular da reta, ou seja, sua inclinação: a = Δv/Δt."
+    },
+    {
+      "id": 21,
+      "assunto": "MRUV",
+      "enunciado": "Um corpo parte do repouso com aceleração de 2 m/s². A distância percorrida nos primeiros 4 segundos é:",
+      "alternativas": [
+        { "letra": "A", "texto": "8 m", "correta": false },
+        { "letra": "B", "texto": "12 m", "correta": false },
+        { "letra": "C", "texto": "16 m", "correta": true },
+        { "letra": "D", "texto": "24 m", "correta": false },
+        { "letra": "E", "texto": "32 m", "correta": false }
+      ],
+      "explicacao": "Com v₀ = 0: ΔS = a·t²/2 = 2·4²/2 = 2·16/2 = 16 m."
+    },
+    {
+      "id": 22,
+      "assunto": "MRUV",
+      "enunciado": "A equação de Torricelli para o MRUV é v² = v₀² + 2aΔS. Ela é particularmente útil quando:",
+      "alternativas": [
+        { "letra": "A", "texto": "A velocidade inicial é nula", "correta": false },
+        { "letra": "B", "texto": "O problema não fornece o tempo", "correta": true },
+        { "letra": "C", "texto": "O problema não fornece a aceleração", "correta": false },
+        { "letra": "D", "texto": "A aceleração é nula", "correta": false },
+        { "letra": "E", "texto": "O movimento é retrógrado", "correta": false }
+      ],
+      "explicacao": "A equação de Torricelli relaciona velocidades, aceleração e deslocamento sem envolver o tempo. É usada principalmente quando o tempo não é dado ou não é solicitado."
+    },
+    {
+      "id": 23,
+      "assunto": "MRUV",
+      "enunciado": "A função horária da posição de um móvel é S = 8 + 6t + t² (SI). A velocidade inicial e a aceleração são, respectivamente:",
+      "alternativas": [
+        { "letra": "A", "texto": "8 m/s e 1 m/s²", "correta": false },
+        { "letra": "B", "texto": "6 m/s e 1 m/s²", "correta": false },
+        { "letra": "C", "texto": "6 m/s e 2 m/s²", "correta": true },
+        { "letra": "D", "texto": "8 m/s e 6 m/s²", "correta": false },
+        { "letra": "E", "texto": "8 m/s e 2 m/s²", "correta": false }
+      ],
+      "explicacao": "Comparando com S = S₀ + v₀·t + (a/2)·t², temos S₀ = 8 m, v₀ = 6 m/s, e a/2 = 1 → a = 2 m/s²."
+    },
+    {
+      "id": 24,
+      "assunto": "MRUV",
+      "enunciado": "Um móvel em MRUV tem sua velocidade variando de 10 m/s para 30 m/s em 5 segundos. A aceleração média nesse intervalo é:",
+      "alternativas": [
+        { "letra": "A", "texto": "2 m/s²", "correta": false },
+        { "letra": "B", "texto": "3 m/s²", "correta": false },
+        { "letra": "C", "texto": "4 m/s²", "correta": true },
+        { "letra": "D", "texto": "5 m/s²", "correta": false },
+        { "letra": "E", "texto": "6 m/s²", "correta": false }
+      ],
+      "explicacao": "aₘ = Δv/Δt = (30 - 10)/5 = 20/5 = 4 m/s²."
+    },
+    {
+      "id": 25,
+      "assunto": "MRUV",
+      "enunciado": "No MRUV, quando a velocidade e a aceleração têm sinais opostos, o movimento é classificado como:",
+      "alternativas": [
+        { "letra": "A", "texto": "Progressivo acelerado", "correta": false },
+        { "letra": "B", "texto": "Retrógrado acelerado", "correta": false },
+        { "letra": "C", "texto": "Uniforme", "correta": false },
+        { "letra": "D", "texto": "Retardado", "correta": true },
+        { "letra": "E", "texto": "Repouso", "correta": false }
+      ],
+      "explicacao": "Quando v e a têm sinais opostos, a aceleração age contra o movimento, reduzindo o módulo da velocidade. O movimento é classificado como retardado."
+    },
+    {
+      "id": 26,
+      "assunto": "MRUV",
+      "enunciado": "Um móvel tem velocidade de 15 m/s e aceleração constante de -3 m/s². Após quanto tempo ele para?",
+      "alternativas": [
+        { "letra": "A", "texto": "3 s", "correta": false },
+        { "letra": "B", "texto": "5 s", "correta": true },
+        { "letra": "C", "texto": "6 s", "correta": false },
+        { "letra": "D", "texto": "8 s", "correta": false },
+        { "letra": "E", "texto": "10 s", "correta": false }
+      ],
+      "explicacao": "v = v₀ + a·t → 0 = 15 + (-3)·t → 3t = 15 → t = 5 s."
+    },
+    {
+      "id": 27,
+      "assunto": "MRUV",
+      "enunciado": "A distância percorrida por um corpo em MRUV durante o 3º segundo de movimento é 10 m. Sabendo que partiu do repouso, sua aceleração vale:",
+      "alternativas": [
+        { "letra": "A", "texto": "2 m/s²", "correta": false },
+        { "letra": "B", "texto": "4 m/s²", "correta": true },
+        { "letra": "C", "texto": "5 m/s²", "correta": false },
+        { "letra": "D", "texto": "6 m/s²", "correta": false },
+        { "letra": "E", "texto": "8 m/s²", "correta": false }
+      ],
+      "explicacao": "No MRUV com v₀ = 0, a distância percorrida no n-ésimo segundo é ΔSₙ = (a/2)(2n-1). Para n = 3: 10 = (a/2)·5 → a = 4 m/s²."
+    },
+    {
+      "id": 28,
+      "assunto": "MRUV",
+      "enunciado": "Um foguete parte do repouso e acelera uniformemente a 20 m/s² durante 3 segundos, quando o combustível acaba. A velocidade máxima atingida é:",
+      "alternativas": [
+        { "letra": "A", "texto": "20 m/s", "correta": false },
+        { "letra": "B", "texto": "30 m/s", "correta": false },
+        { "letra": "C", "texto": "40 m/s", "correta": false },
+        { "letra": "D", "texto": "60 m/s", "correta": true },
+        { "letra": "E", "texto": "90 m/s", "correta": false }
+      ],
+      "explicacao": "v = v₀ + a·t = 0 + 20·3 = 60 m/s. Esta é a velocidade máxima, atingida no momento em que o combustível acaba."
+    },
+    {
+      "id": 29,
+      "assunto": "MRUV",
+      "enunciado": "Em um gráfico da aceleração em função do tempo (a x t) para um MRUV, a figura obtida é:",
+      "alternativas": [
+        { "letra": "A", "texto": "Uma reta inclinada", "correta": false },
+        { "letra": "B", "texto": "Uma parábola", "correta": false },
+        { "letra": "C", "texto": "Uma reta horizontal", "correta": true },
+        { "letra": "D", "texto": "Uma hipérbole", "correta": false },
+        { "letra": "E", "texto": "Uma curva exponencial", "correta": false }
+      ],
+      "explicacao": "No MRUV, a aceleração é constante. Portanto, o gráfico a x t é uma reta horizontal (paralela ao eixo do tempo)."
+    },
+    {
+      "id": 30,
+      "assunto": "MRUV",
+      "enunciado": "Um automóvel aumenta sua velocidade de 36 km/h para 108 km/h em 10 segundos. Sua aceleração média em m/s² é:",
+      "alternativas": [
+        { "letra": "A", "texto": "1,0 m/s²", "correta": false },
+        { "letra": "B", "texto": "2,0 m/s²", "correta": true },
+        { "letra": "C", "texto": "3,6 m/s²", "correta": false },
+        { "letra": "D", "texto": "7,2 m/s²", "correta": false },
+        { "letra": "E", "texto": "10,8 m/s²", "correta": false }
+      ],
+      "explicacao": "Convertendo: 36 km/h ÷ 3,6 = 10 m/s; 108 km/h ÷ 3,6 = 30 m/s. a = Δv/Δt = (30-10)/10 = 20/10 = 2 m/s²."
+    },
+    {
+      "id": 31,
+      "assunto": "MRUV",
+      "enunciado": "Um corpo em MRUV tem S₀ = 0, v₀ = 5 m/s e a = 2 m/s². Sua posição em t = 3 s é:",
+      "alternativas": [
+        { "letra": "A", "texto": "15 m", "correta": false },
+        { "letra": "B", "texto": "18 m", "correta": false },
+        { "letra": "C", "texto": "21 m", "correta": false },
+        { "letra": "D", "texto": "24 m", "correta": true },
+        { "letra": "E", "texto": "30 m", "correta": false }
+      ],
+      "explicacao": "S = S₀ + v₀·t + (a/2)·t² = 0 + 5·3 + (2/2)·3² = 15 + 9 = 24 m."
+    },
+    {
+      "id": 32,
+      "assunto": "MRUV",
+      "enunciado": "Um móvel em MRUV tem v₀ = 4 m/s e a = 2 m/s². Sua velocidade em t = 3 s é:",
+      "alternativas": [
+        { "letra": "A", "texto": "6 m/s", "correta": false },
+        { "letra": "B", "texto": "8 m/s", "correta": false },
+        { "letra": "C", "texto": "10 m/s", "correta": true },
+        { "letra": "D", "texto": "12 m/s", "correta": false },
+        { "letra": "E", "texto": "14 m/s", "correta": false }
+      ],
+      "explicacao": "v = v₀ + a·t = 4 + 2·3 = 4 + 6 = 10 m/s."
+    }
+  ]
+}

@@ -1,0 +1,423 @@
+{
+  "serie": "Primeiro Ano do ensino médio",
+  "disciplina": "Física",
+  "assuntos": ["1ª Lei de Newton", "Referencial inercial", "Equilíbrio", "Exemplos e aplicações", "Massa e inércia"],
+  "questoes": [
+    {
+      "id": 1,
+      "assunto": "1ª Lei de Newton",
+      "enunciado": "A 1ª Lei de Newton (Lei da Inércia) afirma que:",
+      "alternativas": [
+        { "letra": "A", "texto": "Todo corpo permanece em repouso ou em movimento retilíneo uniforme, a menos que uma força resultante não nula atue sobre ele", "correta": true },
+        { "letra": "B", "texto": "A força é proporcional à aceleração do corpo", "correta": false },
+        { "letra": "C", "texto": "Toda ação tem uma reação de mesma intensidade e sentido oposto", "correta": false },
+        { "letra": "D", "texto": "Um corpo em movimento precisa de força constante para continuar se movendo", "correta": false },
+        { "letra": "E", "texto": "A inércia é uma força que mantém o corpo em movimento", "correta": false }
+      ],
+      "explicacao": "A 1ª Lei de Newton enuncia a Lei da Inércia: na ausência de força resultante não nula, o corpo mantém seu estado de movimento (repouso ou MRU)."
+    },
+    {
+      "id": 2,
+      "assunto": "1ª Lei de Newton",
+      "enunciado": "Se a força resultante sobre um corpo é zero (ΣF = 0), então sua aceleração é:",
+      "alternativas": [
+        { "letra": "A", "texto": "Igual à velocidade inicial", "correta": false },
+        { "letra": "B", "texto": "Zero", "correta": true },
+        { "letra": "C", "texto": "Igual à massa do corpo", "correta": false },
+        { "letra": "D", "texto": "Constante e diferente de zero", "correta": false },
+        { "letra": "E", "texto": "Igual à força aplicada", "correta": false }
+      ],
+      "explicacao": "Pela 2ª Lei, a = ΣF/m. Se ΣF = 0, então a = 0, independentemente da massa ou da velocidade."
+    },
+    {
+      "id": 3,
+      "assunto": "1ª Lei de Newton",
+      "enunciado": "Segundo a física newtoniana, a força é necessária para:",
+      "alternativas": [
+        { "letra": "A", "texto": "Manter o corpo em movimento retilíneo uniforme", "correta": false },
+        { "letra": "B", "texto": "Alterar o estado de movimento do corpo (acelerar, desacelerar ou mudar a direção)", "correta": true },
+        { "letra": "C", "texto": "Garantir que o corpo permaneça em repouso", "correta": false },
+        { "letra": "D", "texto": "Eliminar a inércia do corpo", "correta": false },
+        { "letra": "E", "texto": "Manter a velocidade constante em trajetória curva", "correta": false }
+      ],
+      "explicacao": "Força não é necessária para manter o movimento, apenas para alterá-lo. Sem força resultante, o corpo segue em repouso ou MRU."
+    },
+    {
+      "id": 4,
+      "assunto": "1ª Lei de Newton",
+      "enunciado": "A inércia de um corpo está diretamente relacionada a:",
+      "alternativas": [
+        { "letra": "A", "texto": "Sua velocidade", "correta": false },
+        { "letra": "B", "texto": "Sua massa", "correta": true },
+        { "letra": "C", "texto": "Sua aceleração", "correta": false },
+        { "letra": "D", "texto": "Sua força peso", "correta": false },
+        { "letra": "E", "texto": "Sua posição", "correta": false }
+      ],
+      "explicacao": "A inércia é a tendência do corpo de manter seu estado de movimento e é medida pela massa: quanto maior a massa, maior a inércia."
+    },
+    {
+      "id": 5,
+      "assunto": "1ª Lei de Newton",
+      "enunciado": "Um corpo move-se com velocidade constante de 5 m/s em linha reta e a força resultante sobre ele é zero. Esse movimento é classificado como:",
+      "alternativas": [
+        { "letra": "A", "texto": "Movimento acelerado", "correta": false },
+        { "letra": "B", "texto": "Movimento retardado", "correta": false },
+        { "letra": "C", "texto": "Movimento retilíneo uniforme (MRU)", "correta": true },
+        { "letra": "D", "texto": "Queda livre", "correta": false },
+        { "letra": "E", "texto": "Movimento circular uniforme", "correta": false }
+      ],
+      "explicacao": "Velocidade constante em linha reta com ΣF = 0 caracteriza o MRU, previsto pela 1ª Lei de Newton (equilíbrio dinâmico)."
+    },
+    {
+      "id": 6,
+      "assunto": "1ª Lei de Newton",
+      "enunciado": "Um corpo está em repouso e a força resultante sobre ele é zero. De acordo com a 1ª Lei de Newton, ele:",
+      "alternativas": [
+        { "letra": "A", "texto": "Começará a se mover espontaneamente", "correta": false },
+        { "letra": "B", "texto": "Permanecerá em repouso", "correta": true },
+        { "letra": "C", "texto": "Acelerará para cima", "correta": false },
+        { "letra": "D", "texto": "Acelerará para baixo", "correta": false },
+        { "letra": "E", "texto": "Entrará em movimento circular", "correta": false }
+      ],
+      "explicacao": "Com ΣF = 0 e v = 0, o corpo permanece em repouso (equilíbrio estático)."
+    },
+    {
+      "id": 7,
+      "assunto": "1ª Lei de Newton",
+      "enunciado": "Qual das alternativas NÃO é uma forma correta de interpretar a 1ª Lei de Newton?",
+      "alternativas": [
+        { "letra": "A", "texto": "A inércia não é uma força", "correta": false },
+        { "letra": "B", "texto": "Na ausência de força resultante, o corpo mantém seu estado de movimento", "correta": false },
+        { "letra": "C", "texto": "ΣF = 0 implica a = 0", "correta": false },
+        { "letra": "D", "texto": "A inércia é uma força que age no sentido do movimento", "correta": true },
+        { "letra": "E", "texto": "Um corpo em MRU está em equilíbrio dinâmico", "correta": false }
+      ],
+      "explicacao": "Inércia não é força; é propriedade da massa. As demais alternativas são interpretações corretas da 1ª Lei."
+    },
+    {
+      "id": 8,
+      "assunto": "Referencial inercial",
+      "enunciado": "Um referencial é considerado inercial quando:",
+      "alternativas": [
+        { "letra": "A", "texto": "Está em repouso absoluto no Universo", "correta": false },
+        { "letra": "B", "texto": "Não possui aceleração (a_ref = 0)", "correta": true },
+        { "letra": "C", "texto": "Está girando com velocidade angular constante", "correta": false },
+        { "letra": "D", "texto": "Move-se com aceleração constante", "correta": false },
+        { "letra": "E", "texto": "Está em queda livre", "correta": false }
+      ],
+      "explicacao": "Referencial inercial é aquele não acelerado (a_ref = 0). Pode estar em repouso ou em MRU em relação a outro inercial."
+    },
+    {
+      "id": 9,
+      "assunto": "Referencial inercial",
+      "enunciado": "O referencial de um automóvel que freia bruscamente é:",
+      "alternativas": [
+        { "letra": "A", "texto": "Inercial, pois a velocidade é grande", "correta": false },
+        { "letra": "B", "texto": "Não-inercial, pois está desacelerando", "correta": true },
+        { "letra": "C", "texto": "Inercial, pois está em movimento", "correta": false },
+        { "letra": "D", "texto": "Inercial, pois a força resultante é zero", "correta": false },
+        { "letra": "E", "texto": "Não-inercial, pois está em repouso", "correta": false }
+      ],
+      "explicacao": "Um referencial acelerado (desaceleração é aceleração negativa) é não-inercial, e nele surgem forças fictícias."
+    },
+    {
+      "id": 10,
+      "assunto": "Referencial inercial",
+      "enunciado": "Em relação à Terra, para experimentos de curta duração, pode-se considerá-la:",
+      "alternativas": [
+        { "letra": "A", "texto": "Perfeitamente não-inercial", "correta": false },
+        { "letra": "B", "texto": "Aproximadamente inercial", "correta": true },
+        { "letra": "C", "texto": "Em queda livre", "correta": false },
+        { "letra": "D", "texto": "Com aceleração infinita", "correta": false },
+        { "letra": "E", "texto": "Em repouso absoluto", "correta": false }
+      ],
+      "explicacao": "Para experimentos curtos, a rotação e translação da Terra são desprezíveis, tornando-a aproximadamente inercial."
+    },
+    {
+      "id": 11,
+      "assunto": "Referencial inercial",
+      "enunciado": "Se um referencial B se move com velocidade constante em relação a um referencial inercial A, então B é:",
+      "alternativas": [
+        { "letra": "A", "texto": "Não-inercial", "correta": false },
+        { "letra": "B", "texto": "Inercial", "correta": true },
+        { "letra": "C", "texto": "Acelerado", "correta": false },
+        { "letra": "D", "texto": "Indefinido", "correta": false },
+        { "letra": "E", "texto": "Dependente da massa", "correta": false }
+      ],
+      "explicacao": "Um referencial que se move com velocidade constante (sem aceleração) em relação a um inercial também é inercial."
+    },
+    {
+      "id": 12,
+      "assunto": "Referencial inercial",
+      "enunciado": "Forças fictícias (como a sensação de ser 'jogado para frente' ao frear) surgem em:",
+      "alternativas": [
+        { "letra": "A", "texto": "Referenciais inerciais", "correta": false },
+        { "letra": "B", "texto": "Referenciais não-inerciais", "correta": true },
+        { "letra": "C", "texto": "Referenciais em repouso absoluto", "correta": false },
+        { "letra": "D", "texto": "Referenciais com velocidade constante", "correta": false },
+        { "letra": "E", "texto": "Referenciais no vácuo", "correta": false }
+      ],
+      "explicacao": "Forças fictícias aparecem apenas em referenciais acelerados (não-inerciais), para 'explicar' o movimento relativo."
+    },
+    {
+      "id": 13,
+      "assunto": "Referencial inercial",
+      "enunciado": "Um passageiro em um ônibus que arranca bruscamente sente-se 'jogado para trás'. A explicação física correta é:",
+      "alternativas": [
+        { "letra": "A", "texto": "Uma força real empurra o passageiro para trás", "correta": false },
+        { "letra": "B", "texto": "O corpo do passageiro tende a permanecer em repouso por inércia enquanto o ônibus acelera para frente", "correta": true },
+        { "letra": "C", "texto": "A gravidade aumenta durante a arrancada", "correta": false },
+        { "letra": "D", "texto": "O ar empurra o passageiro para trás", "correta": false },
+        { "letra": "E", "texto": "A massa do passageiro diminui", "correta": false }
+      ],
+      "explicacao": "Pela inércia, o corpo tende a manter seu estado de repouso enquanto o veículo acelera; no referencial do ônibus (não-inercial) parece haver uma força para trás."
+    },
+    {
+      "id": 14,
+      "assunto": "Equilíbrio",
+      "enunciado": "Um corpo em equilíbrio estático apresenta:",
+      "alternativas": [
+        { "letra": "A", "texto": "Velocidade constante diferente de zero", "correta": false },
+        { "letra": "B", "texto": "Velocidade zero e aceleração zero", "correta": true },
+        { "letra": "C", "texto": "Aceleração constante diferente de zero", "correta": false },
+        { "letra": "D", "texto": "Velocidade variável", "correta": false },
+        { "letra": "E", "texto": "Força resultante não nula", "correta": false }
+      ],
+      "explicacao": "Equilíbrio estático: corpo em repouso (v = 0) com ΣF = 0, logo a = 0."
+    },
+    {
+      "id": 15,
+      "assunto": "Equilíbrio",
+      "enunciado": "Um corpo em equilíbrio dinâmico apresenta:",
+      "alternativas": [
+        { "letra": "A", "texto": "Velocidade zero", "correta": false },
+        { "letra": "B", "texto": "Velocidade constante diferente de zero e aceleração zero", "correta": true },
+        { "letra": "C", "texto": "Aceleração constante diferente de zero", "correta": false },
+        { "letra": "D", "texto": "Força resultante não nula", "correta": false },
+        { "letra": "E", "texto": "Velocidade variável em módulo", "correta": false }
+      ],
+      "explicacao": "Equilíbrio dinâmico: corpo em MRU (v = constante ≠ 0) com ΣF = 0, logo a = 0."
+    },
+    {
+      "id": 16,
+      "assunto": "Equilíbrio",
+      "enunciado": "Um avião voa em linha reta e horizontal com velocidade constante de 800 km/h. Esse estado é um exemplo de:",
+      "alternativas": [
+        { "letra": "A", "texto": "Equilíbrio estático", "correta": false },
+        { "letra": "B", "texto": "Equilíbrio dinâmico", "correta": true },
+        { "letra": "C", "texto": "Movimento acelerado", "correta": false },
+        { "letra": "D", "texto": "Queda livre", "correta": false },
+        { "letra": "E", "texto": "Repouso", "correta": false }
+      ],
+      "explicacao": "Velocidade constante em linha reta com força resultante zero caracteriza equilíbrio dinâmico, mesmo com o avião em movimento."
+    },
+    {
+      "id": 17,
+      "assunto": "Equilíbrio",
+      "enunciado": "Para que um corpo esteja em equilíbrio em duas dimensões, é necessário que:",
+      "alternativas": [
+        { "letra": "A", "texto": "ΣF_x = 0 apenas", "correta": false },
+        { "letra": "B", "texto": "ΣF_y = 0 apenas", "correta": false },
+        { "letra": "C", "texto": "ΣF_x = 0 e ΣF_y = 0", "correta": true },
+        { "letra": "D", "texto": "A velocidade seja zero", "correta": false },
+        { "letra": "E", "texto": "A massa seja nula", "correta": false }
+      ],
+      "explicacao": "Em 2D, o equilíbrio exige que a soma das forças seja zero em ambas as direções (x e y)."
+    },
+    {
+      "id": 18,
+      "assunto": "Equilíbrio",
+      "enunciado": "Um livro em repouso sobre uma mesa está em equilíbrio porque:",
+      "alternativas": [
+        { "letra": "A", "texto": "Não há forças atuando sobre ele", "correta": false },
+        { "letra": "B", "texto": "O peso e a força normal da mesa se cancelam (mesmo módulo, sentidos opostos)", "correta": true },
+        { "letra": "C", "texto": "A inércia anula o peso", "correta": false },
+        { "letra": "D", "texto": "A mesa empurra o livro para cima com força maior que o peso", "correta": false },
+        { "letra": "E", "texto": "O livro está em queda livre", "correta": false }
+      ],
+      "explicacao": "O peso (para baixo) e a normal (para cima) têm mesmo módulo e sentidos opostos, resultando em ΣF = 0."
+    },
+    {
+      "id": 19,
+      "assunto": "Equilíbrio",
+      "enunciado": "Duas forças de ação e reação (3ª Lei) atuam em corpos diferentes. Por isso:",
+      "alternativas": [
+        { "letra": "A", "texto": "Elas sempre se cancelam no mesmo corpo", "correta": false },
+        { "letra": "B", "texto": "Elas não se cancelam no mesmo corpo e não garantem equilíbrio de um único corpo", "correta": true },
+        { "letra": "C", "texto": "O corpo fica automaticamente em equilíbrio", "correta": false },
+        { "letra": "D", "texto": "A força resultante é sempre zero", "correta": false },
+        { "letra": "E", "texto": "A aceleração é sempre nula", "correta": false }
+      ],
+      "explicacao": "Forças de ação e reação atuam em corpos distintos, portanto não se cancelam no mesmo corpo para garantir seu equilíbrio."
+    },
+    {
+      "id": 20,
+      "assunto": "Exemplos e aplicações",
+      "enunciado": "Ao frear bruscamente, um carro desacelera, mas o passageiro sem cinto de segurança:",
+      "alternativas": [
+        { "letra": "A", "texto": "É empurrado para frente por uma força real", "correta": false },
+        { "letra": "B", "texto": "Tende a continuar em movimento por inércia", "correta": true },
+        { "letra": "C", "texto": "Para junto com o carro instantaneamente", "correta": false },
+        { "letra": "D", "texto": "É puxado para trás pelo banco", "correta": false },
+        { "letra": "E", "texto": "Sofre diminuição de massa", "correta": false }
+      ],
+      "explicacao": "Pela inércia, o corpo do passageiro tende a manter sua velocidade enquanto o carro desacelera."
+    },
+    {
+      "id": 21,
+      "assunto": "Exemplos e aplicações",
+      "enunciado": "Uma moeda sobre um cartão é puxada rapidamente. A moeda cai aproximadamente na vertical porque:",
+      "alternativas": [
+        { "letra": "A", "texto": "A gravidade aumenta", "correta": false },
+        { "letra": "B", "texto": "A moeda tende a permanecer em repouso horizontal por inércia", "correta": true },
+        { "letra": "C", "texto": "O cartão empurra a moeda para baixo", "correta": false },
+        { "letra": "D", "texto": "A massa da moeda se anula", "correta": false },
+        { "letra": "E", "texto": "A força resultante é para cima", "correta": false }
+      ],
+      "explicacao": "A moeda tende a manter seu estado de repouso horizontal (inércia) enquanto o cartão é removido; a gravidade então a faz cair."
+    },
+    {
+      "id": 22,
+      "assunto": "Exemplos e aplicações",
+      "enunciado": "Em uma estação espacial em microgravidade, um objeto solto no ar:",
+      "alternativas": [
+        { "letra": "A", "texto": "Cai rapidamente no chão", "correta": false },
+        { "letra": "B", "texto": "Permanece onde está ou segue em linha reta até uma força agir", "correta": true },
+        { "letra": "C", "texto": "Perde sua inércia", "correta": false },
+        { "letra": "D", "texto": "Acelera espontaneamente", "correta": false },
+        { "letra": "E", "texto": "Fica parado apenas se for leve", "correta": false }
+      ],
+      "explicacao": "Sem atrito e peso significativos, a inércia mantém o objeto em repouso ou MRU até que uma força externa o altere."
+    },
+    {
+      "id": 23,
+      "assunto": "Exemplos e aplicações",
+      "enunciado": "Quando um ônibus arranca bruscamente, os passageiros sentem-se 'jogados para trás' porque:",
+      "alternativas": [
+        { "letra": "A", "texto": "Uma força real empurra-os para trás", "correta": false },
+        { "letra": "B", "texto": "Seus corpos tendem a permanecer em repouso por inércia enquanto o ônibus acelera para frente", "correta": true },
+        { "letra": "C", "texto": "A gravidade diminui", "correta": false },
+        { "letra": "D", "texto": "O ar empurra-os para trás", "correta": false },
+        { "letra": "E", "texto": "A massa dos passageiros aumenta", "correta": false }
+      ],
+      "explicacao": "A inércia mantém os corpos em repouso enquanto o veículo acelera; no referencial do ônibus parece haver uma força para trás."
+    },
+    {
+      "id": 24,
+      "assunto": "Exemplos e aplicações",
+      "enunciado": "A função principal do cinto de segurança em uma colisão é:",
+      "alternativas": [
+        { "letra": "A", "texto": "Aumentar a massa do passageiro", "correta": false },
+        { "letra": "B", "texto": "Aplicar uma força gradual para reduzir o movimento por inércia do passageiro", "correta": true },
+        { "letra": "C", "texto": "Eliminar a gravidade", "correta": false },
+        { "letra": "D", "texto": "Aumentar a aceleração do carro", "correta": false },
+        { "letra": "E", "texto": "Tornar o referencial não-inercial", "correta": false }
+      ],
+      "explicacao": "O cinto aplica força ao passageiro, contrariando a inércia e reduzindo o risco de colisão com o para-brisa."
+    },
+    {
+      "id": 25,
+      "assunto": "Exemplos e aplicações",
+      "enunciado": "O airbag em uma colisão atua principalmente:",
+      "alternativas": [
+        { "letra": "A", "texto": "Aumentando a força de impacto", "correta": false },
+        { "letra": "B", "texto": "Aumentando o tempo de desaceleração do passageiro, reduzindo a força", "correta": true },
+        { "letra": "C", "texto": "Eliminando a inércia", "correta": false },
+        { "letra": "D", "texto": "Aumentando a massa do passageiro", "correta": false },
+        { "letra": "E", "texto": "Tornando o carro mais pesado", "correta": false }
+      ],
+      "explicacao": "Ao aumentar o tempo de parada, o airbag reduz a força média sobre o passageiro (F = Δp/Δt), mitigando os efeitos da inércia."
+    },
+    {
+      "id": 26,
+      "assunto": "Exemplos e aplicações",
+      "enunciado": "O apoio de cabeça (encosto) em automóveis ajuda a evitar o 'chicote cervical' em uma colisão traseira porque:",
+      "alternativas": [
+        { "letra": "A", "texto": "Aumenta a massa da cabeça", "correta": false },
+        { "letra": "B", "texto": "Impede que a cabeça permaneça em repouso por inércia enquanto o corpo é empurrado para frente", "correta": true },
+        { "letra": "C", "texto": "Elimina a gravidade", "correta": false },
+        { "letra": "D", "texto": "Aumenta a velocidade do carro", "correta": false },
+        { "letra": "E", "texto": "Reduz a massa do pescoço", "correta": false }
+      ],
+      "explicacao": "Em uma colisão traseira, o corpo é empurrado para frente enquanto a cabeça tende a permanecer em repouso (inércia); o encosto aplica força à cabeça, reduzindo o movimento relativo."
+    },
+    {
+      "id": 27,
+      "assunto": "Massa e inércia",
+      "enunciado": "A massa de um corpo é:",
+      "alternativas": [
+        { "letra": "A", "texto": "Uma força que depende da gravidade", "correta": false },
+        { "letra": "B", "texto": "A medida quantitativa da inércia do corpo", "correta": true },
+        { "letra": "C", "texto": "A velocidade do corpo dividida pelo tempo", "correta": false },
+        { "letra": "D", "texto": "O peso do corpo na Lua", "correta": false },
+        { "letra": "E", "texto": "A aceleração multiplicada pela força", "correta": false }
+      ],
+      "explicacao": "Massa é a medida da inércia, expressa em quilogramas (kg), e não depende da gravidade."
+    },
+    {
+      "id": 28,
+      "assunto": "Massa e inércia",
+      "enunciado": "Dois corpos de massas diferentes são submetidos à mesma força. O corpo de maior massa:",
+      "alternativas": [
+        { "letra": "A", "texto": "Acelera mais", "correta": false },
+        { "letra": "B", "texto": "Acelera menos, por ter maior inércia", "correta": true },
+        { "letra": "C", "texto": "Acelera igual", "correta": false },
+        { "letra": "D", "texto": "Não se move", "correta": false },
+        { "letra": "E", "texto": "Move-se com velocidade constante", "correta": false }
+      ],
+      "explicacao": "Como a = F/m, maior massa implica menor aceleração: o corpo de maior massa tem maior inércia."
+    },
+    {
+      "id": 29,
+      "assunto": "Massa e inércia",
+      "enunciado": "A massa de um astronauta na Lua, em comparação com a massa na Terra, é:",
+      "alternativas": [
+        { "letra": "A", "texto": "Menor, pois a gravidade é menor", "correta": false },
+        { "letra": "B", "texto": "Maior, pois a gravidade é menor", "correta": false },
+        { "letra": "C", "texto": "A mesma", "correta": true },
+        { "letra": "D", "texto": "Zero, pois não há atrito", "correta": false },
+        { "letra": "E", "texto": "Depende da velocidade orbital", "correta": false }
+      ],
+      "explicacao": "Massa (inércia) não depende da gravidade; apenas o peso (P = m·g) muda na Lua."
+    },
+    {
+      "id": 30,
+      "assunto": "Massa e inércia",
+      "enunciado": "Qual a relação correta entre massa e peso?",
+      "alternativas": [
+        { "letra": "A", "texto": "Massa e peso são a mesma grandeza", "correta": false },
+        { "letra": "B", "texto": "Peso é uma força (P = m·g) e massa é a medida da inércia", "correta": true },
+        { "letra": "C", "texto": "Massa é uma força e peso é uma aceleração", "correta": false },
+        { "letra": "D", "texto": "Peso não depende da gravidade", "correta": false },
+        { "letra": "E", "texto": "Massa varia com a altitude, peso não", "correta": false }
+      ],
+      "explicacao": "Massa é escalar (inércia) e não varia; peso é força gravitacional e varia com g."
+    },
+    {
+      "id": 31,
+      "assunto": "Massa e inércia",
+      "enunciado": "Empurrar um carrinho de supermercado cheio exige mais força do que empurrar um vazio, para a mesma aceleração, porque:",
+      "alternativas": [
+        { "letra": "A", "texto": "O carrinho cheio tem mais inércia (maior massa)", "correta": true },
+        { "letra": "B", "texto": "O carrinho vazio tem mais atrito", "correta": false },
+        { "letra": "C", "texto": "A gravidade é maior no carrinho cheio", "correta": false },
+        { "letra": "D", "texto": "A velocidade é maior no carrinho cheio", "correta": false },
+        { "letra": "E", "texto": "A inércia do vazio é maior", "correta": false }
+      ],
+      "explicacao": "Maior massa implica maior inércia, exigindo mais força para a mesma aceleração (F = m·a)."
+    },
+    {
+      "id": 32,
+      "assunto": "Massa e inércia",
+      "enunciado": "Na queda livre, no vácuo, corpos de massas diferentes caem com a mesma aceleração porque:",
+      "alternativas": [
+        { "letra": "A", "texto": "A inércia é zero no vácuo", "correta": false },
+        { "letra": "B", "texto": "A maior força peso do corpo mais massivo é compensada pela sua maior inércia", "correta": true },
+        { "letra": "C", "texto": "A massa não influencia o movimento", "correta": false },
+        { "letra": "D", "texto": "A gravidade é maior para corpos mais leves", "correta": false },
+        { "letra": "E", "texto": "Não há força resultante", "correta": false }
+      ],
+      "explicacao": "A força peso é proporcional à massa (P = m·g) e a inércia também é proporcional à massa; as duas se cancelam, resultando em a = g para todos."
+    }
+  ]
+}

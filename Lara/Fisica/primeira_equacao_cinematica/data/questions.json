@@ -1,0 +1,423 @@
+{
+  "serie": "Primeiro Ano do ensino médio",
+  "disciplina": "Física",
+  "assuntos": ["Primeira equação da cinemática", "Sinais e classificação", "Gráfico v×t", "MRUV e outras equações"],
+  "questoes": [
+    {
+      "id": 1,
+      "assunto": "Primeira equação da cinemática",
+      "enunciado": "Um corpo parte com velocidade inicial de 10 m/s e aceleração constante de 2 m/s². Qual sua velocidade após 5 s?",
+      "alternativas": [
+        { "letra": "A", "texto": "15 m/s", "correta": false },
+        { "letra": "B", "texto": "18 m/s", "correta": false },
+        { "letra": "C", "texto": "20 m/s", "correta": true },
+        { "letra": "D", "texto": "22 m/s", "correta": false },
+        { "letra": "E", "texto": "25 m/s", "correta": false }
+      ],
+      "explicacao": "v = v₀ + a·t = 10 + 2·5 = 10 + 10 = 20 m/s."
+    },
+    {
+      "id": 2,
+      "assunto": "Primeira equação da cinemática",
+      "enunciado": "Um corpo parte do repouso com aceleração de 4 m/s². Qual sua velocidade após 6 s?",
+      "alternativas": [
+        { "letra": "A", "texto": "18 m/s", "correta": false },
+        { "letra": "B", "texto": "20 m/s", "correta": false },
+        { "letra": "C", "texto": "24 m/s", "correta": true },
+        { "letra": "D", "texto": "28 m/s", "correta": false },
+        { "letra": "E", "texto": "30 m/s", "correta": false }
+      ],
+      "explicacao": "v = v₀ + a·t = 0 + 4·6 = 24 m/s."
+    },
+    {
+      "id": 3,
+      "assunto": "Primeira equação da cinemática",
+      "enunciado": "Um móvel tem v₀ = 20 m/s e a = -4 m/s². Qual sua velocidade após 3 s?",
+      "alternativas": [
+        { "letra": "A", "texto": "4 m/s", "correta": false },
+        { "letra": "B", "texto": "6 m/s", "correta": false },
+        { "letra": "C", "texto": "8 m/s", "correta": true },
+        { "letra": "D", "texto": "10 m/s", "correta": false },
+        { "letra": "E", "texto": "12 m/s", "correta": false }
+      ],
+      "explicacao": "v = v₀ + a·t = 20 + (-4)·3 = 20 - 12 = 8 m/s."
+    },
+    {
+      "id": 4,
+      "assunto": "Primeira equação da cinemática",
+      "enunciado": "Um carro freia uniformemente de 30 m/s até parar em 6 s. Qual a aceleração?",
+      "alternativas": [
+        { "letra": "A", "texto": "-3 m/s²", "correta": false },
+        { "letra": "B", "texto": "-4 m/s²", "correta": false },
+        { "letra": "C", "texto": "-5 m/s²", "correta": true },
+        { "letra": "D", "texto": "-6 m/s²", "correta": false },
+        { "letra": "E", "texto": "-10 m/s²", "correta": false }
+      ],
+      "explicacao": "a = (v - v₀)/t = (0 - 30)/6 = -30/6 = -5 m/s²."
+    },
+    {
+      "id": 5,
+      "assunto": "Primeira equação da cinemática",
+      "enunciado": "Um móvel parte com v₀ = 12 m/s e a = -2 m/s². Após quanto tempo ele para?",
+      "alternativas": [
+        { "letra": "A", "texto": "4 s", "correta": false },
+        { "letra": "B", "texto": "5 s", "correta": false },
+        { "letra": "C", "texto": "6 s", "correta": true },
+        { "letra": "D", "texto": "8 s", "correta": false },
+        { "letra": "E", "texto": "10 s", "correta": false }
+      ],
+      "explicacao": "v = 0 → 0 = 12 + (-2)·t → 2t = 12 → t = 6 s."
+    },
+    {
+      "id": 6,
+      "assunto": "Primeira equação da cinemática",
+      "enunciado": "Um corpo tem v₀ = 15 m/s e a = 3 m/s². Qual sua velocidade após 2,5 s?",
+      "alternativas": [
+        { "letra": "A", "texto": "20,5 m/s", "correta": false },
+        { "letra": "B", "texto": "22,5 m/s", "correta": true },
+        { "letra": "C", "texto": "24,5 m/s", "correta": false },
+        { "letra": "D", "texto": "26,5 m/s", "correta": false },
+        { "letra": "E", "texto": "28,5 m/s", "correta": false }
+      ],
+      "explicacao": "v = v₀ + a·t = 15 + 3·2,5 = 15 + 7,5 = 22,5 m/s."
+    },
+    {
+      "id": 7,
+      "assunto": "Primeira equação da cinemática",
+      "enunciado": "Um móvel parte com velocidade de -5 m/s (sentido oposto ao referencial) e aceleração de -2 m/s². Qual sua velocidade após 3 s?",
+      "alternativas": [
+        { "letra": "A", "texto": "-8 m/s", "correta": false },
+        { "letra": "B", "texto": "-9 m/s", "correta": false },
+        { "letra": "C", "texto": "-11 m/s", "correta": true },
+        { "letra": "D", "texto": "-13 m/s", "correta": false },
+        { "letra": "E", "texto": "-15 m/s", "correta": false }
+      ],
+      "explicacao": "v = v₀ + a·t = -5 + (-2)·3 = -5 - 6 = -11 m/s. Como v e a têm mesmo sinal, o movimento é acelerado."
+    },
+    {
+      "id": 8,
+      "assunto": "Primeira equação da cinemática",
+      "enunciado": "Um corpo parte com v₀ = 8 m/s e a = -10 m/s². Qual sua velocidade após 1 s?",
+      "alternativas": [
+        { "letra": "A", "texto": "-4 m/s", "correta": false },
+        { "letra": "B", "texto": "-2 m/s", "correta": true },
+        { "letra": "C", "texto": "0 m/s", "correta": false },
+        { "letra": "D", "texto": "2 m/s", "correta": false },
+        { "letra": "E", "texto": "4 m/s", "correta": false }
+      ],
+      "explicacao": "v = v₀ + a·t = 8 + (-10)·1 = 8 - 10 = -2 m/s."
+    },
+    {
+      "id": 9,
+      "assunto": "Primeira equação da cinemática",
+      "enunciado": "Um carro trafega a 72 km/h e acelera a 2 m/s² durante 5 s. Qual sua velocidade final em m/s?",
+      "alternativas": [
+        { "letra": "A", "texto": "25 m/s", "correta": false },
+        { "letra": "B", "texto": "28 m/s", "correta": false },
+        { "letra": "C", "texto": "30 m/s", "correta": true },
+        { "letra": "D", "texto": "32 m/s", "correta": false },
+        { "letra": "E", "texto": "35 m/s", "correta": false }
+      ],
+      "explicacao": "72 km/h ÷ 3,6 = 20 m/s. v = 20 + 2·5 = 20 + 10 = 30 m/s."
+    },
+    {
+      "id": 10,
+      "assunto": "Primeira equação da cinemática",
+      "enunciado": "Um móvel trafega a 54 km/h e freia a -3 m/s² durante 4 s. Qual sua velocidade final em m/s?",
+      "alternativas": [
+        { "letra": "A", "texto": "1 m/s", "correta": false },
+        { "letra": "B", "texto": "3 m/s", "correta": true },
+        { "letra": "C", "texto": "5 m/s", "correta": false },
+        { "letra": "D", "texto": "7 m/s", "correta": false },
+        { "letra": "E", "texto": "9 m/s", "correta": false }
+      ],
+      "explicacao": "54 km/h ÷ 3,6 = 15 m/s. v = 15 + (-3)·4 = 15 - 12 = 3 m/s."
+    },
+    {
+      "id": 11,
+      "assunto": "Primeira equação da cinemática",
+      "enunciado": "Um corpo parte do repouso com aceleração de 9,8 m/s². Qual sua velocidade após 2 s?",
+      "alternativas": [
+        { "letra": "A", "texto": "9,8 m/s", "correta": false },
+        { "letra": "B", "texto": "14,7 m/s", "correta": false },
+        { "letra": "C", "texto": "19,6 m/s", "correta": true },
+        { "letra": "D", "texto": "24,5 m/s", "correta": false },
+        { "letra": "E", "texto": "29,4 m/s", "correta": false }
+      ],
+      "explicacao": "v = v₀ + a·t = 0 + 9,8·2 = 19,6 m/s."
+    },
+    {
+      "id": 12,
+      "assunto": "Primeira equação da cinemática",
+      "enunciado": "Um carro parte com v₀ = 25 m/s e freia a -5 m/s². Após quanto tempo ele para?",
+      "alternativas": [
+        { "letra": "A", "texto": "3 s", "correta": false },
+        { "letra": "B", "texto": "4 s", "correta": false },
+        { "letra": "C", "texto": "5 s", "correta": true },
+        { "letra": "D", "texto": "6 s", "correta": false },
+        { "letra": "E", "texto": "8 s", "correta": false }
+      ],
+      "explicacao": "v = 0 → 0 = 25 + (-5)·t → 5t = 25 → t = 5 s."
+    },
+    {
+      "id": 13,
+      "assunto": "Primeira equação da cinemática",
+      "enunciado": "Um carro parte com v₀ = 25 m/s e freia a -5 m/s² até parar. Qual a distância percorrida na frenagem?",
+      "alternativas": [
+        { "letra": "A", "texto": "50 m", "correta": false },
+        { "letra": "B", "texto": "62,5 m", "correta": true },
+        { "letra": "C", "texto": "75 m", "correta": false },
+        { "letra": "D", "texto": "100 m", "correta": false },
+        { "letra": "E", "texto": "125 m", "correta": false }
+      ],
+      "explicacao": "t = 5 s. ΔS = v₀·t + (a/2)·t² = 25·5 + (-5/2)·25 = 125 - 62,5 = 62,5 m."
+    },
+    {
+      "id": 14,
+      "assunto": "Primeira equação da cinemática",
+      "enunciado": "Um móvel tem velocidade inicial de 4 m/s e final de 10 m/s em 3 s. Qual a aceleração?",
+      "alternativas": [
+        { "letra": "A", "texto": "1 m/s²", "correta": false },
+        { "letra": "B", "texto": "2 m/s²", "correta": true },
+        { "letra": "C", "texto": "3 m/s²", "correta": false },
+        { "letra": "D", "texto": "4 m/s²", "correta": false },
+        { "letra": "E", "texto": "6 m/s²", "correta": false }
+      ],
+      "explicacao": "a = (v - v₀)/t = (10 - 4)/3 = 6/3 = 2 m/s²."
+    },
+    {
+      "id": 15,
+      "assunto": "Gráfico v×t",
+      "enunciado": "No gráfico v×t de um MRUV, uma reta que passa por (0, 10) e (5, 20) (SI) tem aceleração de:",
+      "alternativas": [
+        { "letra": "A", "texto": "1 m/s²", "correta": false },
+        { "letra": "B", "texto": "2 m/s²", "correta": true },
+        { "letra": "C", "texto": "3 m/s²", "correta": false },
+        { "letra": "D", "texto": "4 m/s²", "correta": false },
+        { "letra": "E", "texto": "5 m/s²", "correta": false }
+      ],
+      "explicacao": "a = Δv/Δt = (20 - 10)/5 = 10/5 = 2 m/s²."
+    },
+    {
+      "id": 16,
+      "assunto": "Gráfico v×t",
+      "enunciado": "No gráfico v×t do exercício anterior (reta de 10 a 20 m/s em 5 s), o deslocamento no intervalo é:",
+      "alternativas": [
+        { "letra": "A", "texto": "50 m", "correta": false },
+        { "letra": "B", "texto": "60 m", "correta": false },
+        { "letra": "C", "texto": "75 m", "correta": true },
+        { "letra": "D", "texto": "80 m", "correta": false },
+        { "letra": "E", "texto": "100 m", "correta": false }
+      ],
+      "explicacao": "Área do trapézio = (v₀ + v)·t/2 = (10 + 20)·5/2 = 30·5/2 = 75 m."
+    },
+    {
+      "id": 17,
+      "assunto": "Gráfico v×t",
+      "enunciado": "Um móvel tem v₀ = 10 m/s e v = 4 m/s após 3 s. Qual a aceleração?",
+      "alternativas": [
+        { "letra": "A", "texto": "-4 m/s²", "correta": false },
+        { "letra": "B", "texto": "-3 m/s²", "correta": false },
+        { "letra": "C", "texto": "-2 m/s²", "correta": true },
+        { "letra": "D", "texto": "-1 m/s²", "correta": false },
+        { "letra": "E", "texto": "0 m/s²", "correta": false }
+      ],
+      "explicacao": "a = (v - v₀)/t = (4 - 10)/3 = -6/3 = -2 m/s²."
+    },
+    {
+      "id": 18,
+      "assunto": "Gráfico v×t",
+      "enunciado": "No gráfico v×t de um movimento, uma reta horizontal paralela ao eixo do tempo indica que:",
+      "alternativas": [
+        { "letra": "A", "texto": "A aceleração é nula", "correta": true },
+        { "letra": "B", "texto": "A velocidade é nula", "correta": false },
+        { "letra": "C", "texto": "O movimento é retardado", "correta": false },
+        { "letra": "D", "texto": "O deslocamento é zero", "correta": false },
+        { "letra": "E", "texto": "A aceleração é constante e positiva", "correta": false }
+      ],
+      "explicacao": "Reta horizontal significa v constante, logo a = 0: movimento uniforme (MRU)."
+    },
+    {
+      "id": 19,
+      "assunto": "Gráfico v×t",
+      "enunciado": "No gráfico v×t, a inclinação da reta representa:",
+      "alternativas": [
+        { "letra": "A", "texto": "O deslocamento", "correta": false },
+        { "letra": "B", "texto": "A velocidade média", "correta": false },
+        { "letra": "C", "texto": "A aceleração", "correta": true },
+        { "letra": "D", "texto": "A posição inicial", "correta": false },
+        { "letra": "E", "texto": "O tempo total", "correta": false }
+      ],
+      "explicacao": "A inclinação (coeficiente angular) da reta v×t é a aceleração: a = Δv/Δt."
+    },
+    {
+      "id": 20,
+      "assunto": "Gráfico v×t",
+      "enunciado": "No gráfico v×t, a área sob a reta entre dois instantes representa:",
+      "alternativas": [
+        { "letra": "A", "texto": "A aceleração", "correta": false },
+        { "letra": "B", "texto": "O deslocamento", "correta": true },
+        { "letra": "C", "texto": "A velocidade inicial", "correta": false },
+        { "letra": "D", "texto": "A posição final", "correta": false },
+        { "letra": "E", "texto": "O tempo de percurso", "correta": false }
+      ],
+      "explicacao": "A área sob a curva v×t é numericamente igual ao deslocamento ΔS no intervalo."
+    },
+    {
+      "id": 21,
+      "assunto": "Sinais e classificação",
+      "enunciado": "Quando a velocidade e a aceleração têm o mesmo sinal, o movimento é classificado como:",
+      "alternativas": [
+        { "letra": "A", "texto": "Retardado", "correta": false },
+        { "letra": "B", "texto": "Uniforme", "correta": false },
+        { "letra": "C", "texto": "Acelerado", "correta": true },
+        { "letra": "D", "texto": "Repouso", "correta": false },
+        { "letra": "E", "texto": "Oscilatório", "correta": false }
+      ],
+      "explicacao": "Mesmo sinal de v e a → módulo da velocidade aumenta → movimento acelerado."
+    },
+    {
+      "id": 22,
+      "assunto": "Sinais e classificação",
+      "enunciado": "Quando a velocidade e a aceleração têm sinais opostos, o movimento é classificado como:",
+      "alternativas": [
+        { "letra": "A", "texto": "Acelerado", "correta": false },
+        { "letra": "B", "texto": "Retardado", "correta": true },
+        { "letra": "C", "texto": "Uniforme", "correta": false },
+        { "letra": "D", "texto": "Progressivo", "correta": false },
+        { "letra": "E", "texto": "Retrógrado", "correta": false }
+      ],
+      "explicacao": "Sinais opostos de v e a → módulo da velocidade diminui → movimento retardado."
+    },
+    {
+      "id": 23,
+      "assunto": "Sinais e classificação",
+      "enunciado": "Um corpo desce (v < 0) com aceleração negativa (a < 0). Seu movimento é:",
+      "alternativas": [
+        { "letra": "A", "texto": "Retardado retrógrado", "correta": false },
+        { "letra": "B", "texto": "Retardado progressivo", "correta": false },
+        { "letra": "C", "texto": "Acelerado retrógrado", "correta": true },
+        { "letra": "D", "texto": "Acelerado progressivo", "correta": false },
+        { "letra": "E", "texto": "Uniforme", "correta": false }
+      ],
+      "explicacao": "v < 0 e a < 0 têm mesmo sinal → movimento acelerado retrógrado."
+    },
+    {
+      "id": 24,
+      "assunto": "Sinais e classificação",
+      "enunciado": "Um corpo sobe (v > 0) com aceleração negativa (a < 0). Seu movimento é:",
+      "alternativas": [
+        { "letra": "A", "texto": "Acelerado progressivo", "correta": false },
+        { "letra": "B", "texto": "Retardado progressivo", "correta": true },
+        { "letra": "C", "texto": "Acelerado retrógrado", "correta": false },
+        { "letra": "D", "texto": "Retardado retrógrado", "correta": false },
+        { "letra": "E", "texto": "Uniforme", "correta": false }
+      ],
+      "explicacao": "v > 0 e a < 0 têm sinais opostos → movimento retardado progressivo."
+    },
+    {
+      "id": 25,
+      "assunto": "Sinais e classificação",
+      "enunciado": "É correto afirmar que aceleração negativa sempre significa movimento retardado?",
+      "alternativas": [
+        { "letra": "A", "texto": "Sim, sempre.", "correta": false },
+        { "letra": "B", "texto": "Não, depende do sinal da velocidade.", "correta": true },
+        { "letra": "C", "texto": "Sim, se o movimento for progressivo.", "correta": false },
+        { "letra": "D", "texto": "Não, depende apenas do tempo.", "correta": false },
+        { "letra": "E", "texto": "Sim, em qualquer referencial.", "correta": false }
+      ],
+      "explicacao": "A classificação depende dos sinais de v e a. Se v < 0 e a < 0, o movimento é acelerado, embora a seja negativa."
+    },
+    {
+      "id": 26,
+      "assunto": "Sinais e classificação",
+      "enunciado": "Um objeto é lançado verticalmente para cima. Durante a subida, o movimento é:",
+      "alternativas": [
+        { "letra": "A", "texto": "Acelerado, pois a gravidade atua para baixo.", "correta": false },
+        { "letra": "B", "texto": "Retardado, pois v > 0 e a < 0.", "correta": true },
+        { "letra": "C", "texto": "Uniforme, pois a velocidade é constante.", "correta": false },
+        { "letra": "D", "texto": "Acelerado, pois v e a têm mesmo sinal.", "correta": false },
+        { "letra": "E", "texto": "Repouso, pois a velocidade é zero.", "correta": false }
+      ],
+      "explicacao": "Na subida, v > 0 e a = -g < 0: sinais opostos → movimento retardado."
+    },
+    {
+      "id": 27,
+      "assunto": "Sinais e classificação",
+      "enunciado": "Um objeto lançado para cima retorna descendo. Durante a descida, o movimento é:",
+      "alternativas": [
+        { "letra": "A", "texto": "Retardado, pois a gravidade atua para baixo.", "correta": false },
+        { "letra": "B", "texto": "Acelerado, pois v < 0 e a < 0.", "correta": true },
+        { "letra": "C", "texto": "Uniforme, pois a aceleração é constante.", "correta": false },
+        { "letra": "D", "texto": "Retardado, pois v e a têm sinais opostos.", "correta": false },
+        { "letra": "E", "texto": "Repouso, pois a velocidade é zero.", "correta": false }
+      ],
+      "explicacao": "Na descida, v < 0 e a = -g < 0: mesmo sinal → movimento acelerado."
+    },
+    {
+      "id": 28,
+      "assunto": "Sinais e classificação",
+      "enunciado": "No ponto mais alto da trajetória de um lançamento vertical, pode-se afirmar que:",
+      "alternativas": [
+        { "letra": "A", "texto": "v = 0 e a = 0.", "correta": false },
+        { "letra": "B", "texto": "v = 0 e a = -g.", "correta": true },
+        { "letra": "C", "texto": "v é máxima e a = 0.", "correta": false },
+        { "letra": "D", "texto": "v = 0 e a = +g.", "correta": false },
+        { "letra": "E", "texto": "v e a são ambos nulos.", "correta": false }
+      ],
+      "explicacao": "No topo, a velocidade é momentaneamente zero, mas a gravidade continua atuando: a = -g."
+    },
+    {
+      "id": 29,
+      "assunto": "MRUV e outras equações",
+      "enunciado": "A velocidade varia linearmente com o tempo quando a aceleração é:",
+      "alternativas": [
+        { "letra": "A", "texto": "Nula.", "correta": false },
+        { "letra": "B", "texto": "Variável.", "correta": false },
+        { "letra": "C", "texto": "Constante e diferente de zero.", "correta": true },
+        { "letra": "D", "texto": "Igual à velocidade.", "correta": false },
+        { "letra": "E", "texto": "Sempre negativa.", "correta": false }
+      ],
+      "explicacao": "Aceleração constante (MRUV) implica v = v₀ + a·t, uma função linear do tempo."
+    },
+    {
+      "id": 30,
+      "assunto": "MRUV e outras equações",
+      "enunciado": "A equação de Torricelli (v² = v₀² + 2aΔS) é mais útil quando:",
+      "alternativas": [
+        { "letra": "A", "texto": "O tempo é conhecido e solicitado.", "correta": false },
+        { "letra": "B", "texto": "O tempo não é fornecido no problema.", "correta": true },
+        { "letra": "C", "texto": "A aceleração é nula.", "correta": false },
+        { "letra": "D", "texto": "A velocidade inicial é zero.", "correta": false },
+        { "letra": "E", "texto": "O movimento é uniforme.", "correta": false }
+      ],
+      "explicacao": "Torricelli relaciona velocidades, aceleração e deslocamento sem envolver o tempo."
+    },
+    {
+      "id": 31,
+      "assunto": "MRUV e outras equações",
+      "enunciado": "Um corpo parte do repouso com a = 4 m/s². Após 3 s, sua velocidade e a distância percorrida são, respectivamente:",
+      "alternativas": [
+        { "letra": "A", "texto": "12 m/s e 12 m", "correta": false },
+        { "letra": "B", "texto": "12 m/s e 18 m", "correta": true },
+        { "letra": "C", "texto": "16 m/s e 18 m", "correta": false },
+        { "letra": "D", "texto": "12 m/s e 24 m", "correta": false },
+        { "letra": "E", "texto": "16 m/s e 24 m", "correta": false }
+      ],
+      "explicacao": "v = 0 + 4·3 = 12 m/s. ΔS = 0 + 0 + (4/2)·9 = 18 m."
+    },
+    {
+      "id": 32,
+      "assunto": "MRUV e outras equações",
+      "enunciado": "A função horária da velocidade v = v₀ + a·t é válida para:",
+      "alternativas": [
+        { "letra": "A", "texto": "Qualquer tipo de movimento.", "correta": false },
+        { "letra": "B", "texto": "Movimento com aceleração constante (MRUV).", "correta": true },
+        { "letra": "C", "texto": "Movimento uniforme apenas.", "correta": false },
+        { "letra": "D", "texto": "Movimento circular.", "correta": false },
+        { "letra": "E", "texto": "Movimento com aceleração variável.", "correta": false }
+      ],
+      "explicacao": "A primeira equação da cinemática vale quando a aceleração é constante, ou seja, no MRUV."
+    }
+  ]
+}

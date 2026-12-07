@@ -1,0 +1,398 @@
+{
+  "serie": "1º ano do Ensino Médio",
+  "disciplina": "Física",
+  "assuntos": [
+    "Funções horárias",
+    "Gráficos S×t",
+    "Gráficos v×t e a×t",
+    "Área e inclinação",
+    "Unidades e sinais",
+    "Aceleração constante"
+  ],
+  "questoes": [
+    {
+      "id": 1,
+      "assunto": "Funções horárias",
+      "enunciado": "A posição de um móvel é dada por S(t) = 2 + 3t (m, com t em s). Qual é a velocidade do móvel?",
+      "alternativas": [
+        { "letra": "A", "texto": "3 m/s", "correta": true },
+        { "letra": "B", "texto": "2 m/s", "correta": false },
+        { "letra": "C", "texto": "5 m/s", "correta": false },
+        { "letra": "D", "texto": "0 m/s", "correta": false }
+      ],
+      "explicacao": "A velocidade é a derivada da posição em relação ao tempo: v(t) = dS/dt = 3 m/s, constante."
+    },
+    {
+      "id": 2,
+      "assunto": "Funções horárias",
+      "enunciado": "Dada a função horária S(t) = 4 + 6t − 2t² (m), qual é a velocidade em t = 2 s?",
+      "alternativas": [
+        { "letra": "A", "texto": "−2 m/s", "correta": true },
+        { "letra": "B", "texto": "2 m/s", "correta": false },
+        { "letra": "C", "texto": "6 m/s", "correta": false },
+        { "letra": "D", "texto": "10 m/s", "correta": false }
+      ],
+      "explicacao": "v(t) = dS/dt = 6 − 4t. Em t = 2 s: v = 6 − 8 = −2 m/s."
+    },
+    {
+      "id": 3,
+      "assunto": "Funções horárias",
+      "enunciado": "Um móvel tem velocidade v(t) = 5 + 2t (m/s). Qual é a sua aceleração?",
+      "alternativas": [
+        { "letra": "A", "texto": "2 m/s²", "correta": true },
+        { "letra": "B", "texto": "5 m/s²", "correta": false },
+        { "letra": "C", "texto": "2t m/s²", "correta": false },
+        { "letra": "D", "texto": "0 m/s²", "correta": false }
+      ],
+      "explicacao": "A aceleração é a derivada da velocidade: a(t) = dv/dt = 2 m/s² (constante)."
+    },
+    {
+      "id": 4,
+      "assunto": "Funções horárias",
+      "enunciado": "Se a aceleração é constante e igual a 3 m/s², a função v(t) com velocidade inicial v₀ = 1 m/s é:",
+      "alternativas": [
+        { "letra": "A", "texto": "v(t) = 1 + 3t", "correta": true },
+        { "letra": "B", "texto": "v(t) = 1 + 3t²", "correta": false },
+        { "letra": "C", "texto": "v(t) = 3 + t", "correta": false },
+        { "letra": "D", "texto": "v(t) = 1 + t/3", "correta": false }
+      ],
+      "explicacao": "Para aceleração constante: v(t) = v₀ + a·t = 1 + 3t."
+    },
+    {
+      "id": 5,
+      "assunto": "Funções horárias",
+      "enunciado": "Um móvel parte de S₀ = 2 m com v₀ = 4 m/s e a = 2 m/s². Qual é a sua posição em t = 3 s?",
+      "alternativas": [
+        { "letra": "A", "texto": "23 m", "correta": true },
+        { "letra": "B", "texto": "20 m", "correta": false },
+        { "letra": "C", "texto": "17 m", "correta": false },
+        { "letra": "D", "texto": "26 m", "correta": false }
+      ],
+      "explicacao": "S(3) = 2 + 4·3 + (2/2)·3² = 2 + 12 + 9 = 23 m."
+    },
+    {
+      "id": 6,
+      "assunto": "Funções horárias",
+      "enunciado": "Um móvel parte do repouso (v₀ = 0) com aceleração constante a = 4 m/s². Qual é a sua velocidade em t = 5 s?",
+      "alternativas": [
+        { "letra": "A", "texto": "20 m/s", "correta": true },
+        { "letra": "B", "texto": "10 m/s", "correta": false },
+        { "letra": "C", "texto": "40 m/s", "correta": false },
+        { "letra": "D", "texto": "5 m/s", "correta": false }
+      ],
+      "explicacao": "v(5) = 0 + 4·5 = 20 m/s."
+    },
+    {
+      "id": 7,
+      "assunto": "Funções horárias",
+      "enunciado": "Um móvel tem v₀ = 3 m/s, a = 2 m/s² e deslocamento ΔS = 4 m. Qual é o valor de v² (velocidade final ao quadrado)?",
+      "alternativas": [
+        { "letra": "A", "texto": "25 (m/s)²", "correta": true },
+        { "letra": "B", "texto": "17 (m/s)²", "correta": false },
+        { "letra": "C", "texto": "21 (m/s)²", "correta": false },
+        { "letra": "D", "texto": "33 (m/s)²", "correta": false }
+      ],
+      "explicacao": "Pela equação de Torricelli: v² = v₀² + 2·a·ΔS = 3² + 2·2·4 = 9 + 16 = 25."
+    },
+    {
+      "id": 8,
+      "assunto": "Funções horárias",
+      "enunciado": "A velocidade de um móvel é dada por v(t) = 8 − 3t (m/s). Qual é a sua aceleração?",
+      "alternativas": [
+        { "letra": "A", "texto": "−3 m/s²", "correta": true },
+        { "letra": "B", "texto": "8 m/s²", "correta": false },
+        { "letra": "C", "texto": "3 m/s²", "correta": false },
+        { "letra": "D", "texto": "−8 m/s²", "correta": false }
+      ],
+      "explicacao": "a(t) = dv/dt = −3 m/s² (constante)."
+    },
+    {
+      "id": 9,
+      "assunto": "Gráficos S×t",
+      "enunciado": "No gráfico posição × tempo (S×t), a inclinação da curva representa:",
+      "alternativas": [
+        { "letra": "A", "texto": "A velocidade", "correta": true },
+        { "letra": "B", "texto": "A aceleração", "correta": false },
+        { "letra": "C", "texto": "A posição", "correta": false },
+        { "letra": "D", "texto": "O tempo", "correta": false }
+      ],
+      "explicacao": "A inclinação de S×t é ΔS/Δt, ou seja, a velocidade (média no intervalo; tangente dá a instantânea)."
+    },
+    {
+      "id": 10,
+      "assunto": "Gráficos S×t",
+      "enunciado": "Um gráfico S×t é uma reta horizontal. Isso significa que:",
+      "alternativas": [
+        { "letra": "A", "texto": "A velocidade é zero (repouso)", "correta": true },
+        { "letra": "B", "texto": "A aceleração é zero e a velocidade é constante não nula", "correta": false },
+        { "letra": "C", "texto": "A posição é zero", "correta": false },
+        { "letra": "D", "texto": "O movimento é acelerado", "correta": false }
+      ],
+      "explicacao": "Reta horizontal ⇒ inclinação zero ⇒ v = 0: o móvel está em repouso."
+    },
+    {
+      "id": 11,
+      "assunto": "Gráficos S×t",
+      "enunciado": "Um gráfico S×t é uma parábola com concavidade para cima. Isso indica:",
+      "alternativas": [
+        { "letra": "A", "texto": "Aceleração positiva (a > 0)", "correta": true },
+        { "letra": "B", "texto": "Aceleração negativa (a < 0)", "correta": false },
+        { "letra": "C", "texto": "Velocidade zero", "correta": false },
+        { "letra": "D", "texto": "Movimento uniforme", "correta": false }
+      ],
+      "explicacao": "Parábola côncava para cima ⇒ segunda derivada positiva ⇒ a > 0."
+    },
+    {
+      "id": 12,
+      "assunto": "Gráficos S×t",
+      "enunciado": "Em um gráfico S×t, a posição é 10 m em t = 2 s e 25 m em t = 5 s. Qual é a velocidade média no intervalo?",
+      "alternativas": [
+        { "letra": "A", "texto": "5 m/s", "correta": true },
+        { "letra": "B", "texto": "3 m/s", "correta": false },
+        { "letra": "C", "texto": "15 m/s", "correta": false },
+        { "letra": "D", "texto": "8,3 m/s", "correta": false }
+      ],
+      "explicacao": "v_m = ΔS/Δt = (25 − 10)/(5 − 2) = 15/3 = 5 m/s."
+    },
+    {
+      "id": 13,
+      "assunto": "Gráficos S×t",
+      "enunciado": "A tangente ao gráfico S×t em um determinado instante fornece:",
+      "alternativas": [
+        { "letra": "A", "texto": "A velocidade instantânea", "correta": true },
+        { "letra": "B", "texto": "A aceleração", "correta": false },
+        { "letra": "C", "texto": "O deslocamento", "correta": false },
+        { "letra": "D", "texto": "A posição média", "correta": false }
+      ],
+      "explicacao": "A tangente à curva S(t) em um ponto tem inclinação dS/dt = v(t), a velocidade instantânea."
+    },
+    {
+      "id": 14,
+      "assunto": "Gráficos S×t",
+      "enunciado": "Se o gráfico S×t é uma reta com inclinação negativa, o movimento é:",
+      "alternativas": [
+        { "letra": "A", "texto": "Uniforme no sentido negativo do referencial", "correta": true },
+        { "letra": "B", "texto": "Acelerado", "correta": false },
+        { "letra": "C", "texto": "Retardado", "correta": false },
+        { "letra": "D", "texto": "Em repouso", "correta": false }
+      ],
+      "explicacao": "Reta ⇒ a = 0 (uniforme). Inclinação negativa ⇒ v < 0: movimento uniforme no sentido negativo."
+    },
+    {
+      "id": 15,
+      "assunto": "Gráficos v×t e a×t",
+      "enunciado": "No gráfico velocidade × tempo (v×t), a inclinação da curva representa:",
+      "alternativas": [
+        { "letra": "A", "texto": "A aceleração", "correta": true },
+        { "letra": "B", "texto": "O deslocamento", "correta": false },
+        { "letra": "C", "texto": "A posição", "correta": false },
+        { "letra": "D", "texto": "O tempo", "correta": false }
+      ],
+      "explicacao": "A inclinação de v×t é Δv/Δt = a (aceleração)."
+    },
+    {
+      "id": 16,
+      "assunto": "Gráficos v×t e a×t",
+      "enunciado": "Um gráfico a×t é uma reta horizontal em 2 m/s². Isso significa que:",
+      "alternativas": [
+        { "letra": "A", "texto": "A aceleração é constante e igual a 2 m/s²", "correta": true },
+        { "letra": "B", "texto": "A velocidade é constante", "correta": false },
+        { "letra": "C", "texto": "A posição é constante", "correta": false },
+        { "letra": "D", "texto": "A aceleração é zero", "correta": false }
+      ],
+      "explicacao": "Reta horizontal em a×t ⇒ a = 2 m/s² constante."
+    },
+    {
+      "id": 17,
+      "assunto": "Gráficos v×t e a×t",
+      "enunciado": "Se o gráfico v×t cruza o eixo do tempo, ocorre:",
+      "alternativas": [
+        { "letra": "A", "texto": "Mudança de sentido do movimento", "correta": true },
+        { "letra": "B", "texto": "Parada permanente", "correta": false },
+        { "letra": "C", "texto": "Aceleração zero", "correta": false },
+        { "letra": "D", "texto": "Posição zero", "correta": false }
+      ],
+      "explicacao": "v = 0 no cruzamento: o móvel inverte o sentido do movimento (se a ≠ 0)."
+    },
+    {
+      "id": 18,
+      "assunto": "Gráficos v×t e a×t",
+      "enunciado": "Um gráfico v×t é uma reta decrescente. Isso indica:",
+      "alternativas": [
+        { "letra": "A", "texto": "Aceleração negativa (a < 0)", "correta": true },
+        { "letra": "B", "texto": "Aceleração positiva (a > 0)", "correta": false },
+        { "letra": "C", "texto": "Velocidade zero", "correta": false },
+        { "letra": "D", "texto": "Movimento uniforme", "correta": false }
+      ],
+      "explicacao": "Reta decrescente ⇒ inclinação negativa ⇒ a < 0."
+    },
+    {
+      "id": 19,
+      "assunto": "Gráficos v×t e a×t",
+      "enunciado": "A área sob o gráfico a×t entre t₁ e t₂ representa:",
+      "alternativas": [
+        { "letra": "A", "texto": "A variação de velocidade (Δv)", "correta": true },
+        { "letra": "B", "texto": "O deslocamento (ΔS)", "correta": false },
+        { "letra": "C", "texto": "A posição final", "correta": false },
+        { "letra": "D", "texto": "A aceleração média", "correta": false }
+      ],
+      "explicacao": "∫ a(t) dt = Δv = v(t₂) − v(t₁)."
+    },
+    {
+      "id": 20,
+      "assunto": "Gráficos v×t e a×t",
+      "enunciado": "Se o gráfico v×t é constante e igual a 4 m/s, a aceleração é:",
+      "alternativas": [
+        { "letra": "A", "texto": "0 m/s²", "correta": true },
+        { "letra": "B", "texto": "4 m/s²", "correta": false },
+        { "letra": "C", "texto": "1 m/s²", "correta": false },
+        { "letra": "D", "texto": "−4 m/s²", "correta": false }
+      ],
+      "explicacao": "v constante ⇒ a = dv/dt = 0 (MRU)."
+    },
+    {
+      "id": 21,
+      "assunto": "Área e inclinação",
+      "enunciado": "A área sob o gráfico v×t representa:",
+      "alternativas": [
+        { "letra": "A", "texto": "O deslocamento (ΔS)", "correta": true },
+        { "letra": "B", "texto": "A posição (S)", "correta": false },
+        { "letra": "C", "texto": "A aceleração (a)", "correta": false },
+        { "letra": "D", "texto": "A velocidade média", "correta": false }
+      ],
+      "explicacao": "∫ v(t) dt = ΔS = S(t₂) − S(t₁)."
+    },
+    {
+      "id": 22,
+      "assunto": "Área e inclinação",
+      "enunciado": "Em um gráfico v×t, de t = 0 a t = 4 s a velocidade é constante e igual a 3 m/s. Qual é o deslocamento?",
+      "alternativas": [
+        { "letra": "A", "texto": "12 m", "correta": true },
+        { "letra": "B", "texto": "4 m", "correta": false },
+        { "letra": "C", "texto": "3 m", "correta": false },
+        { "letra": "D", "texto": "7 m", "correta": false }
+      ],
+      "explicacao": "Área do retângulo = base × altura = 4·3 = 12 m = ΔS."
+    },
+    {
+      "id": 23,
+      "assunto": "Área e inclinação",
+      "enunciado": "Em um gráfico v×t, um trecho forma um triângulo de base 4 s e altura 6 m/s. Qual é a área (deslocamento) desse trecho?",
+      "alternativas": [
+        { "letra": "A", "texto": "12 m", "correta": true },
+        { "letra": "B", "texto": "24 m", "correta": false },
+        { "letra": "C", "texto": "6 m", "correta": false },
+        { "letra": "D", "texto": "4 m", "correta": false }
+      ],
+      "explicacao": "Área do triângulo = (base × altura)/2 = (4·6)/2 = 12 m."
+    },
+    {
+      "id": 24,
+      "assunto": "Área e inclinação",
+      "enunciado": "Se parte da curva no gráfico v×t está abaixo do eixo do tempo, a contribuição dessa parte para o deslocamento é:",
+      "alternativas": [
+        { "letra": "A", "texto": "Negativa", "correta": true },
+        { "letra": "B", "texto": "Positiva", "correta": false },
+        { "letra": "C", "texto": "Nula", "correta": false },
+        { "letra": "D", "texto": "Infinita", "correta": false }
+      ],
+      "explicacao": "A área é calculada com sinal: regiões abaixo do eixo do tempo contribuem negativamente para ΔS."
+    },
+    {
+      "id": 25,
+      "assunto": "Unidades e sinais",
+      "enunciado": "Qual é a unidade de aceleração no Sistema Internacional (SI)?",
+      "alternativas": [
+        { "letra": "A", "texto": "m/s²", "correta": true },
+        { "letra": "B", "texto": "m/s", "correta": false },
+        { "letra": "C", "texto": "m", "correta": false },
+        { "letra": "D", "texto": "km/h", "correta": false }
+      ],
+      "explicacao": "No SI: posição em m, velocidade em m/s e aceleração em m/s²."
+    },
+    {
+      "id": 26,
+      "assunto": "Unidades e sinais",
+      "enunciado": "72 km/h equivale a quantos m/s?",
+      "alternativas": [
+        { "letra": "A", "texto": "20 m/s", "correta": true },
+        { "letra": "B", "texto": "7,2 m/s", "correta": false },
+        { "letra": "C", "texto": "72 m/s", "correta": false },
+        { "letra": "D", "texto": "200 m/s", "correta": false }
+      ],
+      "explicacao": "72 km/h ÷ 3,6 = 20 m/s."
+    },
+    {
+      "id": 27,
+      "assunto": "Unidades e sinais",
+      "enunciado": "O movimento é retardado quando a velocidade e a aceleração têm:",
+      "alternativas": [
+        { "letra": "A", "texto": "Sinais opostos", "correta": true },
+        { "letra": "B", "texto": "O mesmo sinal", "correta": false },
+        { "letra": "C", "texto": "Ambas nulas", "correta": false },
+        { "letra": "D", "texto": "Apenas velocidade negativa", "correta": false }
+      ],
+      "explicacao": "Retardado: v·a < 0 (sinais opostos). Acelerado: v·a > 0 (mesmo sinal)."
+    },
+    {
+      "id": 28,
+      "assunto": "Unidades e sinais",
+      "enunciado": "Uma velocidade negativa significa que o móvel:",
+      "alternativas": [
+        { "letra": "A", "texto": "Move-se no sentido oposto ao referencial adotado", "correta": true },
+        { "letra": "B", "texto": "Está desacelerando", "correta": false },
+        { "letra": "C", "texto": "Tem posição negativa", "correta": false },
+        { "letra": "D", "texto": "Tem aceleração negativa", "correta": false }
+      ],
+      "explicacao": "O sinal da velocidade indica o sentido do movimento em relação ao referencial, não a aceleração."
+    },
+    {
+      "id": 29,
+      "assunto": "Aceleração constante",
+      "enunciado": "A equação de Torricelli (v² = v₀² + 2·a·ΔS) é especialmente útil quando:",
+      "alternativas": [
+        { "letra": "A", "texto": "O tempo não é conhecido", "correta": true },
+        { "letra": "B", "texto": "A aceleração é zero", "correta": false },
+        { "letra": "C", "texto": "A velocidade é zero", "correta": false },
+        { "letra": "D", "texto": "A posição é zero", "correta": false }
+      ],
+      "explicacao": "Torricelli elimina o tempo, relacionando velocidade, aceleração e deslocamento."
+    },
+    {
+      "id": 30,
+      "assunto": "Aceleração constante",
+      "enunciado": "Para um movimento com aceleração constante, a função horária da posição é:",
+      "alternativas": [
+        { "letra": "A", "texto": "S = S₀ + v₀·t + (a/2)·t²", "correta": true },
+        { "letra": "B", "texto": "S = S₀ + v·t", "correta": false },
+        { "letra": "C", "texto": "S = S₀ + v₀·t + a·t²", "correta": false },
+        { "letra": "D", "texto": "S = v₀·t", "correta": false }
+      ],
+      "explicacao": "No MRUV, S(t) = S₀ + v₀·t + (a/2)·t²."
+    },
+    {
+      "id": 31,
+      "assunto": "Aceleração constante",
+      "enunciado": "Um móvel tem velocidade positiva e aceleração negativa. Seu movimento é:",
+      "alternativas": [
+        { "letra": "A", "texto": "Retardado", "correta": true },
+        { "letra": "B", "texto": "Acelerado", "correta": false },
+        { "letra": "C", "texto": "Em repouso", "correta": false },
+        { "letra": "D", "texto": "Uniforme", "correta": false }
+      ],
+      "explicacao": "v > 0 e a < 0 ⇒ sinais opostos ⇒ movimento retardado."
+    },
+    {
+      "id": 32,
+      "assunto": "Aceleração constante",
+      "enunciado": "Na queda livre (desprezando a resistência do ar), a aceleração do corpo é:",
+      "alternativas": [
+        { "letra": "A", "texto": "Constante e igual a g (para baixo)", "correta": true },
+        { "letra": "B", "texto": "Zero no ponto mais alto", "correta": false },
+        { "letra": "C", "texto": "Variável com a altura", "correta": false },
+        { "letra": "D", "texto": "Nula", "correta": false }
+      ],
+      "explicacao": "Na queda livre, a = g (≈ 9,8 m/s² para baixo) em todos os pontos, inclusive no topo."
+    }
+  ]
+}
