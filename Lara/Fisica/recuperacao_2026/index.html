@@ -1,0 +1,846 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Plataforma de estudos para Ensino Fundamental e Médio">
+  <title>Física — Recuperação 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/components.css">
+</head>
+<body>
+  <a href="#main-content" class="skip-link">Pular para o conteúdo principal</a>
+
+  <header class="ds-header">
+    <div class="container ds-nav">
+      <a href="../index.html" class="ds-nav__back" aria-label="Voltar para Física">← Voltar</a>
+      <span class="ds-nav__brand">Estuda+</span>
+      <button class="ds-nav__toggle" id="nav-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="nav-list">
+        <span class="ds-nav__hamburger"></span>
+      </button>
+      <nav aria-label="Navegação principal" class="ds-nav__menu" id="nav-menu">
+        <ul class="ds-nav__list" id="nav-list" role="list">
+          <li><a href="#resumo" class="ds-nav__link" data-section="resumo" aria-current="page">Resumo</a></li>
+          <li><a href="#quiz" class="ds-nav__link" data-section="quiz">Quiz</a></li>
+          <li><a href="#simulado" class="ds-nav__link" data-section="simulado">Simulado</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main-content" class="container">
+    <div class="ds-progress-bar" id="reading-progress" aria-label="Progresso de leitura" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+      <div class="ds-progress-bar__fill"></div>
+    </div>
+
+    <section id="resumo" class="ds-section" aria-label="Sessão de Resumo">
+      <article class="ds-summary-card ds-card">
+        <h1 id="summary-title">Física — Recuperação 2026</h1>
+        <p class="ds-lead">Revisão completa para recuperação final do 1º ano EM: cinemática, leis de Newton, termologia e termodinâmica. Estude os conceitos, treine as fórmulas e evite os erros mais comuns.</p>
+
+        <div class="ds-summary-content" id="summary-content">
+          <h2>Física — Cinemática em Função do Tempo</h2>
+<section class="ds-study-block">
+            <h3>Posição, velocidade e aceleração como funções do tempo</h3>
+            <p>Na cinemática, a <strong>posição S</strong>, a <strong>velocidade v</strong> e a <strong>aceleração a</strong> são grandezas que dependem do tempo <strong>t</strong>. Escrevemos <strong>S(t)</strong>, <strong>v(t)</strong> e <strong>a(t)</strong>. A velocidade é a taxa de variação da posição no tempo; a aceleração é a taxa de variação da velocidade no tempo.</p>
+            <div class="ds-highlight ds-highlight--formula">v(t) = dS/dt  (velocidade instantânea) | a(t) = dv/dt  (aceleração instantânea) | Velocidade média: v_m = ΔS/Δt | Aceleração média: a_m = Δv/Δt | Em movimento com aceleração constante, as funções são polinômios em t.</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir velocidade média com velocidade instantânea: a média vale para um intervalo, a instantânea para um instante. Usar Δt = 0 na fórmula da média (divisão por zero). Tratar posição como se fosse deslocamento: S(t) é a coordenada no referencial, ΔS = S(t₂) − S(t₁) é o deslocamento. Aceleração nula não significa velocidade nula — significa velocidade constante.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Se S(t) = 4 + 2t (m, com t em s), então v(t) = 2 m/s (constante) e a(t) = 0. Em t = 3 s, S = 4 + 6 = 10 m. A velocidade média entre t = 0 e t = 3 s é (10 − 4)/3 = 2 m/s, igual à instantânea, porque o movimento é uniforme.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Movimento com aceleração constante (MRUV)</h3>
+            <p>Quando a aceleração é constante e diferente de zero, o movimento é uniformemente variado (MRUV). As funções horárias são polinômios: a posição é quadrática em t, a velocidade é linear em t e a aceleração é constante. A equação de Torricelli relaciona velocidade e deslocamento sem usar o tempo.</p>
+            <div class="ds-highlight ds-highlight--formula">a(t) = a (constante) | v(t) = v₀ + a·t | S(t) = S₀ + v₀·t + (a/2)·t² | ΔS = v₀·t + (a/2)·t² | v² = v₀² + 2·a·ΔS (Torricelli) | v_média = (v₀ + v)/2 (apenas MRUV)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Usar a fórmula do MRU (S = S₀ + v·t) quando há aceleração. Esquecer o fator 1/2 em (a/2)t². Usar v em vez de v₀ na função da posição. Na equação de Torricelli, o ΔS leva o sinal do deslocamento e a velocidade v é a velocidade final. A fórmula da velocidade média (v₀+v)/2 vale apenas para aceleração constante.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um móvel parte de S₀ = 0 com v₀ = 4 m/s e a = 2 m/s². Em t = 3 s: v = 4 + 2·3 = 10 m/s; S = 0 + 4·3 + (2/2)·3² = 12 + 9 = 21 m. Pela Torricelli: v² = 4² + 2·2·21 = 16 + 84 = 100 → v = 10 m/s.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Gráficos S×t, v×t e a×t — inclinação</h3>
+            <p>A <strong>inclinação (coeficiente angular)</strong> de cada gráfico fornece a grandeza derivada: inclinação de S×t é a velocidade; inclinação de v×t é a aceleração; inclinação de a×t é zero quando a é constante. Gráfico S×t retilíneo ⇒ movimento uniforme (v constante); parábola ⇒ movimento uniformemente variado.</p>
+            <div class="ds-highlight ds-highlight--formula">Inclinação S×t = ΔS/Δt = v | Inclinação v×t = Δv/Δt = a | Inclinação a×t = 0 (a constante) | Reta horizontal em S×t ⇒ v = 0 (repouso) | Reta horizontal em v×t ⇒ a = 0 (MRU) | Parábola em S×t ⇒ a ≠ 0 (MRUV)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir a altura do gráfico com a inclinação: em S×t, a posição é a altura, a velocidade é a inclinação. Uma parábola voltada para baixo indica aceleração negativa, não velocidade negativa. Em v×t, cruzar o eixo do tempo significa mudança de sentido do movimento, não parada com a = 0. Tangente ao gráfico S×t em um ponto dá a velocidade instantânea (não a média).</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Em um gráfico S×t, entre t = 0 e t = 2 s a posição varia de 0 para 10 m: inclinação = 10/2 = 5 m/s. Portanto v = 5 m/s nesse trecho. Se a curva S×t é uma parábola com concavidade para cima, a aceleração é positiva.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Área sob os gráficos — deslocamento e variação de velocidade</h3>
+            <p>A <strong>área sob a curva</strong> de um gráfico fornece a integral da grandeza: área sob v×t é o deslocamento ΔS; área sob a×t é a variação de velocidade Δv. A área deve ser calculada com sinal (regiões abaixo do eixo contam negativamente).</p>
+            <div class="ds-highlight ds-highlight--formula">Área sob v×t = ΔS = S(t₂) − S(t₁) | Área sob a×t = Δv = v(t₂) − v(t₁) | Retângulo: base × altura | Triângulo: (base × altura)/2 | Área com sinal: região abaixo do eixo do tempo é negativa</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Calcular a área como sempre positiva, ignorando o sinal quando o gráfico está abaixo do eixo. Confundir área sob S×t (sem significado físico direto) com deslocamento. Esquecer de somar áreas de vários trechos quando o gráfico muda de forma. Usar a área de v×t como posição final em vez de deslocamento (falta somar S₀).</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Em um gráfico v×t, de t = 0 a t = 4 s a velocidade é constante 3 m/s. Área = 4·3 = 12 m = ΔS. Se S₀ = 2 m, então S(4) = 2 + 12 = 14 m. Se a velocidade fosse −3 m/s, a área seria −12 m (movimento no sentido oposto).</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Unidades, sinais e classificação do movimento</h3>
+            <p>No SI, posição em metros (m), velocidade em m/s e aceleração em m/s². Para converter km/h para m/s, divida por 3,6. O <strong>sinal</strong> da velocidade indica o sentido do movimento em relação ao referencial; o sinal da aceleração indica a direção da variação da velocidade. Movimento acelerado: v e a têm o mesmo sinal. Movimento retardado: v e a têm sinais opostos.</p>
+            <div class="ds-highlight ds-highlight--formula">SI: S [m], v [m/s], a [m/s²], t [s] | 1 m/s = 3,6 km/h; 1 km/h = 1/3,6 m/s ≈ 0,278 m/s | Acelerado: v·a > 0 (mesmo sinal) | Retardado: v·a < 0 (sinais opostos) | v < 0 ⇒ movimento no sentido negativo do referencial | a < 0 ⇒ velocidade diminui se v > 0</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Achar que aceleração negativa sempre significa movimento retardado: se v também é negativa, o movimento é acelerado (no sentido negativo). Confundir velocidade negativa com aceleração. Misturar unidades: usar km/h com tempo em segundos sem converter. Pensar que no ponto mais alto de um lançamento vertical a aceleração é zero — na verdade v = 0, mas a = g (para baixo).</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um carro a 72 km/h = 20 m/s freia com a = −4 m/s². É retardado porque v > 0 e a < 0. Tempo para parar: t = (0 − 20)/(−4) = 5 s. Distância de frenagem: ΔS = 20·5 + (−4/2)·5² = 100 − 50 = 50 m.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Checklist de Preparação</h3>
+            <ul>
+              <li>Sei escrever e interpretar S(t), v(t) e a(t)</li>
+              <li>Domino as equações horárias do MRUV e a equação de Torricelli</li>
+              <li>Sei que a inclinação de S×t é a velocidade e a de v×t é a aceleração</li>
+              <li>Sei que a área sob v×t é o deslocamento e sob a×t é a variação de velocidade</li>
+              <li>Consigo converter km/h para m/s e usar unidades do SI</li>
+              <li>Classifico corretamente movimento acelerado/retardado pelos sinais de v e a</li>
+              <li>Interpreto gráficos com regiões acima e abaixo do eixo do tempo</li>
+            </ul>
+            <div class="ds-highlight ds-highlight--formula" style="margin-top: var(--space-4);">
+              Dica final: Sempre derive as funções antes de calcular — v(t) é a derivada de S(t) e a(t) a derivada de v(t). Em gráficos, lembre-se: inclinação = derivada, área = integral. E atenção aos sinais!
+            </div>
+          </section>
+
+          <h2>Física — Primeira Equação da Cinemática</h2>
+<section class="ds-study-block">
+            <h3>A Primeira Equação da Cinemática</h3>
+            <p>No MRUV a <strong>aceleração é constante</strong> e diferente de zero. A velocidade varia de forma uniforme ao longo do tempo. A <strong>primeira equação da cinemática</strong> (função horária da velocidade) relaciona a velocidade final <strong>v</strong> com a velocidade inicial <strong>v₀</strong>, a aceleração <strong>a</strong> e o tempo <strong>t</strong>:</p>
+            <div class="ds-highlight ds-highlight--formula">v = v₀ + a·t | v, v₀ em m/s | a em m/s² | t em s | Se a = 0, então v = v₀ (caso do MRU)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir a velocidade inicial (v₀) com a velocidade final (v). Outro erro: esquecer o sinal da aceleração — aceleração negativa reduz a velocidade quando os sinais são opostos. Atenção às unidades: não misture km/h com segundos; converta km/h para m/s dividindo por 3,6. Lembre-se que a equação vale apenas para aceleração constante (MRUV).</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um carro parte com v₀ = 10 m/s e acelera a 2 m/s². Em t = 5 s: v = 10 + 2·5 = 20 m/s. Se a aceleração fosse nula, a velocidade permaneceria 10 m/s para sempre (MRU).</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Significado dos Termos</h3>
+            <p><strong>v₀</strong> é a velocidade no instante inicial (t = 0). <strong>a</strong> é a taxa de variação da velocidade (aceleração). <strong>t</strong> é o tempo decorrido. <strong>v</strong> é a velocidade no instante t. A equação diz que a velocidade final é a inicial mais a variação <strong>a·t</strong> (que pode ser positiva ou negativa).</p>
+            <div class="ds-highlight ds-highlight--formula">Δv = v − v₀ = a·t | a = Δv/Δt = (v − v₀)/t | Aceleração média: aₘ = Δv/Δt</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Usar (v + v₀)/t em vez de (v − v₀)/t ao calcular a aceleração. Outro erro: inverter a ordem da subtração, obtendo o sinal oposto. Lembre-se que a aceleração é a variação da velocidade dividida pela variação do tempo, e a ordem deve ser consistente (final menos inicial).</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um veículo freia de 30 m/s até parar em 6 s. a = (0 − 30)/6 = −5 m/s². O sinal negativo indica que a aceleração se opõe ao movimento (retardado).</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Gráfico v × t</h3>
+            <p>No MRUV, o gráfico da velocidade em função do tempo é uma <strong>reta</strong>. A <strong>inclinação</strong> (coeficiente angular) da reta é a aceleração: <strong>a = Δv/Δt</strong>. A <strong>área sob a reta</strong> entre dois instantes é numericamente igual ao <strong>deslocamento</strong> ΔS no intervalo.</p>
+            <div class="ds-highlight ds-highlight--formula">a = tg θ = Δv/Δt (inclinação) | ΔS = área sob a reta | Reta horizontal → a = 0 (MRU) | Inclinação positiva → a > 0 | Inclinação negativa → a < 0</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir inclinação com área: a inclinação dá a aceleração, a área dá o deslocamento. Outro erro: calcular a área como retângulo quando a figura é um trapézio (use ΔS = (v₀ + v)·t/2). Também é comum esquecer que a área pode ser negativa quando a reta fica abaixo do eixo do tempo.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Reta passando por (0, 10) e (5, 20) (SI): a = (20 − 10)/5 = 2 m/s². Área do trapézio = (10 + 20)/2 · 5 = 75 m de deslocamento.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Acelerado vs. Retardado (sinais)</h3>
+            <p>A classificação depende dos <strong>sinais</strong> de v e a, não do sentido do movimento. Quando v e a têm o <strong>mesmo sinal</strong>, o módulo da velocidade aumenta: movimento <strong>acelerado</strong>. Quando têm <strong>sinais opostos</strong>, o módulo diminui: movimento <strong>retardado</strong>.</p>
+            <div class="ds-highlight ds-highlight--formula">Acelerado: v·a > 0 (mesmo sinal) | Retardado: v·a < 0 (sinais opostos) | Progressivo: v > 0 | Retrógrado: v < 0</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Associar aceleração negativa sempre a movimento retardado. Um corpo descendo (v < 0) com aceleração negativa (a < 0) está ACELERADO (mesmo sinal). Outro erro: dizer que a velocidade é negativa porque o movimento é retardado — a velocidade negativa indica apenas sentido oposto ao referencial.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Subindo: v > 0 e a < 0 → retardado. Descendo: v < 0 e a < 0 → acelerado. Um objeto lançado para cima sobe retardado e desce acelerado, ambos com a = −g.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Relação com as Demais Equações (contexto)</h3>
+            <p>A primeira equação é uma das três equações do MRUV. Integrando-a (ou combinando com a definição de velocidade média) obtém-se a <strong>equação horária da posição</strong> e a <strong>equação de Torricelli</strong>, usada quando o tempo não é conhecido.</p>
+            <div class="ds-highlight ds-highlight--formula">v = v₀ + a·t (1ª equação) | S = S₀ + v₀·t + (a/2)·t² (horária da posição) | v² = v₀² + 2·a·ΔS (Torricelli) | Use Torricelli quando t não é dado</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Usar a primeira equação quando o problema pede posição/distância (use a horária). Usar Torricelli quando o tempo é dado e solicitado. Outro erro: esquecer que ΔS = S − S₀ na Torricelli pode ser negativo, afetando o resultado de v².</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um corpo parte do repouso (v₀ = 0) com a = 4 m/s². Em 3 s: v = 12 m/s e S = 0 + 0 + (4/2)·9 = 18 m. Por Torricelli: v² = 0 + 2·4·18 = 144 → v = 12 m/s (confere).</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Checklist de Preparação</h3>
+            <ul>
+              <li>Sei escrever e aplicar v = v₀ + a·t</li>
+              <li>Identifico corretamente v₀, v, a e t em um problema</li>
+              <li>Converto km/h para m/s quando necessário</li>
+              <li>Classifico o movimento como acelerado ou retardado pelos sinais de v e a</li>
+              <li>Interpreto a inclinação e a área do gráfico v×t</li>
+              <li>Sei quando usar a equação horária da posição e a de Torricelli</li>
+              <li>Resolvo problemas de frenagem (tempo e distância até parar)</li>
+            </ul>
+            <div class="ds-highlight ds-highlight--formula" style="margin-top: var(--space-4);">
+              Dica final: Sempre verifique o sinal da aceleração e da velocidade antes de classificar o movimento. Aceleração negativa não é sinônimo de retardado — depende do sinal da velocidade!
+            </div>
+          </section>
+
+          <h2>Física — MRU e MRUV</h2>
+<section class="ds-study-block">
+            <h3>MRU — Movimento Retilíneo Uniforme</h3>
+            <p>No MRU, o corpo se desloca em linha reta com <strong>velocidade constante</strong> (não há aceleração). Percorre distâncias iguais em intervalos de tempo iguais. A função horária da posição é uma reta: <strong>S = S₀ + v·t</strong>.</p>
+            <div class="ds-highlight ds-highlight--formula">v = ΔS/Δt (constante) | S = S₀ + v·t | a = 0 | Unidades no SI: S em metros (m), v em m/s, t em segundos (s) | 1 m/s = 3,6 km/h</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir velocidade média com velocidade instantânea no MRU: como v é constante, elas são iguais. Outro erro frequente: usar km/h e horas na mesma fórmula sem converter. Sempre converta km/h para m/s (divida por 3,6) quando o tempo estiver em segundos. Atenção ao sinal: velocidade negativa indica movimento no sentido oposto ao referencial, mas NÃO significa aceleração. Lembre-se: no MRU a aceleração é zero, mesmo quando a velocidade é negativa.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um móvel na posição 10 m se move a 4 m/s. Em t = 3 s: S = 10 + 4·3 = 22 m. Em gráfico S×t, a inclinação da reta é a velocidade. Em gráfico v×t, a área sob a reta horizontal é o deslocamento (ΔS = v·Δt).</p>
+          </section>
+<section class="ds-study-block">
+            <h3>MRUV — Movimento Retilíneo Uniformemente Variado</h3>
+            <p>No MRUV, a <strong>aceleração é constante</strong> e diferente de zero. A velocidade varia de forma uniforme ao longo do tempo. As funções horárias são: <strong>S = S₀ + v₀t + (a/2)t²</strong> e <strong>v = v₀ + a·t</strong>. A equação de Torricelli (<strong>v² = v₀² + 2a·ΔS</strong>) é usada quando o tempo não é fornecido.</p>
+            <div class="ds-highlight ds-highlight--formula">v = v₀ + a·t | S = S₀ + v₀·t + (a/2)·t² | v² = v₀² + 2a·ΔS (Torricelli) | a em m/s² | Movimento acelerado: v e a têm mesmo sinal. Movimento retardado: v e a têm sinais opostos.</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">O erro mais comum é usar a fórmula do MRU (S = S₀ + vt) no MRUV. Se há aceleração, a velocidade muda e você precisa de v₀t + at²/2. Outro erro: confundir movimento retardado com aceleração negativa. Um corpo pode estar subindo (v positivo) com aceleração negativa (retardado) ou descendo (v negativo) com aceleração negativa (acelerado para baixo). Na equação de Torricelli, o ΔS leva o sinal do deslocamento. Atenção: Torricelli não fornece o tempo; se o problema pedir tempo, use v = v₀ + at.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um carro parte do repouso (v₀ = 0) com a = 2 m/s². Em 5 s: v = 0 + 2·5 = 10 m/s. Posição: S = 0 + 0·5 + (2/2)·5² = 25 m. No gráfico v×t, a inclinação da reta é a aceleração e a área é o deslocamento.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Gráficos do MRU e do MRUV</h3>
+            <p>No MRU, o gráfico <strong>S×t é uma reta</strong> (inclinação = v) e o gráfico <strong>v×t é uma reta horizontal</strong> (área = ΔS). No MRUV, o gráfico <strong>S×t é uma parábola</strong>, o gráfico <strong>v×t é uma reta inclinada</strong> (inclinação = a, área = ΔS) e o gráfico <strong>a×t é uma reta horizontal</strong> (a constante).</p>
+            <div class="ds-highlight ds-highlight--formula">MRU: S×t → reta (inclinação = v) | v×t → reta horizontal (área = ΔS) | a×t → reta no eixo zero (a = 0). MRUV: S×t → parábola | v×t → reta inclinada (inclinação = a, área = ΔS) | a×t → reta horizontal (a ≠ 0).</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir o que cada gráfico representa: a inclinação do gráfico S×t é a velocidade, não a aceleração. A área sob o gráfico v×t é o deslocamento, não a posição final. No gráfico S×t do MRUV, a concavidade indica o sinal da aceleração: para cima se a &gt; 0, para baixo se a &lt; 0. Um gráfico v×t que cruza o eixo do tempo indica inversão do sentido do movimento (velocidade muda de sinal).</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um MRUV com v₀ = 0 e a = 2 m/s² gera S×t parábola crescente, v×t reta crescente passando pela origem e a×t reta horizontal em 2. Se a velocidade passa de positiva para negativa, o corpo inverte o sentido do movimento no instante em que v = 0.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Classificação do Movimento</h3>
+            <p>A classificação combina o <strong>sinal da velocidade</strong> (progressivo se v &gt; 0, retrógrado se v &lt; 0) com a relação entre os sinais de <strong>v e a</strong>: se têm o mesmo sinal, o movimento é <strong>acelerado</strong> (módulo da velocidade aumenta); se têm sinais opostos, é <strong>retardado</strong> (módulo da velocidade diminui).</p>
+            <div class="ds-highlight ds-highlight--formula">Progressivo: v &gt; 0 | Retrógrado: v &lt; 0 | Acelerado: v e a têm mesmo sinal (|v| aumenta) | Retardado: v e a têm sinais opostos (|v| diminui) | Uniforme: a = 0 (MRU)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Aceleração negativa NÃO significa movimento retardado automaticamente: se a velocidade também é negativa, o movimento é acelerado (para o lado negativo). Exemplo clássico: corpo lançado para cima tem v positivo e a negativo → retardado na subida; na descida v negativo e a negativo → acelerado para baixo. Nunca classifique apenas pelo sinal da aceleração.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um móvel com v = -6 m/s e a = -2 m/s²: velocidade negativa (retrógrado) e mesmo sinal da aceleração → movimento retrógrado acelerado. Um móvel com v = +8 m/s e a = -3 m/s²: progressivo retardado.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Unidades e Conversões</h3>
+            <p>No SI, as unidades são: posição em <strong>metros (m)</strong>, velocidade em <strong>metros por segundo (m/s)</strong>, aceleração em <strong>metros por segundo ao quadrado (m/s²)</strong> e tempo em <strong>segundos (s)</strong>. É comum converter entre m/s e km/h.</p>
+            <div class="ds-highlight ds-highlight--formula">1 m/s = 3,6 km/h | 1 km/h = 1/3,6 m/s ≈ 0,278 m/s | Para converter km/h → m/s: divida por 3,6 | Para converter m/s → km/h: multiplique por 3,6 | Sempre use unidades consistentes em cada fórmula</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Misturar unidades na mesma fórmula: se a velocidade está em km/h e o tempo em segundos, o resultado não será coerente. Converta tudo para o SI antes de substituir. Outro erro: confundir m/s² com m/s (aceleração vs velocidade). Verifique sempre a unidade final pedida pelo problema.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> 90 km/h = 90/3,6 = 25 m/s. 15 m/s = 15·3,6 = 54 km/h. Se um carro a 72 km/h freia com a = -4 m/s², converta primeiro: 72 km/h = 20 m/s, depois use as fórmulas do MRUV.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Exemplos Resolvidos</h3>
+            <p><strong>Exemplo 1 (MRU):</strong> Um móvel parte de S₀ = 12 m com v = 3 m/s. Posição em t = 4 s: S = 12 + 3·4 = 24 m. Deslocamento no intervalo: ΔS = 12 m.</p>
+            <p><strong>Exemplo 2 (MRUV):</strong> Um corpo parte do repouso com a = 4 m/s². Em t = 3 s: v = 0 + 4·3 = 12 m/s; S = 0 + 0·3 + (4/2)·3² = 18 m.</p>
+            <p><strong>Exemplo 3 (Torricelli):</strong> Um carro a 20 m/s freia com a = -5 m/s². Distância até parar: 0² = 20² + 2·(-5)·ΔS → ΔS = 400/10 = 40 m. Tempo de frenagem: 0 = 20 - 5t → t = 4 s.</p>
+            <p><strong>Exemplo 4 (classificação):</strong> v = -5 m/s e a = +2 m/s² → sinais opostos → retrógrado retardado (o corpo desacelera no sentido negativo).</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Checklist de Preparação</h3>
+            <ul>
+              <li>Sei diferenciar MRU de MRUV pela presença de aceleração</li>
+              <li>Domino as funções horárias: S = S₀ + vt (MRU) e S = S₀ + v₀t + at²/2 (MRUV)</li>
+              <li>Sei usar v = v₀ + at e a equação de Torricelli v² = v₀² + 2aΔS</li>
+              <li>Consigo classificar o movimento como acelerado/retardado e progressivo/retrógrado</li>
+              <li>Sei interpretar gráficos S×t, v×t e a×t para MRU e MRUV</li>
+              <li>Consigo converter unidades entre m/s e km/h</li>
+              <li>Sei identificar quando usar Torricelli (tempo não fornecido)</li>
+              <li>Evito usar a fórmula do MRU quando há aceleração</li>
+            </ul>
+            <div class="ds-highlight ds-highlight--formula" style="margin-top: var(--space-4);">
+              Dica final: Sempre verifique as unidades e o sinal da velocidade e da aceleração. Lembre-se: aceleração negativa não implica, sozinha, movimento retardado — compare os sinais de v e a.
+            </div>
+          </section>
+
+          <h2>Física — 1ª Lei de Newton (Inércia)</h2>
+<section class="ds-study-block">
+            <h3>1ª Lei de Newton — Lei da Inércia</h3>
+            <p>A <strong>1ª Lei de Newton</strong> (ou Lei da Inércia) afirma que <strong>todo corpo permanece em repouso ou em movimento retilíneo uniforme (MRU), a menos que uma força resultante não nula atue sobre ele</strong>. A <strong>inércia</strong> é a tendência natural do corpo de manter seu estado de movimento: se está parado, fica parado; se está em movimento, continua se movendo em linha reta com velocidade constante, sem precisar de força para "manter" o movimento.</p>
+            <div class="ds-highlight ds-highlight--formula">ΣF = 0 ⇔ a = 0 | v = 0 → repouso | v = constante ≠ 0 → MRU | Força não é necessária para manter o movimento, apenas para alterá-lo</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">O erro mais clássico é achar que é preciso uma força para "manter" o movimento (ideia aristotélica). Na física newtoniana, a força altera o movimento (acelera ou desacelera); sem força resultante, o corpo continua como está. Outro erro: confundir inércia com "força da inércia" — inércia não é força, é propriedade da massa. Atenção também: se ΣF = 0, a aceleração é zero, mas a velocidade pode ser qualquer valor (inclusive zero).</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um disco de ar (air hockey) desliza sobre a mesa quase sem atrito: uma vez impulsionado, continua deslizando em linha reta com velocidade aproximadamente constante até que uma força (atrito, borda) o altere. No espaço, longe de forças, um objeto lançado segue em linha reta indefinidamente.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Referencial Inercial</h3>
+            <p>A 1ª Lei só vale em <strong>referenciais inerciais</strong>: sistemas de referência que <strong>não estão acelerados</strong> (a_ref = 0). Um referencial em repouso ou em MRU em relação a outro inercial também é inercial. A Terra é aproximadamente inercial para experimentos curtos, mas não é perfeitamente (rotação e translação). Em referenciais <strong>não-inerciais</strong> (acelerados), surgem <strong>forças fictícias</strong> (como a "força para frente" sentida em um carro que freia).</p>
+            <div class="ds-highlight ds-highlight--formula">Referencial inercial: a_ref = 0 | Referencial não-inercial: a_ref ≠ 0 (forças fictícias aparecem) | Se A é inercial e B se move com v constante em relação a A, então B também é inercial</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir "referencial em repouso" com "referencial inercial": um referencial pode estar em movimento retilíneo uniforme e ainda ser inercial. Outro erro: tratar a Terra como inercial perfeito — para fenômenos de longa duração (Foucault, Coriolis) a rotação importa. Em um carro que freia, o referencial do carro é não-inercial: o passageiro "jogado para frente" não é empurrado por uma força real, mas pela inércia.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um passageiro em um ônibus que arranca bruscamente sente-se "jogado para trás". No referencial do ônibus (não-inercial), parece haver uma força para trás; na verdade, o corpo do passageiro tende a permanecer em repouso (inércia) enquanto o ônibus acelera para frente.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Força Resultante Zero e Equilíbrio</h3>
+            <p>Quando a <strong>força resultante é zero (ΣF = 0)</strong>, o corpo está em <strong>equilíbrio</strong>. Há dois tipos: <strong>equilíbrio estático</strong> (corpo em repouso, v = 0) e <strong>equilíbrio dinâmico</strong> (corpo em MRU, v = constante ≠ 0). Em ambos, a aceleração é nula. Em 2D, as condições são ΣF_x = 0 e ΣF_y = 0.</p>
+            <div class="ds-highlight ds-highlight--formula">Equilíbrio estático: v = 0 e ΣF = 0 | Equilíbrio dinâmico: v = constante ≠ 0 e ΣF = 0 | Condições: ΣF_x = 0 e ΣF_y = 0</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Pensar que equilíbrio significa "parado". Um avião em voo nivelado com velocidade constante está em equilíbrio dinâmico, embora se mova. Outro erro: esquecer de decompor forças em eixos; duas forças podem se cancelar em uma direção mas não em outra. Atenção: forças de mesmo módulo e direção oposta (ação/reação) atuam em corpos diferentes — não se cancelam no mesmo corpo.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um livro sobre uma mesa: o peso (para baixo) e a força normal da mesa (para cima) têm mesmo módulo e sentidos opostos, cancelando-se. O livro está em equilíbrio estático. Um carro a 90 km/h em reta plana (ignorando atrito) estaria em equilíbrio dinâmico.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Exemplos do Cotidiano</h3>
+            <p><strong>Carro freando:</strong> quando o carro desacelera, o corpo do passageiro tende a continuar em movimento (inércia) até que o cinto de segurança aplique uma força. <strong>Objeto em nave:</strong> em microgravidade, um objeto solto permanece onde está (ou segue em linha reta) até que uma força o altere. <strong>Ônibus arrancando:</strong> passageiros são "jogados para trás" pela inércia. <strong>Moeda sobre cartão:</strong> ao puxar o cartão rápido, a moeda cai na vertical (inércia horizontal).</p>
+            <div class="ds-highlight ds-highlight--formula">Carro freando: passageiro tende a manter v → cinto aplica força | Nave (microgravidade): corpo permanece em repouso/MRU até força externa | Ônibus: inércia mantém corpo em repouso enquanto veículo acelera</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir o movimento do veículo com o movimento do passageiro: o passageiro não é "empurrado para frente" ao frear — é o carro que desacelera enquanto o corpo mantém a velocidade. Outro erro: achar que em microgravidade não há inércia; na verdade, a inércia é ainda mais evidente porque não há atrito nem peso para "segurar" o corpo.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um carro a 60 km/h freia bruscamente. O passageiro sem cinto continua a 60 km/h até colidir com o para-brisa. Com cinto, a força é aplicada gradualmente, reduzindo o risco. Em uma estação espacial, uma ferramenta solta flutua (inércia) até ser recolhida.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Massa, Inércia e Aplicações</h3>
+            <p>A <strong>massa</strong> é a medida quantitativa da inércia: quanto maior a massa, maior a resistência do corpo à mudança de seu estado de movimento. Massa (kg) é escalar e não depende da gravidade; já o <strong>peso</strong> (P = m·g) é uma força e varia com g. Aplicações de segurança: <strong>cinto de segurança</strong>, <strong>airbag</strong>, <strong>apoio de cabeça</strong> (evita chicote cervical), <strong>embalagens</strong> com amortecimento, <strong>transporte de cargas</strong> (amarração para evitar deslocamento por inércia).</p>
+            <div class="ds-highlight ds-highlight--formula">m = medida da inércia (kg) | Quanto maior m, maior a inércia | P = m·g (peso, força) ≠ inércia | Inércia ∝ massa</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir massa com peso: massa não muda na Lua, mas o peso sim. Outro erro: achar que objetos "mais pesados" caem mais rápido — a inércia maior compensa a força peso maior, resultando na mesma aceleração g. Também: confundir inércia com força; inércia não "empurra", apenas descreve a resistência à mudança de movimento.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Empurrar um carrinho de supermercado vazio exige menos força do que empurrar um cheio, para a mesma aceleração, porque o cheio tem mais massa e, portanto, mais inércia. Na Lua, um astronauta tem a mesma massa (inércia) que na Terra, embora pese menos.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Checklist de Preparação</h3>
+            <ul>
+              <li>Sei enunciar a 1ª Lei de Newton e o conceito de inércia</li>
+              <li>Entendo que força resultante zero implica aceleração zero (repouso ou MRU)</li>
+              <li>Sei distinguir equilíbrio estático de equilíbrio dinâmico</li>
+              <li>Compreendo o que é um referencial inercial e quando surgem forças fictícias</li>
+              <li>Consigo explicar exemplos do cotidiano (carro freando, nave, ônibus)</li>
+              <li>Sei que a massa é a medida da inércia e distingo massa de peso</li>
+              <li>Conheço aplicações de segurança baseadas na inércia</li>
+            </ul>
+            <div class="ds-highlight ds-highlight--formula" style="margin-top: var(--space-4);">
+              Dica final: Lembre-se — força não mantém movimento, força muda movimento. Se ΣF = 0, o corpo segue como está (parado ou em MRU). Sempre verifique se o referencial é inercial antes de aplicar a lei.
+            </div>
+          </section>
+
+          <h2>Física — 2ª Lei de Newton (F = m·a)</h2>
+<section class="ds-study-block">
+            <h3>2ª Lei de Newton — F_R = m·a</h3>
+            <p>A <strong>força resultante</strong> que atua sobre um corpo é igual ao produto da sua <strong>massa</strong> pela <strong>aceleração</strong> adquirida. É a lei que quantifica como as forças alteram o movimento. A aceleração tem a mesma direção e sentido da força resultante.</p>
+            <div class="ds-highlight ds-highlight--formula">F_R = m·a | a = F_R/m | m = F_R/a | Unidade de força: Newton (N) = kg·m/s² | Unidade de massa: kg | Unidade de aceleração: m/s²</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir massa com peso: massa (m) é escalar em kg; peso (P = m·g) é força em N. Outro erro: esquecer que F_R é a soma vetorial de TODAS as forças — se houver atrito, tração etc., é preciso somá-las antes de usar F = m·a. Também é comum trocar unidades (usar gramas em vez de kg ou km/h em vez de m/s). Atenção ao sinal: aceleração negativa não significa "desaceleração" absoluta; depende do referencial.</div>
+              </div>
+            </details>
+            <p><strong>Relação inversa massa/aceleração:</strong> para uma força resultante constante, a aceleração é <strong>inversamente proporcional</strong> à massa (a = F/m). Dobrar a massa com a mesma força reduz a aceleração pela metade. Com massa constante, a aceleração é <strong>diretamente proporcional</strong> à força. <strong>Exemplo rápido:</strong> um corpo de 4 kg submetido a F_R = 20 N adquire a = 20/4 = 5 m/s². Se a massa fosse 8 kg, a = 20/8 = 2,5 m/s².</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Diagrama de Corpo Livre (DCL)</h3>
+            <p>O DCL é a representação gráfica de <strong>todas as forças</strong> que atuam sobre um corpo, desenhadas como vetores a partir de um ponto (o centro de massa). É o passo essencial antes de aplicar F = m·a: escolha o corpo, isole-o e desenhe as forças (peso, normal, tração, atrito, empuxo, etc.).</p>
+            <div class="ds-highlight ds-highlight--formula">Forças comuns: Peso (P = m·g, para baixo) | Normal (N, perpendicular à superfície) | Tração (T, ao longo de cordas/cabos) | Atrito (f, paralelo à superfície, oposto ao movimento) | Empuxo (E, para cima, em fluidos)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Incluir forças que NÃO atuam no corpo (ex: ação de terceira lei que atua no outro corpo). Confundir normal com peso em planos inclinados ou em movimentos acelerados. Esquecer o atrito quando o problema menciona superfície "rugosa". Desenhar a força resultante como se fosse uma força aplicada — a resultante é a soma, não uma força a mais no diagrama.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> um bloco sobre uma mesa horizontal: forças peso (P = mg para baixo) e normal (N para cima). Como não há aceleração vertical, N = P e F_R horizontal = 0 (se não houver outras forças). Se empurrarmos com F horizontal e houver atrito f, então F_R = F − f = m·a.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Peso e Força Normal</h3>
+            <p>O <strong>peso</strong> é a força gravitacional: P = m·g (g ≈ 9,8 m/s² ou 10 m/s² conforme o problema). A <strong>força normal</strong> é a reação de contato da superfície, perpendicular a ela. Em repouso sobre superfície horizontal, N = P. Em situações aceleradas verticalmente, N ≠ P.</p>
+            <div class="ds-highlight ds-highlight--formula">P = m·g | g ≈ 9,8 m/s² (ou 10 m/s²) | Superfície horizontal em repouso: N = P = m·g | Elevador acelerando para cima: N = m(g + a) | Elevador acelerando para baixo: N = m(g − a) | Queda livre: N = 0</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Achar que normal sempre iguala o peso. Em um plano inclinado, N = P·cos θ (não P). Em elevadores, a sensação de "mais pesado/mais leve" vem da variação da normal, não da massa. Outro erro: usar g = 9,8 quando o problema adota g = 10 (ou vice-versa) — verifique o enunciado.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> pessoa de 60 kg em elevador que sobe com a = 2 m/s² (g = 10 m/s²): N = 60·(10 + 2) = 720 N (mais que o peso de 600 N). Se o cabo se rompesse (queda livre), N = 0 e a pessoa sentiria "ausência de peso".</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Atrito</h3>
+            <p>O <strong>atrito</strong> é a força que se opõe ao movimento relativo (ou à tendência de movimento) entre superfícies em contato. Atrito estático: f_s ≤ μ_s·N (varia até um máximo). Atrito cinético: f_c = μ_c·N (constante durante o deslizamento). Em geral μ_s > μ_c.</p>
+            <div class="ds-highlight ds-highlight--formula">Atrito estático: 0 ≤ f_s ≤ f_s,máx = μ_s·N | Atrito cinético: f_c = μ_c·N | μ (coeficiente de atrito) é adimensional | Atrito sempre paralelo à superfície e oposto ao movimento/tendência</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Usar f = μ·N como se fosse sempre o máximo estático: se o corpo está em repouso e a força aplicada é menor que o máximo, o atrito estático IGUALA a força aplicada (não μN). Confundir μ_s e μ_c. Achar que atrito depende da área de contato — para o modelo clássico, depende apenas de μ e N. Esquecer que o atrito pode ser a própria força resultante que causa a aceleração (ex: pessoa andando, carro acelerando).</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> bloco de 5 kg sobre superfície com μ_c = 0,2 (N = 50 N, g = 10). Atrito cinético f_c = 0,2·50 = 10 N. Se empurrarmos com F = 30 N, F_R = 30 − 10 = 20 N e a = 20/5 = 4 m/s². Se F = 8 N (< f_s,máx), o bloco não se move e f_s = 8 N.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Plano Inclinado Básico</h3>
+            <p>No plano inclinado, decompomos o peso em componentes paralela e perpendicular ao plano. A componente paralela (mg·sen θ) tende a fazer o corpo descer; a perpendicular (mg·cos θ) determina a normal. Sem atrito, a aceleração é a = g·sen θ, independente da massa.</p>
+            <div class="ds-highlight ds-highlight--formula">Componente paralela: P_∥ = m·g·sen θ | Componente perpendicular: P_⊥ = m·g·cos θ | Normal: N = m·g·cos θ | Sem atrito: a = g·sen θ | Com atrito (descendo): a = g·(sen θ − μ·cos θ) | Condição para descer: tan θ > μ</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Trocar seno por cosseno nas componentes (erro clássico). Usar N = mg em plano inclinado. Esquecer que o atrito se opõe ao movimento (sinal negativo na aceleração). Achar que corpos mais pesados descem mais rápido — sem atrito, a independe da massa. Condição de equilíbrio (não desce): tan θ ≤ μ.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> bloco em plano com θ = 30°, g = 10, sem atrito: a = 10·sen 30° = 10·0,5 = 5 m/s². Com μ = 0,2: a = 10·(0,5 − 0,2·0,866) = 10·(0,5 − 0,173) ≈ 3,27 m/s². A normal vale N = m·g·cos 30° ≈ m·8,66.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Checklist de Preparação</h3>
+            <ul>
+              <li>Sei aplicar F_R = m·a e isolar qualquer uma das grandezas</li>
+              <li>Domino as unidades: N = kg·m/s², e converto corretamente</li>
+              <li>Entendo a relação inversa entre massa e aceleração para força constante</li>
+              <li>Sei montar o diagrama de corpo livre identificando todas as forças</li>
+              <li>Diferencio peso (P = mg) de massa e sei quando N ≠ P</li>
+              <li>Sei calcular atrito estático e cinético e quando cada um se aplica</li>
+              <li>Decomponho o peso em plano inclinado (mg sen θ e mg cos θ)</li>
+              <li>Sei calcular a aceleração em plano inclinado com e sem atrito</li>
+            </ul>
+            <div class="ds-highlight ds-highlight--formula" style="margin-top: var(--space-4);">
+              Dica final: Sempre comece pelo diagrama de corpo livre! Identifique todas as forças, escreva F_R = m·a em cada eixo (x e y) e resolva. Atenção às unidades (kg, m/s²) e ao valor de g usado no problema (9,8 ou 10).
+            </div>
+          </section>
+
+          <h2>Física — 3ª Lei de Newton (Ação e Reação)</h2>
+<section class="ds-study-block">
+            <h3>Enunciado da 3ª Lei de Newton</h3>
+            <p>A Terceira Lei de Newton, também chamada de <strong>Lei da Ação e Reação</strong>, afirma que, quando um corpo A exerce uma força sobre um corpo B, o corpo B exerce sobre A uma força de mesma intensidade, mesma direção e sentido oposto. Em termos vetoriais:</p>
+            <div class="ds-highlight ds-highlight--formula">\vec{F}_{AB} = -\vec{F}_{BA} | |F_{AB}| = |F_{BA}| | mesma direção, sentidos opostos | corpos diferentes (A e B)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">O erro mais comum é achar que ação e reação se cancelam. Elas NÃO se cancelam porque atuam em corpos diferentes. Outro erro: confundir ação-reação com forças equilibradas no mesmo corpo. Sempre pergunte: "em que corpo cada força atua?" Se for o mesmo corpo, não é par ação-reação.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Se você empurra uma parede com 50 N, a parede empurra você com 50 N no sentido oposto. As duas forças não se anulam porque uma atua em você e a outra na parede.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Características do par ação-reação</h3>
+            <p>Todo par ação-reação apresenta cinco características fundamentais, que permitem identificar se duas forças formam ou não um par:</p>
+            <div class="ds-highlight ds-highlight--formula">1) Mesma natureza (ambas de contato, ou ambas gravitacionais, etc.) | 2) Mesmo módulo (intensidade) | 3) Mesma direção (mesma linha de ação) | 4) Sentidos opostos | 5) Atuam em corpos diferentes</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir "mesma direção" com "mesmo sentido": a direção é a linha (reta) de ação; o sentido é para onde a força aponta. No par, a direção é a mesma, mas os sentidos são opostos. Outro erro: achar que massas iguais são necessárias — não são; o módulo das forças é sempre igual, independentemente das massas dos corpos.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um imã A atrai um imã B. A força de A sobre B e a força de B sobre A têm a mesma natureza (magnética), mesmo módulo, mesma direção (reta que une os imãs) e sentidos opostos, e atuam em corpos diferentes (A e B).</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Exemplos clássicos</h3>
+            <p><strong>Foguete:</strong> os gases são expelidos para trás (ação) e o foguete é empurrado para frente (reação). A força sobre os gases e a força sobre o foguete formam um par ação-reação.</p>
+            <p><strong>Caminhada:</strong> o pé empurra o chão para trás (ação) e o chão empurra o pé (e a pessoa) para frente (reação). Sem atrito com o chão, não é possível caminhar.</p>
+            <p><strong>Colisão:</strong> quando dois carros colidem, a força de A sobre B tem o mesmo módulo da força de B sobre A. Porém, como as massas podem ser diferentes, as acelerações são diferentes (2ª Lei: a = F/m).</p>
+            <div class="ds-highlight ds-highlight--formula">Foguete: F_{gases} = -F_{foguete} | Caminhada: F_{pé→chão} = -F_{chão→pé} | Colisão: F_{A→B} = -F_{B→A}, mas a_A = F/m_A e a_B = F/m_B</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Na colisão, achar que o carro maior "empurra mais forte". As forças são iguais em módulo; o que muda é a aceleração (e o dano), que depende da massa. Outro erro: no foguete, pensar que ele precisa de ar para se mover — não precisa; a reação é com os gases expelidos, não com o ar externo.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um nadador empurra a água para trás com as mãos (ação); a água empurra o nadador para frente (reação). O movimento do nadador é a reação à força que ele exerce sobre a água.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Ação-reação vs. forças equilibradas</h3>
+            <p><strong>Forças equilibradas</strong> são duas (ou mais) forças que atuam no <strong>mesmo corpo</strong>, têm mesmo módulo, mesma direção e sentidos opostos, resultando em força resultante nula (equilíbrio). Elas NÃO formam par ação-reação.</p>
+            <p><strong>Exemplo clássico:</strong> um livro em repouso sobre uma mesa. O peso (Terra → livro) e a força normal (mesa → livro) atuam no mesmo corpo (livro), cancelam-se e o livro fica em equilíbrio. O par ação-reação do peso é a força que o livro exerce sobre a Terra; o par da normal é a força que o livro exerce sobre a mesa.</p>
+            <div class="ds-highlight ds-highlight--formula">Equilibradas: F₁ + F₂ = 0, atuam no MESMO corpo (resultante nula) | Ação-reação: F_{AB} = -F_{BA}, atuam em CORPOS DIFERENTES (não se cancelam)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">A "pegadinha" mais famosa: peso e normal são forças equilibradas, não par ação-reação. Para ser par ação-reação, as forças devem ter a mesma natureza e atuar em corpos diferentes. Peso (gravitacional) e normal (contato) nem sequer têm a mesma natureza. Outro erro: em um corpo em equilíbrio, concluir que não há forças — há forças, mas a resultante é zero.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um quadro pendurado na parede: peso (Terra → quadro) e tração do fio (fio → quadro) são forças equilibradas no quadro. O par da tração é a força que o quadro exerce no fio.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Checklist de Preparação</h3>
+            <ul>
+              <li>Sei enunciar a 3ª Lei de Newton em palavras e em fórmula vetorial</li>
+              <li>Identifico os dois corpos envolvidos em um par ação-reação</li>
+              <li>Sei listar as cinco características do par (natureza, módulo, direção, sentido, corpos)</li>
+              <li>Compreendo por que ação e reação não se cancelam</li>
+              <li>Consigo explicar os exemplos de foguete, caminhada e colisão</li>
+              <li>Distingo forças equilibradas (mesmo corpo) de par ação-reação (corpos diferentes)</li>
+              <li>Sei que peso e normal não formam par ação-reação</li>
+              <li>Consigo calcular acelerações diferentes em colisões usando a 2ª Lei</li>
+            </ul>
+            <div class="ds-highlight ds-highlight--formula" style="margin-top: var(--space-4);">
+              Dica final: Sempre pergunte "em que corpo cada força atua?". Se as duas forças atuam no mesmo corpo, são forças equilibradas (ou não). Se atuam em corpos diferentes e têm a mesma natureza, mesmo módulo, mesma direção e sentidos opostos, formam um par ação-reação.
+            </div>
+          </section>
+
+          <h2>Física — Temperatura e Escalas Termométricas</h2>
+<section class="ds-study-block">
+            <h3>Conceito de Temperatura</h3>
+            <p>A <strong>temperatura</strong> é uma grandeza física que mede o <strong>estado térmico</strong> de um corpo, estando relacionada à <strong>energia cinética média</strong> das partículas que o compõem. Quanto maior a temperatura, maior a agitação térmica (movimento desordenado) das moléculas. A temperatura <strong>não</strong> é o mesmo que calor ou energia térmica: o calor é a energia transferida entre corpos devido à diferença de temperatura.</p>
+            <div class="ds-highlight ds-highlight--formula">Temperatura → energia cinética média das partículas | Unidade SI: Kelvin (K) | Temperatura NÃO é calor (energia em trânsito) | Termômetro = instrumento de medida</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir temperatura com calor: temperatura é propriedade do corpo (estado térmico), enquanto calor é energia transferida. Dois corpos com a mesma temperatura podem ter quantidades de calor (energia térmica) muito diferentes, pois dependem da massa e do material. Outro erro: achar que "frio" é uma substância — frio é apenas ausência de calor/energia térmica.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Uma xícara de café a 80 °C e um balde de água a 80 °C têm a mesma temperatura, mas o balde possui muito mais energia térmica (calor) devido à maior massa. Ao tocar o café, você sente a temperatura; ao aquecer a água, você transfere calor.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Escalas Termométricas</h3>
+            <p>As principais escalas termométricas são <strong>Celsius (°C)</strong>, <strong>Fahrenheit (°F)</strong> e <strong>Kelvin (K)</strong>. A escala Celsius define 0 °C como o ponto de fusão do gelo e 100 °C como o ponto de ebulição da água (a 1 atm). A escala Fahrenheit define 32 °F e 212 °F para os mesmos pontos. A escala Kelvin é a escala <strong>absoluta</strong> (termodinâmica): seu zero é o <strong>zero absoluto</strong> (menor temperatura possível), e seus intervalos têm a mesma magnitude do Celsius.</p>
+            <div class="ds-highlight ds-highlight--formula">Celsius: 0 °C (fusão) / 100 °C (ebulição) | Fahrenheit: 32 °F (fusão) / 212 °F (ebulição) | Kelvin: 273,15 K (fusão) / 373,15 K (ebulição) | 0 K = −273,15 °C (zero absoluto) | 1 °C = 1 K (mesma magnitude de intervalo) | 1 °C = 1,8 °F (intervalo)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir a temperatura de um ponto com a variação de temperatura: embora 1 °C tenha a mesma magnitude de 1 K, as escalas têm zeros diferentes. Outro erro: esquecer que a escala Kelvin não usa o símbolo "°" (escreve-se K, não °K). Também é comum pensar que o zero absoluto pode ser atingido — na prática, é um limite inatingível.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> A temperatura ambiente de 20 °C corresponde a 68 °F e a 293 K. Note que o valor em Kelvin é sempre maior que em Celsius (soma de 273). A escala Kelvin é a única que não apresenta valores negativos.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Conversões entre Escalas</h3>
+            <p>As conversões entre as escalas seguem fórmulas lineares derivadas dos pontos fixos da água. De Celsius para Kelvin basta somar 273,15 (ou 273 em aproximações). De Celsius para Fahrenheit: multiplicar por 9/5 e somar 32. O inverso subtrai 32 e multiplica por 5/9. A conversão direta Fahrenheit ↔ Kelvin passa por uma das escalas anteriores.</p>
+            <div class="ds-highlight ds-highlight--formula">K = C + 273,15 (≈ C + 273) | C = K − 273,15 | F = (9/5)·C + 32 | C = (5/9)·(F − 32) | K = (5/9)·(F − 32) + 273,15 | F = (9/5)·(K − 273,15) + 32</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">O erro mais frequente é esquecer de subtrair 32 antes de multiplicar por 5/9 ao converter Fahrenheit para Celsius (ou somar 32 depois de multiplicar). Outro erro: usar 5/9 em vez de 9/5 (ou vice-versa) — lembre-se que Fahrenheit tem intervalos maiores, então °F = 1,8·°C + 32. Também é comum esquecer o 273 ao converter para Kelvin.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Converter 25 °C para Fahrenheit: F = (9/5)·25 + 32 = 45 + 32 = 77 °F. Converter 98,6 °F (temperatura corporal) para Celsius: C = (5/9)·(98,6 − 32) = (5/9)·66,6 = 37 °C. Converter 0 °C para Kelvin: K = 0 + 273 = 273 K.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Pontos Fixos e Termômetros</h3>
+            <p>Os <strong>pontos fixos</strong> (fusão e ebulição da água a 1 atm) servem de referência para calibrar termômetros. O <strong>termômetro</strong> é o instrumento que mede a temperatura por meio de uma <strong>propriedade termométrica</strong> (grandeza que varia com a temperatura): expansão de líquido (mercúrio, álcool), resistência elétrica, tensão termoelétrica, radiação infravermelha. Termômetros clínicos digitais usam sensores de resistência; termômetros de infravermelho medem a radiação térmica emitida pelo corpo.</p>
+            <div class="ds-highlight ds-highlight--formula">Pontos fixos da água (1 atm): fusão 0 °C = 32 °F = 273,15 K | ebulição 100 °C = 212 °F = 373,15 K | Propriedades termométricas: expansão, resistência elétrica, radiação | Tipos: mercúrio, álcool, digital, infravermelho</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Esquecer que os pontos fixos valem apenas a 1 atm de pressão: a água ferve a temperaturas menores em altitudes elevadas. Outro erro: confundir o ponto triplo da água (0,01 °C) com o ponto de fusão (0 °C). Termômetros de mercúrio são descontinuados em muitos países devido à toxicidade do mercúrio — prefira alternativas seguras.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> No alto de uma montanha, a pressão atmosférica é menor e a água pode ferver a 90 °C. Por isso, receitas de cozimento precisam de ajustes em altitudes elevadas. Um termômetro de álcool é usado em temperaturas muito baixas, pois o álcool congela a −114 °C, enquanto o mercúrio congela a −39 °C.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Dilatação Térmica (Introdução)</h3>
+            <p>Quando a temperatura de um corpo aumenta, suas dimensões geralmente aumentam — fenômeno chamado <strong>dilatação térmica</strong>. A <strong>dilatação linear</strong> (comprimento) é ΔL = α·L₀·ΔT, onde α é o coeficiente de dilatação linear. A <strong>dilatação superficial</strong> (área) é ΔA = β·A₀·ΔT, com β ≈ 2α. A <strong>dilatação volumétrica</strong> (volume) é ΔV = γ·V₀·ΔT, com γ ≈ 3α. A água é uma exceção: sua densidade é máxima a 4 °C, contraindo ao ser aquecida de 0 °C a 4 °C.</p>
+            <div class="ds-highlight ds-highlight--formula">Linear: ΔL = α·L₀·ΔT | Superficial: ΔA = β·A₀·ΔT (β ≈ 2α) | Volumétrica: ΔV = γ·V₀·ΔT (γ ≈ 3α) | Coeficientes típicos (×10⁻⁵ °C⁻¹): aço 1,2 | alumínio 2,4 | cobre 1,7 | vidro 0,9 | mercúrio (γ) 1,8×10⁻⁴ °C⁻¹</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir os coeficientes: α (linear), β (superficial) e γ (volumétrico) não são iguais — β ≈ 2α e γ ≈ 3α. Outro erro: aplicar a dilatação linear a áreas ou volumes (usar α em vez de β/γ). Também é comum esquecer que a dilatação depende da variação de temperatura (ΔT), não da temperatura absoluta. A anomalia da água (máxima densidade a 4 °C) é uma pegadinha clássica.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Uma barra de aço de 2,0 m a 20 °C é aquecida a 70 °C (ΔT = 50 °C; α = 1,2×10⁻⁵ °C⁻¹). ΔL = 1,2×10⁻⁵·2,0·50 = 0,0012 m = 1,2 mm. Por isso, pontes e trilhos possuem juntas de dilatação para evitar empenamento.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Checklist de Preparação</h3>
+            <ul>
+              <li>Entendo que temperatura mede a agitação térmica (energia cinética média) e não é calor</li>
+              <li>Conheço as escalas Celsius, Fahrenheit e Kelvin e seus pontos fixos</li>
+              <li>Sei converter entre °C, °F e K usando as fórmulas corretas</li>
+              <li>Compreendo o zero absoluto e por que a escala Kelvin é absoluta</li>
+              <li>Sei identificar propriedades termométricas e tipos de termômetros</li>
+              <li>Entendo a dilatação linear, superficial e volumétrica e seus coeficientes</li>
+              <li>Conheço a anomalia da água (máxima densidade a 4 °C)</li>
+              <li>Sei aplicar ΔL = α·L₀·ΔT em problemas de dilatação</li>
+            </ul>
+            <div class="ds-highlight ds-highlight--formula" style="margin-top: var(--space-4);">
+              Dica final: Nas conversões, sempre verifique a ordem das operações (subtraia 32 antes de multiplicar por 5/9). Nas dilatações, use a variação de temperatura (ΔT) e o coeficiente correto para a dimensão (α, β ou γ). Lembre-se: Kelvin não usa "°".
+            </div>
+          </section>
+
+          <h2>Física — Isolamento Térmico e Propagação do Calor</h2>
+<section class="ds-study-block">
+            <h3>🌡️ Calor, Temperatura e Unidades</h3>
+            <p><strong>Temperatura</strong> mede o grau de agitação das moléculas de um corpo (estado térmico). <strong>Calor</strong> é a energia térmica que se transfere de um corpo para outro em virtude de uma <strong>diferença de temperatura</strong>. O calor flui sempre do corpo mais quente para o mais frio, nunca o contrário. Quando as temperaturas se igualam, cessa a troca líquida de calor: é o <strong>equilíbrio térmico</strong>.</p>
+            <div class="ds-highlight ds-highlight--formula">Unidades de temperatura: °C (Celsius), K (Kelvin), °F (Fahrenheit) | Conversão: K = °C + 273,15 | °F = 1,8·°C + 32 | Unidades de calor: caloria (cal), quilocaloria (kcal), joule (J) | Relação: 1 cal = 4,186 J (1 kcal = 4.186 J) | Calor específico da água: c ≈ 1 cal/g·°C = 4.186 J/kg·K</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir temperatura com calor é o erro mais frequente: um iceberg tem baixa temperatura mas grande quantidade de calor (por causa da massa). Outro erro: usar a temperatura em °C em fórmulas que exigem Kelvin (conversões de gás, radiação). Atenção à direção do fluxo: calor sempre vai do mais quente para o mais frio. A caloria é uma unidade de energia, não de temperatura.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Uma xícara de café a 80 °C esfria até 20 °C. O calor cedido pelo café é absorvido pelo ambiente. A transferência ocorre por diferença de temperatura e cessa quando ambos atingem a mesma temperatura (equilíbrio térmico).</p>
+          </section>
+<section class="ds-study-block">
+            <h3>🔗 Condução Térmica</h3>
+            <p>Na <strong>condução</strong>, o calor se propaga por <strong>contato direto</strong>, sem movimento de matéria. As moléculas mais agitadas (mais quentes) transmitem energia às vizinhas por colisões. É o principal mecanismo em <strong>sólidos</strong>. A taxa de condução depende do material, da área, da diferença de temperatura e da espessura.</p>
+            <div class="ds-highlight ds-highlight--formula">Lei de Fourier (qualitativa): Q/t = k · A · (ΔT / d) | k = condutividade térmica (W/m·K) | A = área da seção (m²) | ΔT = diferença de temperatura (K ou °C) | d = espessura (m) | Quanto maior k, melhor condutor; quanto menor k, melhor isolante</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Achar que a condução ocorre por movimento de massa — isso é convecção. Outro erro: confundir condutividade térmica com capacidade térmica. A condução é mais eficiente em metais por causa dos elétrons livres. Cuidado: um material pode ser bom condutor elétrico e térmico (metais) ou mau condutor dos dois (plásticos, madeira).</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> O cabo de uma panela de alumínio aquece rapidamente (bom condutor), enquanto o cabo de madeira permanece frio (isolante). A colher de metal dentro do chá quente esquenta mais rápido que a de plástico.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>🪵 Condutores e Isolantes Térmicos</h3>
+            <p><strong>Condutores</strong> permitem a passagem fácil do calor (alta condutividade k). <strong>Isolantes</strong> dificultam a passagem (baixa k). A escolha do material determina a eficiência do isolamento. Metais são excelentes condutores; ar, madeira, plásticos, lã de vidro e isopor são bons isolantes. O ar parado é um dos melhores isolantes, por isso materiais porosos (que aprisionam ar) são muito usados.</p>
+            <div class="ds-highlight ds-highlight--formula">Bons condutores: cobre, alumínio, ferro, prata, ouro (k alto) | Bons isolantes: ar, madeira, plástico, borracha, lã de vidro, isopor, cortiça (k baixo) | Comparação: k_cobre ≈ 400 W/m·K | k_ar ≈ 0,026 W/m·K (cerca de 15.000 vezes menor)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Achar que "frio" passa — na verdade é o calor que sai. O isolante não "gera frio", apenas reduz a troca. Outro erro: esquecer que o ar movimenta-se (convecção) e perde seu poder isolante; por isso isolantes porosos devem ser selados. Metais brilhantes podem ser bons refletores de radiação mesmo sendo condutores.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Uma garrafa térmica (ampola de Dewar) usa vácuo entre duas paredes de vidro para eliminar condução e convecção, e superfícies espelhadas para refletir a radiação. Assim conserva a temperatura por horas.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>🌀 Convecção Térmica</h3>
+            <p>Na <strong>convecção</strong>, o calor se propaga por <strong>movimento de massa</strong> de um fluido (líquido ou gás). O fluido aquecido torna-se menos denso e sobe; o mais frio, mais denso, desce. Esse ciclo cria <strong>correntes de convecção</strong>. Pode ser <strong>natural</strong> (por diferença de densidade) ou <strong>forçada</strong> (com ventiladores, bombas).</p>
+            <div class="ds-highlight ds-highlight--formula">Convecção natural: fluido aquecido expande → densidade diminui → sobe | fluido frio contrai → densidade aumenta → desce | Convecção forçada: uso de ventiladores/bombas para acelerar a troca | Exemplos: brisa marítima, fervura da água, aquecedor de ambiente, ar-condicionado</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir convecção com condução: na convecção há transporte de massa do fluido; na condução, não. Outro erro: achar que o ar quente "sobe" por ser mais pesado — na verdade é menos denso. Em ambientes fechados, a convecção pode criar camadas de ar quente no teto e frio no chão.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Ao aquecer água em uma panela, a água do fundo (mais quente) sobe e a do topo (mais fria) desce, criando um ciclo. No verão, a brisa marítima ocorre porque a terra aquece mais rápido que o mar, gerando convecção.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>☀️ Radiação Térmica</h3>
+            <p>Na <strong>radiação</strong>, o calor se propaga por <strong>ondas eletromagnéticas</strong>, sem necessidade de meio material — atravessa o vácuo. Todos os corpos emitem radiação térmica; a intensidade depende da temperatura e da natureza da superfície. Superfícies escuras e mates absorvem e emitem mais radiação; superfícies claras e brilhantes refletem mais.</p>
+            <div class="ds-highlight ds-highlight--formula">Lei de Stefan-Boltzmann (qualitativa): P = ε · σ · A · T⁴ | P = potência radiada (W) | ε = emissividade (0 a 1) | σ = constante de Stefan-Boltzmann | A = área (m²) | T = temperatura absoluta (K) | Superfícies: escuras/mates → ε alto (absorvem/emitem mais) | claras/brilhantes → ε baixo (refletem mais)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Achar que a radiação precisa de ar ou meio — ela atravessa o vácuo (é assim que o Sol aquece a Terra). Outro erro: confundir radiação térmica com radiação ionizante (raios X, gama) — são fenômenos diferentes. Lembrar que a temperatura deve estar em Kelvin na lei de Stefan-Boltzmann (T⁴). Superfícies pretas são boas absorvedoras E emissores.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> No verão, roupas claras refletem a radiação solar e mantêm o corpo mais fresco; roupas escuras absorvem e aquecem. O efeito estufa ocorre porque gases da atmosfera absorvem radiação infravermelha emitida pela Terra.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>🏠 Isolamento Térmico em Construções</h3>
+            <p>O <strong>isolamento térmico</strong> reduz a troca de calor entre o interior e o exterior de um edifício, diminuindo o consumo de energia (aquecimento no inverno, refrigeração no verão). Usa-se materiais de baixa condutividade, barreiras a vapor, paredes duplas com ar, vidro duplo (duplo envidraçado), telhados com isolante e cores claras nas superfícies externas.</p>
+            <div class="ds-highlight ds-highlight--formula">Estratégias: paredes duplas com câmara de ar | vidro duplo (ar entre duas lâminas) | lã de vidro/mineral no telhado | isopor (EPS) em paredes | barreira a vapor | cores claras nas fachadas (refletem radiação) | vegetação no telhado (telhado verde) | evite pontes térmicas (elementos metálicos contínuos)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Pensar que isolamento "bloqueia" todo calor — ele apenas reduz o fluxo. Pontes térmicas (vigas metálicas, janelas sem ruptura de ponte térmica) podem anular o efeito do isolante. Outro erro: isolar sem ventilação adequada, causando condensação e mofo. O isolamento deve ser contínuo e sem falhas.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Uma casa com paredes de tijolo maciço e telhado sem isolante perde muito calor no inverno. Adicionar lã de vidro no telhado e vidro duplo nas janelas reduz drasticamente a perda, economizando energia.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>⚖️ Leis Qualitativas da Propagação do Calor</h3>
+            <p>Resumo das leis qualitativas: (1) O calor flui espontaneamente do corpo mais quente para o mais frio. (2) A taxa de transferência é proporcional à diferença de temperatura e à área, e inversamente proporcional à espessura. (3) Materiais com alta condutividade transferem mais rápido. (4) A convecção requer fluido e depende da densidade. (5) A radiação independe de meio e cresce com a quarta potência da temperatura absoluta. (6) No equilíbrio térmico, não há troca líquida.</p>
+            <div class="ds-highlight ds-highlight--formula">Lei zero da termodinâmica: equilíbrio térmico é transitivo (A=B e B=C ⇒ A=C) | 1ª lei: conservação da energia (calor = variação de energia interna + trabalho) | Fluxo de calor: doente → frio (sempre) | Gradiente térmico: ΔT/d (maior gradiente → maior fluxo)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Achar que o "frio" se propaga — é o calor que se afasta. Outro erro: esquecer que a radiação depende de T⁴ (em Kelvin), então pequenas variações de temperatura causam grandes variações de radiação. Confundir condução (sólidos) com convecção (fluidos) é comum em problemas mistos.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Uma xícara de café quente perde calor por condução (xícara), convecção (ar ao redor) e radiação (superfície). Colocar uma tampa reduz a convecção (evaporação) e mantém o café quente por mais tempo.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>☕ Exemplos Cotidianos</h3>
+            <p>A propagação do calor está presente em inúmeras situações do dia a dia: cozinhar (condução na panela, convecção no forno, radiação no grill), vestuário (lã isola, algodão respira), construção (isolamento, ventilação), transporte (garrafa térmica, radiador do carro) e clima (brisa, efeito estufa).</p>
+            <div class="ds-highlight ds-highlight--formula">Cotidiano: panela de cobre (condução) | cabo de madeira (isolante) | casaco de lã (isolamento) | garrafa térmica (vácuo + reflexão) | roupas claras no verão (reflexão da radiação) | ventilação cruzada (convecção forçada) | fogão a lenha (radiação + convecção) | radiador (convecção)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Achar que uma roupa "aquece" — ela apenas reduz a perda de calor do corpo. Outro erro: esquecer que o suor resfria por evaporação (mudança de fase), não por condução. Em problemas, identifique qual mecanismo predomina em cada situação.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> No inverno, vestir várias camadas finas isola melhor que uma grossa, pois o ar entre as camadas é isolante. No verão, roupas leves e claras refletem a radiação solar e permitem a evaporação do suor.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>✅ Checklist de Preparação</h3>
+            <ul>
+              <li>Sei diferenciar temperatura de calor e suas unidades (°C, K, cal, J)</li>
+              <li>Compreendo a condução térmica e a lei de Fourier (qualitativa)</li>
+              <li>Sei distinguir condutores (metais) de isolantes (ar, madeira, plásticos, lã)</li>
+              <li>Entendo a convecção (natural e forçada) em fluidos</li>
+              <li>Compreendo a radiação térmica e a lei de Stefan-Boltzmann (qualitativa)</li>
+              <li>Sei que superfícies escuras/mates absorvem e emitem mais radiação</li>
+              <li>Conheço estratégias de isolamento térmico em construções</li>
+              <li>Sei aplicar as leis qualitativas da propagação do calor</li>
+              <li>Consigo identificar o mecanismo predominante em exemplos cotidianos</li>
+            </ul>
+            <div class="ds-highlight ds-highlight--formula" style="margin-top: var(--space-4);">
+              Dica final: O calor sempre flui do mais quente para o mais frio. Identifique o mecanismo (condução em sólidos, convecção em fluidos, radiação sem meio) e o material (condutor vs isolante) antes de responder. Lembre-se: 1 cal = 4,186 J e a radiação cresce com T⁴ (em Kelvin)!
+            </div>
+          </section>
+
+          <h2>Física — Primeira Lei da Termodinâmica</h2>
+<section class="ds-study-block">
+            <h3>Sistemas Termodinâmicos e Energia Interna</h3>
+            <p>Um <strong>sistema termodinâmico</strong> é a porção do universo que escolhemos estudar; tudo o mais é a <strong>vizinhança</strong>. Sistemas podem ser <strong>abertos</strong> (trocam matéria e energia), <strong>fechados</strong> (trocam apenas energia) ou <strong>isolados</strong> (não trocam nada). A <strong>energia interna (U)</strong> é a soma de todas as energias microscópicas (cinética e potencial) das partículas do sistema.</p>
+            <div class="ds-highlight ds-highlight--formula">Sistema aberto: troca matéria + energia | Sistema fechado: troca apenas energia | Sistema isolado: não troca matéria nem energia | Energia interna: U = E_cinética_micro + E_potencial_micro | Para gás ideal: U depende apenas da temperatura (U ∝ T)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir sistema com vizinhança: a Primeira Lei descreve a troca entre eles, então defina claramente o que é o sistema antes de aplicar sinais. Outro erro: achar que a energia interna é a energia cinética macroscópica do sistema (movimento do conjunto) — ela é microscópica. Em um gás ideal, a energia interna não depende do volume nem da pressão, apenas da temperatura.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um cilindro com gás fechado por um pistão é um sistema fechado: pode trocar calor e trabalho com o exterior, mas não matéria. Se for perfeitamente isolado (parede adiabática e rígida), é um sistema isolado e sua energia interna não varia.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Primeira Lei da Termodinâmica</h3>
+            <p>A Primeira Lei é a <strong>conservação de energia</strong> aplicada a sistemas térmicos: a variação da energia interna é igual ao calor adicionado ao sistema menos o trabalho realizado <em>pelo</em> sistema. As formas equivalentes são <strong>ΔU = Q − W</strong> e <strong>Q = ΔU + W</strong>.</p>
+            <div class="ds-highlight ds-highlight--formula">ΔU = Q − W | Q = ΔU + W | ΔU = variação da energia interna | Q = calor trocado (positivo se recebido pelo sistema) | W = trabalho realizado pelo sistema (positivo se o sistema faz trabalho sobre a vizinhança)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">O erro mais comum é errar o sinal do trabalho. Na convenção ΔU = Q − W, W é positivo quando o SISTEMA faz trabalho (expansão). Se o problema usar a convenção ΔU = Q + W, então W é o trabalho realizado SOBRE o sistema. Nunca misture as convenções na mesma conta. Outro erro: trocar Q e W de lugar, escrevendo ΔU = W − Q.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um gás recebe Q = 500 J de calor e realiza W = 200 J de trabalho na expansão. Então ΔU = 500 − 200 = 300 J: a energia interna aumentou em 300 J.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Trabalho Termodinâmico</h3>
+            <p>O trabalho de expansão/compressão de um gás é a <strong>área sob a curva no gráfico p × V</strong>. Para um processo isobárico (pressão constante), <strong>W = p·ΔV</strong>. Se ΔV &gt; 0 (expansão), W &gt; 0; se ΔV &lt; 0 (compressão), W &lt; 0.</p>
+            <div class="ds-highlight ds-highlight--formula">W = ∫ p dV | Processo isobárico: W = p·(V_final − V_inicial) = p·ΔV | Unidades: p em Pa, V em m³ → W em J | 1 L·atm ≈ 101,3 J | Trabalho positivo: expansão (sistema faz trabalho) | Trabalho negativo: compressão (vizinhança faz trabalho)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Errar o sinal do trabalho em compressões: ao comprimir, ΔV &lt; 0, logo W &lt; 0. Outro erro: usar p em atm e V em litros e obter W em atm·L sem converter para joules quando necessário. Em processos isocóricos (volume constante) o trabalho é zero, mesmo que a pressão varie. Em processos isotérmicos de gás ideal, o trabalho é W = nRT ln(V_f/V_i).</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Um gás expande isobaricamente a p = 2×10⁵ Pa, aumentando o volume de 0,01 m³ para 0,03 m³. W = 2×10⁵·(0,03−0,01) = 2×10⁵·0,02 = 4000 J.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Calor</h3>
+            <p>O <strong>calor (Q)</strong> é energia em trânsito devido à diferença de temperatura. A quantidade de calor trocada com uma substância é <strong>Q = m·c·ΔT</strong>, onde m é a massa, c o calor específico e ΔT a variação de temperatura. A <strong>capacidade térmica</strong> é C = Q/ΔT (independente da massa).</p>
+            <div class="ds-highlight ds-highlight--formula">Q = m·c·ΔT | C = Q/ΔT = m·c | Q &gt; 0: calor recebido pelo sistema | Q &lt; 0: calor cedido pelo sistema | Unidades: Q em J (ou cal), m em kg, c em J/(kg·K), ΔT em K (ou °C) | 1 cal = 4,186 J</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Confundir calor específico (c, por unidade de massa) com capacidade térmica (C, do corpo todo). Outro erro: usar ΔT em °C sem notar que a variação é a mesma em K, mas a temperatura absoluta (em K) deve ser usada em leis dos gases. Calor não é propriedade do sistema: é energia em trânsito, por isso depende do processo.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> 2 kg de água (c = 4186 J/(kg·K)) são aquecidos de 20 °C para 80 °C. Q = 2·4186·(80−20) = 2·4186·60 ≈ 502 320 J.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Processos Termodinâmicos</h3>
+            <p>Os processos são classificados pela grandeza que permanece constante. Em cada um, a Primeira Lei se simplifica de modo diferente, facilitando os cálculos.</p>
+            <div class="ds-highlight ds-highlight--formula">Isocórico (V = const): W = 0 → ΔU = Q | Isobárico (p = const): W = p·ΔV → ΔU = Q − p·ΔV | Isotérmico (T = const): para gás ideal ΔU = 0 → Q = W | Adiabático (Q = 0): ΔU = −W (parede isolada, sem troca de calor)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Achar que em um processo isotérmico não há troca de calor — há! Como ΔU = 0 para gás ideal, todo o calor recebido vira trabalho (Q = W). Outro erro: confundir adiabático (Q = 0) com isotérmico (ΔT = 0). Em adiabático, a temperatura varia porque ΔU = −W. Em isocórico, mesmo com calor entrando, o volume não muda e não há trabalho, mas a pressão e a temperatura variam.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Gás ideal em expansão isotérmica recebe Q = 600 J. Como ΔU = 0, todo o calor vira trabalho: W = 600 J. Em expansão adiabática com W = 400 J, ΔU = −400 J: a energia interna (e a temperatura) caem.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Conservação de Energia em Ciclos</h3>
+            <p>Em um <strong>ciclo termodinâmico</strong>, o sistema retorna ao estado inicial, logo <strong>ΔU = 0</strong>. Pela Primeira Lei, <strong>Q_total = W_total</strong>: o calor líquido trocado é igual ao trabalho líquido realizado. A área fechada no gráfico p × V é o trabalho do ciclo.</p>
+            <div class="ds-highlight ds-highlight--formula">Ciclo: ΔU = 0 → Q = W | Trabalho do ciclo = área fechada no gráfico p × V | Máquina térmica: W = Q_quente − Q_frio (rendimento η = W/Q_quente)</div>
+            <details class="ds-collapsible">
+              <summary>Erros comuns & pegadinhas</summary>
+              <div class="ds-collapsible__content">
+                <div class="ds-highlight ds-highlight--warning">Achar que em um ciclo a energia interna varia — ela é função de estado, então em ciclo ΔU = 0. Outro erro: confundir calor total com calor de uma etapa. A relação Q = W vale para o ciclo completo, não necessariamente para cada etapa. A área no gráfico p × V dá o trabalho, não o calor.</div>
+              </div>
+            </details>
+            <p><strong>Exemplo rápido:</strong> Em um ciclo, o sistema recebe Q₁ = 800 J na etapa quente e cede Q₂ = 300 J na etapa fria. Trabalho líquido: W = 800 − 300 = 500 J. Rendimento: η = 500/800 = 62,5%.</p>
+          </section>
+<section class="ds-study-block">
+            <h3>Checklist de Preparação</h3>
+            <ul>
+              <li>Sei classificar sistemas em abertos, fechados e isolados</li>
+              <li>Compreendo a energia interna e sua dependência da temperatura (gás ideal)</li>
+              <li>Domino a Primeira Lei: ΔU = Q − W e Q = ΔU + W</li>
+              <li>Aplico corretamente os sinais de Q e W</li>
+              <li>Calculo trabalho em processos isobáricos: W = p·ΔV</li>
+              <li>Uso Q = m·c·ΔT para calor sensível</li>
+              <li>Identifico e simplifico as equações nos processos: isocórico, isobárico, isotérmico, adiabático</li>
+              <li>Sei que em um ciclo ΔU = 0 e Q = W</li>
+            </ul>
+            <div class="ds-highlight ds-highlight--formula" style="margin-top: var(--space-4);">
+              Dica final: Antes de calcular, defina o sistema e a convenção de sinais. Lembre-se: calor é energia em trânsito e trabalho é energia em trânsito — só a energia interna é propriedade do sistema. Em gás ideal, ΔU = 0 em processo isotérmico.
+            </div>
+          </section>
+
+          <section class="ds-study-block">
+            <h2>✅ Checklist Final de Recuperação</h2>
+            <ul>
+              <li>Domino as funções horárias da cinemática e a equação de Torricelli</li>
+              <li>Sei interpretar gráficos S×t, v×t e a×t (inclinação e área)</li>
+              <li>Classifico movimentos em acelerado/retardado pelos sinais de v e a</li>
+              <li>Aplico as três Leis de Newton em situações de equilíbrio e dinâmica</li>
+              <li>Resolvo problemas de plano inclinado, atrito, peso e normal</li>
+              <li>Converto temperaturas entre Celsius, Fahrenheit e Kelvin</li>
+              <li>Compreendo condução, convecção e radiação térmica</li>
+              <li>Aplico a Primeira Lei da Termodinâmica (ΔU = Q − W)</li>
+              <li>Identifico processos isobárico, isocórico, isotérmico e adiabático</li>
+            </ul>
+            <div class="ds-highlight ds-highlight--formula" style="margin-top: var(--space-4);">
+              Dica final: organize a revisão por blocos — cinemática → dinâmica → termologia → termodinâmica. Refaça os exercícios oficiais e confira as unidades em todas as respostas.
+            </div>
+          </section>
+        </div>
+      </article>
+    </section>
+
+    <section id="quiz" class="ds-section" aria-label="Sessão de Quiz" hidden>
+      <div class="ds-quiz-container">
+        <article class="ds-question-card ds-card" id="current-question" aria-live="polite">
+          <div class="ds-options" role="radiogroup" aria-label="Alternativas">
+          </div>
+          <div class="ds-feedback-panel" id="quiz-feedback" aria-live="assertive" hidden></div>
+          <div style="text-align: right; margin-top: var(--space-6);">
+            <button class="ds-btn ds-btn--primary" id="quiz-next" disabled>Próxima Questão</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="simulado" class="ds-section" aria-label="Sessão de Simulado" hidden>
+      <div class="ds-exam-panel">
+        <div class="ds-exam-info">
+          <time class="ds-timer-display" id="exam-timer" aria-live="off">45:00</time>
+          <p style="font-size: var(--fs-sm); color: var(--ds-text-light); margin: 0;">Tempo restante</p>
+        </div>
+        <nav class="ds-question-nav" id="question-navigator" aria-label="Navegação entre questões"></nav>
+        <div class="ds-exam-actions">
+          <button class="ds-btn ds-btn--secondary" id="exam-pause">Pausar</button>
+          <button class="ds-btn ds-btn--primary" id="exam-finish">Finalizar</button>
+        </div>
+      </div>
+
+      <div class="ds-exam-content" style="margin-top: var(--space-8); padding-bottom: var(--space-12);">
+        <article class="ds-question-card ds-card" id="exam-question-view">
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/js/app.js" type="module"></script>
+</body>
+</html>
