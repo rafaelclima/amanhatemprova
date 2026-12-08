@@ -1,0 +1,1134 @@
+{
+  "serie": "Primeiro Ano do Ensino Médio",
+  "disciplina": "Química",
+  "assuntos": [
+    "Estrutura Atômica e Tabela Periódica",
+    "Ligação Covalente, Geometria e Polaridade",
+    "Ácidos (Funções Inorgânicas)",
+    "Cálculos Químicos e Estequiometria"
+  ],
+  "questoes": [
+    {
+      "id": 1,
+      "assunto": "Estrutura Atômica e Tabela Periódica",
+      "enunciado": "A distribuição eletrônica do ferro (Fe, Z = 26) pelo Diagrama de Linus Pauling é 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d⁶. Qual é a camada de valência do ferro?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "n = 3",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "n = 4",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "n = 2",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "n = 6",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "n = 5",
+          "correta": false
+        }
+      ],
+      "explicacao": "A camada de valência é a de maior número quântico principal (n). Na configuração do Fe, o subnível 4s² tem n = 4, logo a camada de valência é a 4ª."
+    },
+    {
+      "id": 2,
+      "assunto": "Estrutura Atômica e Tabela Periódica",
+      "enunciado": "Um elemento apresenta distribuição eletrônica terminada em 3p⁵. Qual é o seu período e grupo na Tabela Periódica?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Período 2, grupo 15",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Período 3, grupo 17",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Período 3, grupo 15",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Período 2, grupo 17",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "Período 4, grupo 17",
+          "correta": false
+        }
+      ],
+      "explicacao": "O maior n é 3, então o período é 3. Elétrons de valência: 3s² 3p⁵ = 7, logo grupo 17 (halogênios). O elemento é o cloro (Cl)."
+    },
+    {
+      "id": 3,
+      "assunto": "Estrutura Atômica e Tabela Periódica",
+      "enunciado": "Na Tabela Periódica, os elementos cuja distribuição eletrônica termina em subnível d são classificados como:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Elementos representativos",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Elementos de transição externa",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Elementos de transição interna",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Gases nobres",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "Metais alcalinos",
+          "correta": false
+        }
+      ],
+      "explicacao": "O bloco d corresponde aos elementos de transição externa (metais de transição). O bloco f é a transição interna, e os blocos s e p são representativos."
+    },
+    {
+      "id": 4,
+      "assunto": "Estrutura Atômica e Tabela Periódica",
+      "enunciado": "Qual é o número de elétrons de valência do magnésio (Mg, Z = 12)?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "12",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "8",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "2",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "4",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "6",
+          "correta": false
+        }
+      ],
+      "explicacao": "A configuração do Mg é 1s² 2s² 2p⁶ 3s². Os elétrons de valência são os da camada mais externa (3s²), ou seja, 2 elétrons. Por isso o Mg pertence ao grupo 2."
+    },
+    {
+      "id": 5,
+      "assunto": "Estrutura Atômica e Tabela Periódica",
+      "enunciado": "Os elementos de transição interna (bloco f) são aqueles cuja distribuição eletrônica termina no subnível:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "s",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "p",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "d",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "f",
+          "correta": true
+        },
+        {
+          "letra": "E",
+          "texto": "g",
+          "correta": false
+        }
+      ],
+      "explicacao": "O bloco f corresponde aos lantanídeos e actinídeos, chamados de elementos de transição interna, cuja configuração termina em subnível f."
+    },
+    {
+      "id": 6,
+      "assunto": "Estrutura Atômica e Tabela Periódica",
+      "enunciado": "O zinco (Zn, Z = 30) tem configuração 1s² 2s² 2p⁶ 3s² 3p⁶ 4s² 3d¹⁰. Em qual período e grupo ele se encontra?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Período 3, grupo 12",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Período 4, grupo 12",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Período 4, grupo 2",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Período 3, grupo 2",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "Período 4, grupo 10",
+          "correta": false
+        }
+      ],
+      "explicacao": "O maior n é 4, então o período é 4. O Zn é bloco d, e seu grupo é dado por (n-1)d + ns = 10 + 2 = 12. Logo, período 4, grupo 12."
+    },
+    {
+      "id": 7,
+      "assunto": "Estrutura Atômica e Tabela Periódica",
+      "enunciado": "Um elemento representativo apresenta 5 elétrons na camada de valência (s + p). A qual grupo da Tabela Periódica ele pertence?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Grupo 5",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Grupo 13",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Grupo 15",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Grupo 17",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "Grupo 18",
+          "correta": false
+        }
+      ],
+      "explicacao": "Para elementos representativos (blocos s e p), o número do grupo (antigo) é igual à quantidade de elétrons de valência. Com 5 elétrons de valência, o elemento pertence ao grupo 15 (família do nitrogênio)."
+    },
+    {
+      "id": 8,
+      "assunto": "Estrutura Atômica e Tabela Periódica",
+      "enunciado": "O subnível mais energético de um átomo é aquele com maior valor de (n + l). Para o subnível 4s, esse valor é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "3",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "4",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "5",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "6",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "7",
+          "correta": false
+        }
+      ],
+      "explicacao": "Para o subnível 4s: n = 4 e l = 0 (s), então n + l = 4. O Diagrama de Pauling ordena os subníveis por crescente valor de (n + l) e, em empate, pelo menor n."
+    },
+    {
+      "id": 9,
+      "assunto": "Ligação Covalente, Geometria e Polaridade",
+      "enunciado": "Pela TRPECV, a molécula de água (H₂O) apresenta quantos pares de elétrons ligantes e não ligantes no átomo central (O)?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "2 ligantes e 0 não ligantes",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "2 ligantes e 1 não ligante",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "2 ligantes e 2 não ligantes",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "3 ligantes e 1 não ligante",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "4 ligantes e 0 não ligantes",
+          "correta": false
+        }
+      ],
+      "explicacao": "O oxigênio da água tem 2 ligações simples com hidrogênio (2 pares ligantes) e 2 pares de elétrons livres (não ligantes). Com 4 regiões de elétrons, o arranjo é tetraédrico, mas a geometria molecular é angular."
+    },
+    {
+      "id": 10,
+      "assunto": "Ligação Covalente, Geometria e Polaridade",
+      "enunciado": "Qual é a geometria molecular da amônia (NH₃)?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Linear",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Trigonal plana",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Tetraédrica",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Piramidal",
+          "correta": true
+        },
+        {
+          "letra": "E",
+          "texto": "Angular",
+          "correta": false
+        }
+      ],
+      "explicacao": "O nitrogênio da NH₃ tem 3 ligantes e 1 par de elétrons livre. A geometria molecular (considerando apenas os átomos) é piramidal trigonal."
+    },
+    {
+      "id": 11,
+      "assunto": "Ligação Covalente, Geometria e Polaridade",
+      "enunciado": "A molécula de dióxido de carbono (CO₂) é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Angular e polar",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Linear e apolar",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Linear e polar",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Angular e apolar",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "Tetraédrica e apolar",
+          "correta": false
+        }
+      ],
+      "explicacao": "O CO₂ tem 2 ligações duplas com o carbono central e nenhum par livre. Geometria linear e, por ser simétrica, os momentos dipolares se cancelam: molécula apolar."
+    },
+    {
+      "id": 12,
+      "assunto": "Ligação Covalente, Geometria e Polaridade",
+      "enunciado": "A molécula de metano (CH₄) apresenta geometria:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Linear",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Trigonal plana",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Tetraédrica",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Piramidal",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "Angular",
+          "correta": false
+        }
+      ],
+      "explicacao": "O carbono central tem 4 ligantes e nenhum par livre. A geometria é tetraédrica, com ângulos de 109,5° entre as ligações."
+    },
+    {
+      "id": 13,
+      "assunto": "Ligação Covalente, Geometria e Polaridade",
+      "enunciado": "Qual é a geometria molecular do trifluoreto de boro (BF₃)?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Linear",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Trigonal plana",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Tetraédrica",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Piramidal",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "Angular",
+          "correta": false
+        }
+      ],
+      "explicacao": "O boro tem 3 ligantes e nenhum par livre no átomo central. A geometria é trigonal plana, com ângulos de 120°."
+    },
+    {
+      "id": 14,
+      "assunto": "Ligação Covalente, Geometria e Polaridade",
+      "enunciado": "A molécula de cloreto de hidrogênio (HCl) é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Apolar, pois é diatômica",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Polar, pois há diferença de eletronegatividade entre H e Cl",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Apolar, pois a ligação é iônica",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Polar, pois tem dois átomos iguais",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "Apolar, pois o momento dipolar resultante é zero",
+          "correta": false
+        }
+      ],
+      "explicacao": "H e Cl têm eletronegatividades diferentes, gerando uma ligação polar. Como é diatômica heteronuclear, a molécula é polar (μ ≠ 0)."
+    },
+    {
+      "id": 15,
+      "assunto": "Ligação Covalente, Geometria e Polaridade",
+      "enunciado": "A molécula de dióxido de enxofre (SO₂) tem geometria angular e é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Apolar, pois é simétrica",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Polar, devido ao par livre no enxofre e à assimetria",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Apolar, pois as ligações S=O são apolares",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Polar, mas apenas por causa das ligações duplas",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "Apolar, pois o momento dipolar resultante é zero",
+          "correta": false
+        }
+      ],
+      "explicacao": "O SO₂ tem 2 ligantes e 1 par livre no átomo central, geometria angular e é assimétrico. Os momentos dipolares não se cancelam, então é polar."
+    },
+    {
+      "id": 16,
+      "assunto": "Ligação Covalente, Geometria e Polaridade",
+      "enunciado": "A molécula de sulfeto de hidrogênio (H₂S) é análoga à água. Sua geometria e polaridade são, respectivamente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Linear e apolar",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Angular e polar",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Trigonal plana e apolar",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Tetraédrica e polar",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "Piramidal e apolar",
+          "correta": false
+        }
+      ],
+      "explicacao": "O enxofre tem 2 ligantes e 2 pares livres, geometria angular. Como é assimétrica, a molécula é polar."
+    },
+    {
+      "id": 17,
+      "assunto": "Ácidos (Funções Inorgânicas)",
+      "enunciado": "Qual dos compostos abaixo é um hidrácido (ácido sem oxigênio)?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "H₂SO₃",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "H₃PO₄",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "HNO₃",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "HCl",
+          "correta": true
+        },
+        {
+          "letra": "E",
+          "texto": "H₂CO₃",
+          "correta": false
+        }
+      ],
+      "explicacao": "Hidrácidos não contêm oxigênio. O HCl (ácido clorídrico) é um hidrácido. Os demais são oxiácidos (contêm oxigênio)."
+    },
+    {
+      "id": 18,
+      "assunto": "Ácidos (Funções Inorgânicas)",
+      "enunciado": "O ácido H₂SO₃ (ácido sulfuroso) é classificado, quanto ao número de hidrogênios ionizáveis, como:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Monoácido",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Diácido",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Triácido",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Tetrácido",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "Não é ácido",
+          "correta": false
+        }
+      ],
+      "explicacao": "O H₂SO₃ possui 2 hidrogênios ionizáveis (H⁺), portanto é um diácido."
+    },
+    {
+      "id": 19,
+      "assunto": "Ácidos (Funções Inorgânicas)",
+      "enunciado": "O ácido H₃PO₄ (ácido fosfórico) é classificado, quanto ao número de hidrogênios ionizáveis, como:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Monoácido",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Diácido",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Triácido",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "Tetrácido",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "Não é ácido",
+          "correta": false
+        }
+      ],
+      "explicacao": "O H₃PO₄ possui 3 hidrogênios ionizáveis, portanto é um triácido."
+    },
+    {
+      "id": 20,
+      "assunto": "Ácidos (Funções Inorgânicas)",
+      "enunciado": "Qual é o nome oficial do ácido HNO₃?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ácido nitroso",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Ácido nítrico",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Ácido nitríco",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Ácido hidrídrico",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "Ácido nítrido",
+          "correta": false
+        }
+      ],
+      "explicacao": "O HNO₃ é o ácido nítrico (oxiácido do nitrogênio com Nox +5, terminação -ico). O HNO₂ é o ácido nitroso (Nox +3, terminação -oso)."
+    },
+    {
+      "id": 21,
+      "assunto": "Ácidos (Funções Inorgânicas)",
+      "enunciado": "Qual é o nome oficial do ácido HCN?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Ácido clorídrico",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Ácido cianídrico",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Ácido cianoso",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Ácido hidrociânico",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "Ácido ciânico",
+          "correta": false
+        }
+      ],
+      "explicacao": "O HCN é um hidrácido e recebe o nome de ácido cianídrico (terminação -ídrico)."
+    },
+    {
+      "id": 22,
+      "assunto": "Ácidos (Funções Inorgânicas)",
+      "enunciado": "Na reação SO₂ + H₂O → H₂SO₃, o SO₂ é classificado como:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Óxido básico",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Óxido ácido (anidrido)",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Óxido neutro",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Óxido anfótero",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "Óxido peróxido",
+          "correta": false
+        }
+      ],
+      "explicacao": "O SO₂ reage com água formando o ácido sulfuroso (H₂SO₃). Óxidos que formam ácidos são chamados de óxidos ácidos ou anidridos."
+    },
+    {
+      "id": 23,
+      "assunto": "Ácidos (Funções Inorgânicas)",
+      "enunciado": "Na neutralização total do ácido sulfúrico pelo hidróxido de sódio, a equação balanceada é:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "H₂SO₄ + NaOH → Na₂SO₄ + H₂O",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "H₂SO₄ + 2 NaOH → Na₂SO₄ + 2 H₂O",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "H₂SO₄ + NaOH → NaHSO₄ + H₂O",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "2 H₂SO₄ + NaOH → Na₂SO₄ + 2 H₂O",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "H₂SO₄ + 2 NaOH → NaSO₄ + 2 H₂O",
+          "correta": false
+        }
+      ],
+      "explicacao": "O H₂SO₄ é diácido, então precisa de 2 NaOH para neutralização total: H₂SO₄ + 2 NaOH → Na₂SO₄ + 2 H₂O."
+    },
+    {
+      "id": 24,
+      "assunto": "Ácidos (Funções Inorgânicas)",
+      "enunciado": "O ácido H₂CO₃ (ácido carbônico) é formado pela reação de qual óxido com a água?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "CO",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "CO₂",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "SO₂",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "NO₂",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "P₂O₅",
+          "correta": false
+        }
+      ],
+      "explicacao": "O CO₂ é o óxido ácido do carbono. Reagindo com água forma o ácido carbônico: CO₂ + H₂O → H₂CO₃."
+    },
+    {
+      "id": 25,
+      "assunto": "Cálculos Químicos e Estequiometria",
+      "enunciado": "Qual é a massa molar da água (H₂O)? (H = 1 g/mol; O = 16 g/mol)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "17 g/mol",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "18 g/mol",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "19 g/mol",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "20 g/mol",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "34 g/mol",
+          "correta": false
+        }
+      ],
+      "explicacao": "M(H₂O) = 2·1 + 16 = 18 g/mol."
+    },
+    {
+      "id": 26,
+      "assunto": "Cálculos Químicos e Estequiometria",
+      "enunciado": "Nas condições normais de temperatura e pressão (CNTP), 1 mol de qualquer gás ideal ocupa aproximadamente:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "11,2 L",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "22,4 L",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "44,8 L",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "1 L",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "2,24 L",
+          "correta": false
+        }
+      ],
+      "explicacao": "O volume molar de um gás nas CNTP é 22,4 L/mol."
+    },
+    {
+      "id": 27,
+      "assunto": "Cálculos Químicos e Estequiometria",
+      "enunciado": "Quantos mols de água existem em 36 g de H₂O? (M = 18 g/mol)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,5 mol",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "1 mol",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "2 mol",
+          "correta": true
+        },
+        {
+          "letra": "D",
+          "texto": "3 mol",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "18 mol",
+          "correta": false
+        }
+      ],
+      "explicacao": "n = m/M = 36 g / 18 g/mol = 2 mol."
+    },
+    {
+      "id": 28,
+      "assunto": "Cálculos Químicos e Estequiometria",
+      "enunciado": "Uma amostra de calcário tem pureza de 80% em CaCO₃. Qual massa de amostra impura é necessária para obter 100 g de CaCO₃ puro?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "80 g",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "100 g",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "120 g",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "125 g",
+          "correta": true
+        },
+        {
+          "letra": "E",
+          "texto": "200 g",
+          "correta": false
+        }
+      ],
+      "explicacao": "Massa impura = massa pura / pureza = 100 g / 0,80 = 125 g."
+    },
+    {
+      "id": 29,
+      "assunto": "Cálculos Químicos e Estequiometria",
+      "enunciado": "Na reação 2 H₂ + O₂ → 2 H₂O, dispõe-se de 4 g de H₂ (M = 2 g/mol) e 24 g de O₂ (M = 32 g/mol). Qual é o reagente limitante?",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "H₂",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "O₂",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "H₂O",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Ambos são limitantes",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "Nenhum é limitante",
+          "correta": false
+        }
+      ],
+      "explicacao": "n(H₂) = 4/2 = 2 mol; n(O₂) = 24/32 = 0,75 mol. Para consumir 2 mol de H₂ seriam necessários 1 mol de O₂. Como só há 0,75 mol de O₂, o O₂ é o reagente limitante."
+    },
+    {
+      "id": 30,
+      "assunto": "Cálculos Químicos e Estequiometria",
+      "enunciado": "Qual é a massa de cloreto de sódio (NaCl) contida em 0,5 mol? (M = 58,5 g/mol)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "29,25 g",
+          "correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "58,5 g",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "117 g",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "23,4 g",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "10 g",
+          "correta": false
+        }
+      ],
+      "explicacao": "m = n·M = 0,5 mol × 58,5 g/mol = 29,25 g."
+    },
+    {
+      "id": 31,
+      "assunto": "Cálculos Químicos e Estequiometria",
+      "enunciado": "Qual volume de oxigênio gasoso (O₂), nas CNTP, é obtido a partir de 32 g de O₂? (M = 32 g/mol; Vm = 22,4 L/mol)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "11,2 L",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "22,4 L",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "44,8 L",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "32 L",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "64 L",
+          "correta": false
+        }
+      ],
+      "explicacao": "n = 32/32 = 1 mol. V = n·Vm = 1 × 22,4 = 22,4 L."
+    },
+    {
+      "id": 32,
+      "assunto": "Cálculos Químicos e Estequiometria",
+      "enunciado": "Na reação CaCO₃ → CaO + CO₂, quantos mols de CO₂ são produzidos a partir de 50 g de CaCO₃? (M(CaCO₃) = 100 g/mol)",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "0,25 mol",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "0,5 mol",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "1 mol",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "2 mol",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "5 mol",
+          "correta": false
+        }
+      ],
+      "explicacao": "n(CaCO₃) = 50/100 = 0,5 mol. A proporção é 1:1, logo produz 0,5 mol de CO₂."
+    },
+    {
+      "id": 33,
+      "assunto": "Ácidos (Funções Inorgânicas)",
+      "enunciado": "O ácido HNO₂ (ácido nitroso) é classificado, quanto ao número de hidrogênios ionizáveis, como:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Monoácido",
+          "correta": true
+        },
+        {
+          "letra": "B",
+          "texto": "Diácido",
+          "correta": false
+        },
+        {
+          "letra": "C",
+          "texto": "Triácido",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Tetrácido",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "Não é ácido",
+          "correta": false
+        }
+      ],
+      "explicacao": "O HNO₂ possui 1 hidrogênio ionizável, portanto é um monoácido."
+    },
+    {
+      "id": 34,
+      "assunto": "Ácidos (Funções Inorgânicas)",
+      "enunciado": "O ácido HCl é classificado, quanto à presença de oxigênio, como:",
+      "alternativas": [
+        {
+          "letra": "A",
+          "texto": "Oxiácido",
+          "correta": false
+        },
+        {
+          "letra": "B",
+          "texto": "Hidrácido",
+          "correta": true
+        },
+        {
+          "letra": "C",
+          "texto": "Hidróxido",
+          "correta": false
+        },
+        {
+          "letra": "D",
+          "texto": "Óxido ácido",
+          "correta": false
+        },
+        {
+          "letra": "E",
+          "texto": "Sal",
+          "correta": false
+        }
+      ],
+      "explicacao": "O HCl não contém oxigênio, portanto é um hidrácido."
+    }
+  ]
+}
